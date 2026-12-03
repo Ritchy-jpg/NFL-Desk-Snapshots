@@ -1,23 +1,238 @@
 event_id,match,player,market,market_type_id,sport_market_id,child_market_id,odd_id,selection,line,price,odd_status,is_main_bet
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865529886,4906744193,Caden Creel (JacSt) Plus de 200.5,Caden Creel (JacSt) Plus de 200.5,1.7693,0,True
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865529886,4906744194,Caden Creel (JacSt) moins de 200.5,Caden Creel (JacSt) moins de 200.5,1.8334,0,True
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863655013,4901166622,Caden Creel (JacSt) Plus de 1.5,Caden Creel (JacSt) Plus de 1.5,2.65,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863655013,4901166623,Caden Creel (JacSt) moins de 1.5,Caden Creel (JacSt) moins de 1.5,1.3637,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863655069,4901166734,Deondre Johnson (JacSt) Plus de 51.5,Deondre Johnson (JacSt) Plus de 51.5,1.7693,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863655069,4901166735,Deondre Johnson (JacSt) moins de 51.5,Deondre Johnson (JacSt) moins de 51.5,1.8334,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864985377,4905250232,Jamari Person (Lib) moins de 41.5,Jamari Person (Lib) moins de 41.5,1.8,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864985377,4905250231,Jamari Person (Lib) Plus de 41.5,Jamari Person (Lib) Plus de 41.5,1.8,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865046921,4905401921,Luke Gilbert (JacSt) Plus de 37.5,Luke Gilbert (JacSt) Plus de 37.5,1.7693,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865046921,4905401922,Luke Gilbert (JacSt) moins de 37.5,Luke Gilbert (JacSt) moins de 37.5,1.8334,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865053745,4905419779,Jamill Williams (JacSt) Plus de 25.5,Jamill Williams (JacSt) Plus de 25.5,1.7693,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865053745,4905419780,Jamill Williams (JacSt) moins de 25.5,Jamill Williams (JacSt) moins de 25.5,1.8334,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865298701,4906058848,Darius Copeland (Lib) Plus de 25.5,Darius Copeland (Lib) Plus de 25.5,1.8,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865298701,4906058849,Darius Copeland (Lib) moins de 25.5,Darius Copeland (Lib) moins de 25.5,1.8,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1864984079,4905247094,Caden Creel (JacSt) Plus de 201.5,Caden Creel (JacSt) Plus de 201.5,1.8334,0,True
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1864984079,4905247095,Caden Creel (JacSt) moins de 201.5,Caden Creel (JacSt) moins de 201.5,1.7693,0,True
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608576,95+,95+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608577,105+,105+,6.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608578,15+,15+,1.3847,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608569,25+,25+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608570,35+,35+,2.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608571,45+,45+,2.35,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608572,55+,55+,2.65,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608573,65+,65+,3.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608574,75+,75+,3.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Verges de réception du joueur au moins (Jamill Williams (JVS)),2143,72898,1865246192,4914608575,85+,85+,4.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926565,25+,25+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926566,35+,35+,2.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926567,45+,45+,2.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926568,55+,55+,3.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926569,65+,65+,3.85,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926570,75+,75+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926571,85+,85+,6.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926572,95+,95+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926573,105+,105+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Verges de réception du joueur au moins (Darius Copeland (LIB)),2143,72898,1865246193,4905926574,15+,15+,1.3847,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591008,66+,66+,3.4,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591009,76+,76+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591010,86+,86+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591011,96+,96+,6.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591012,106+,106+,8.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591013,16+,16+,1.4167,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591004,26+,26+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591005,36+,36+,2.15,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591006,46+,46+,2.45,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Verges de réception du joueur au moins (Darius Cannon (JVS)),2143,72898,1865246311,4914591007,56+,56+,2.9,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169280,91+,91+,4.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169281,101+,101+,6.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169282,111+,111+,7.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169283,121+,121+,11.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169284,31+,31+,1.4762,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169275,41+,41+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169276,51+,51+,2.15,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169277,61+,61+,2.55,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169278,71+,71+,3.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Verges de réception du joueur au moins (Jamari Person (LIB)),2143,72898,1865341792,4906169279,81+,81+,3.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608579,55+,55+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608580,65+,65+,2.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608581,75+,75+,2.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608582,85+,85+,3.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608583,95+,95+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608584,105+,105+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608586,125+,125+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608587,135+,135+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Verges de réception du joueur au moins (Deondre Johnson (JVS)),2143,72898,1865246307,4914608588,45+,45+,1.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266540,40+,40+,1.9091,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266541,50+,50+,2.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266542,60+,60+,2.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266543,70+,70+,3.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266544,80+,80+,3.85,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266545,90+,90+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266546,100+,100+,6.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266547,110+,110+,8.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266548,120+,120+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Verges de réception du joueur au moins (Luke Gilbertson (JVS)),2143,72898,1865246197,4909266549,30+,30+,1.5264,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840451,80+,80+,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840452,90+,90+,2.3,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840453,100+,100+,2.7,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840454,110+,110+,3.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840455,120+,120+,3.85,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840458,150+,150+,8.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840459,160+,160+,11.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Makai Jackson,Verges de réception du joueur au moins (Makai Jackson (LIB)),2143,72898,1866861575,4910840460,70+,70+,1.6897,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863655013,4901166622,Caden Creel (JacSt) Plus de 1.5,Caden Creel (JacSt) Plus de 1.5,2.7,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863655013,4901166623,Caden Creel (JacSt) moins de 1.5,Caden Creel (JacSt) moins de 1.5,1.3572,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864057553,4902253117,Deondre Johnson (JacSt) Plus de 52.5,Deondre Johnson (JacSt) Plus de 52.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864057553,4902253118,Deondre Johnson (JacSt) moins de 52.5,Deondre Johnson (JacSt) moins de 52.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865257393,4905956264,Jamari Person (Lib) Plus de 40.5,Jamari Person (Lib) Plus de 40.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865257393,4905956265,Jamari Person (Lib) moins de 40.5,Jamari Person (Lib) moins de 40.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865046921,4905401921,Luke Gilbert (JacSt) Plus de 37.5,Luke Gilbert (JacSt) Plus de 37.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865046921,4905401922,Luke Gilbert (JacSt) moins de 37.5,Luke Gilbert (JacSt) moins de 37.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865053745,4905419779,Jamill Williams (JacSt) Plus de 25.5,Jamill Williams (JacSt) Plus de 25.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865053745,4905419780,Jamill Williams (JacSt) moins de 25.5,Jamill Williams (JacSt) moins de 25.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865314407,4906101534,Darius Copeland (Lib) Plus de 24.5,Darius Copeland (Lib) Plus de 24.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865314407,4906101535,Darius Copeland (Lib) moins de 24.5,Darius Copeland (Lib) moins de 24.5,1.8334,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865047861,4905404596,Darius Cannon (JacSt) Plus de 23.5,Darius Cannon (JacSt) Plus de 23.5,1.7693,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865047861,4905404597,Darius Cannon (JacSt) moins de 23.5,Darius Cannon (JacSt) moins de 23.5,1.8334,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865267290,4905979644,Caden Creel (JacSt) Plus de 45.5,Caden Creel (JacSt) Plus de 45.5,1.8334,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865267290,4905979645,Caden Creel (JacSt) moins de 45.5,Caden Creel (JacSt) moins de 45.5,1.7693,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865297206,4906055464,Terron Kellman (Lib) moins de 28.5,Terron Kellman (Lib) moins de 28.5,1.8334,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865297206,4906055463,Terron Kellman (Lib) Plus de 28.5,Terron Kellman (Lib) Plus de 28.5,1.7693,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865313216,4906098659,Jalen Likely (JacSt) Plus de 23.5,Jalen Likely (JacSt) Plus de 23.5,1.8334,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865313216,4906098660,Jalen Likely (JacSt) moins de 23.5,Jalen Likely (JacSt) moins de 23.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865297206,4906055464,Terron Kellman (Lib) moins de 28.5,Terron Kellman (Lib) moins de 28.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865297206,4906055463,Terron Kellman (Lib) Plus de 28.5,Terron Kellman (Lib) Plus de 28.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865321407,4906118118,Jalen Likely (JacSt) Plus de 22.5,Jalen Likely (JacSt) Plus de 22.5,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865321407,4906118119,Jalen Likely (JacSt) moins de 22.5,Jalen Likely (JacSt) moins de 22.5,1.7693,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655071,4901166738,Deondre Johnson (JacSt) Plus de 3.5,Deondre Johnson (JacSt) Plus de 3.5,1.6897,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655071,4901166739,Deondre Johnson (JacSt) moins de 3.5,Deondre Johnson (JacSt) moins de 3.5,1.9524,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865043249,4905393043,Luke Gilbert (JacSt) Plus de 3.5,Luke Gilbert (JacSt) Plus de 3.5,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbert,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865043249,4905393044,Luke Gilbert (JacSt) moins de 3.5,Luke Gilbert (JacSt) moins de 3.5,1.625,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655055,4901166706,Jamari Person (Lib) Plus de 3.5,Jamari Person (Lib) Plus de 3.5,2.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655055,4901166707,Jamari Person (Lib) moins de 3.5,Jamari Person (Lib) moins de 3.5,1.6061,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865047858,4905404590,Jamill Williams (JacSt) Plus de 2.5,Jamill Williams (JacSt) Plus de 2.5,1.625,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865047858,4905404591,Jamill Williams (JacSt) moins de 2.5,Jamill Williams (JacSt) moins de 2.5,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655063,4901166722,Darius Cannon (JacSt) Plus de 2.5,Darius Cannon (JacSt) Plus de 2.5,2.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655063,4901166723,Darius Cannon (JacSt) moins de 2.5,Darius Cannon (JacSt) moins de 2.5,1.6061,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655087,4901166770,Darius Copeland (Lib) Plus de 2.5,Darius Copeland (Lib) Plus de 2.5,2.15,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863655087,4901166771,Darius Copeland (Lib) moins de 2.5,Darius Copeland (Lib) moins de 2.5,1.5715,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863655016,4901166628,Caden Creel (JacSt) Plus de 16.5,Caden Creel (JacSt) Plus de 16.5,1.7408,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863655016,4901166629,Caden Creel (JacSt) moins de 16.5,Caden Creel (JacSt) moins de 16.5,1.9091,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Touchés par la passe du joueur au moins (Deshawn Purdie (LIB)),2138,72893,1865246189,4905926536,2+,2+,2.3,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Touchés par la passe du joueur au moins (Deshawn Purdie (LIB)),2138,72893,1865246189,4905926537,3+,3+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Touchés par la passe du joueur au moins (Deshawn Purdie (LIB)),2138,72893,1865246189,4905926538,4+,4+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Touchés par la passe du joueur au moins (Deshawn Purdie (LIB)),2138,72893,1865246189,4905926539,1+,1+,1.3334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Touchés par la passe du joueur au moins (Caden Creel (JVS)),2138,72893,1865246194,4905926576,3+,3+,4.3,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Touchés par la passe du joueur au moins (Caden Creel (JVS)),2138,72893,1865246194,4905926577,4+,4+,8.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Touchés par la passe du joueur au moins (Caden Creel (JVS)),2138,72893,1865246194,4905926578,1+,1+,1.4546,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Touchés par la passe du joueur au moins (Caden Creel (JVS)),2138,72893,1865246194,4905926575,2+,2+,2.8,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047115,213+,213+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047116,223+,223+,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047117,233+,233+,2.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047118,243+,243+,2.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047119,253+,253+,2.8,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047120,263+,263+,3.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047121,273+,273+,3.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047122,283+,283+,4.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047123,293+,293+,4.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047124,303+,303+,5.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047125,313+,313+,6.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047126,323+,323+,8.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047127,333+,333+,10.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047128,343+,343+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047129,353+,353+,15.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047130,203+,203+,1.6897,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges par la passe du joueur au moins (Caden Creel (JVS)),2136,72891,1865246195,4906047131,193+,193+,1.5264,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927008,187+,187+,1.6897,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927009,177+,177+,1.5264,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926993,197+,197+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926994,207+,207+,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926995,217+,217+,2.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926996,227+,227+,2.45,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926997,237+,237+,2.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926998,247+,247+,3.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905926999,257+,257+,3.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927000,267+,267+,3.85,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927001,277+,277+,4.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927002,287+,287+,5.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927003,297+,297+,6.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927004,307+,307+,7.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927005,317+,317+,8.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927006,327+,327+,10.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges par la passe du joueur au moins (Deshawn Purdie (LIB)),2136,72891,1865246310,4905927007,337+,337+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531525,31+,31+,1.8334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531526,41+,41+,2.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531527,51+,51+,2.8,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531528,61+,61+,3.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531529,71+,71+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531530,81+,81+,6.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531531,91+,91+,10.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531532,101+,101+,15.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531533,111+,111+,21.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531534,21+,21+,1.3077,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deshawn Purdie,Verges au sol du joueur au moins (Deshawn Purdie (LIB)),2140,72895,1865246198,4906531535,11+,11+,1.0834,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931500,76+,76+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931501,86+,86+,2.15,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931502,96+,96+,2.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931503,106+,106+,2.95,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931504,116+,116+,3.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931505,126+,126+,4.4,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931506,136+,136+,5.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931507,146+,146+,7.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931508,156+,156+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931509,66+,66+,1.5264,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Kam Davis,Verges au sol du joueur au moins (Kam Davis (LIB)),2140,72895,1865246309,4910931510,56+,56+,1.3077,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926976,100+,100+,3.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926977,110+,110+,4.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926978,120+,120+,5.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926980,40+,40+,1.5556,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926981,30+,30+,1.3334,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926971,50+,50+,1.9091,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926972,60+,60+,2.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926973,70+,70+,2.35,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926974,80+,80+,2.7,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Caden Creel,Verges au sol du joueur au moins (Caden Creel (JVS)),2140,72895,1865246308,4905926975,90+,90+,3.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926540,25+,25+,1.9091,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926541,35+,35+,2.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926542,45+,45+,3.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926543,55+,55+,5.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926544,65+,65+,8.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926545,75+,75+,15.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926546,85+,85+,26.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jalen Likely,Verges au sol du joueur au moins (Jalen Likely (JVS)),2140,72895,1865246190,4905926547,15+,15+,1.3637,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771439,29+,29+,1.8696,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771440,39+,39+,2.3,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771441,49+,49+,3.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771442,59+,59+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771443,69+,69+,5.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771444,79+,79+,8.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771445,89+,89+,13.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771446,99+,99+,20.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771447,109+,109+,36.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Terron Kellman,Verges au sol du joueur au moins (Terron Kellman (LIB)),2140,72895,1865246196,4906771448,19+,19+,1.3847,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162565,4+,4+,2.35,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162566,5+,5+,3.5,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162567,6+,6+,5.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162568,7+,7+,10.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162569,8+,8+,19.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906162571,3+,3+,1.6667,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamill Williams,Joueur total de réception (Jamill Williams (JVS)) (incl. OT),2142,72897,1865341793,4906165486,2+,2+,1.1429,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926548,4+,4+,1.8,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926549,5+,5+,2.6,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926550,6+,6+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926551,7+,7+,7.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926552,8+,8+,14.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926553,9+,9+,26.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Deondre Johnson,Joueur total de réception (Deondre Johnson (JVS)) (incl. OT),2142,72897,1865246191,4905926554,3+,3+,1.2353,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162572,4+,4+,2.05,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162573,5+,5+,2.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162574,6+,6+,4.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162575,7+,7+,6.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162576,8+,8+,12.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162577,9+,9+,21.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Luke Gilbertson,Joueur total de réception (Luke Gilbertson (JVS)) (incl. OT),2142,72897,1865341794,4906162578,3+,3+,1.3572,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906171959,8+,8+,26.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162549,3+,3+,2.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162550,4+,4+,3.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162551,5+,5+,4.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162552,6+,6+,7.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162553,7+,7+,14.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Copeland,Joueur total de réception (Darius Copeland (LIB)) (incl. OT),2142,72897,1865341791,4906162554,2+,2+,1.3637,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162579,3+,3+,2.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162580,4+,4+,2.7,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162581,5+,5+,3.85,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162582,6+,6+,5.75,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162583,7+,7+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162584,8+,8+,15.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Darius Cannon,Joueur total de réception (Darius Cannon (JVS)) (incl. OT),2142,72897,1865341795,4906162585,2+,2+,1.4167,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162592,3+,3+,1.4167,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162586,4+,4+,2.2,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162587,5+,5+,3.1,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162588,6+,6+,5.25,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162589,7+,7+,9.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162590,8+,8+,18.0,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,Jamari Person,Joueur total de réception (Jamari Person (LIB)) (incl. OT),2142,72897,1865341796,4906162591,9+,9+,36.0,0,False

@@ -1,181 +1,413 @@
 event_id,match,start_date,market_type,market_name,market_type_id,sport_market_id,selection,line,price,odd_id,odd_status,is_main_bet
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,4.5,4896951496,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.1539,4896951497,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,1.8696,4896951492,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,1.8,4896951493,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,2.2,4904382504,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.625,4904382505,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,2.1,4904382508,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,1.6667,4904382509,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,2.15,4904382510,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,1.6451,4904382511,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,1.6897,4904382512,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,2.05,4904382513,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,1.7408,4904382514,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,1.9524,4904382515,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,1.8,4897170686,0,True
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,1.8696,4897170687,0,True
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,2.25,4904382474,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,1.5715,4904382475,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,2.35,4904382476,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,1.5455,4904382477,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.3572,4904382484,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,3.0,4904382485,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.5264,4904382488,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,2.4,4904382489,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.4,4904382490,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,2.75,4904382491,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-19.5),-19.5,2.6,4904382502,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+19.5),-19.5,1.4546,4904382503,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,2.15,4904382504,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.6451,4904382505,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-17.5),-17.5,2.35,4904382506,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+17.5),-17.5,1.5455,4904382507,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,2.0,4904382508,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,1.7143,4904382509,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,2.1,4904382510,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,1.6667,4904382511,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,1.6667,4904382512,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,2.1,4904382513,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,1.7143,4904382514,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,2.0,4904382515,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-18.5),-18.5,2.5,4904382518,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+18.5),-18.5,1.5,4904382519,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-20.5),-20.5,2.7,4904382524,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+20.5),-20.5,1.4167,4904382525,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-21.5),-21.5,3.1,4904382526,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+21.5),-21.5,1.3334,4904382527,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,1.9091,4896951492,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,1.7693,4896951493,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,1.8334,4897170686,0,True
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,1.8334,4897170687,0,True
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.9524,4901021446,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,2.1,4896951494,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,2.15,4904382440,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,1.7408,4901021447,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,1.6667,4896951495,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,1.6451,4904382441,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 47.5,47.5,2.25,4904382412,0,False
-18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 47.5,47.5,1.5715,4904382413,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,3.0,4904382386,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,1.3572,4904382387,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 48.5,48.5,2.1,4904382388,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 48.5,48.5,1.6667,4904382389,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 49.5,49.5,2.0,4904382394,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 49.5,49.5,1.7143,4904382395,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,2.25,4904382396,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,1.5715,4904382397,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 44.5,44.5,2.7,4904382398,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 44.5,44.5,1.4167,4904382399,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,2.1,4896951494,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 43.5,43.5,1.3572,4904382407,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 42.5,42.5,1.3226,4904382408,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 42.5,42.5,3.15,4904382409,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 43.5,43.5,3.0,4904382406,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 45.5,45.5,1.5,4904382411,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 45.5,45.5,2.5,4904382410,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 47.5,47.5,1.5715,4904382413,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 46.5,46.5,2.4,4904382414,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 46.5,46.5,1.5264,4904382415,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 47.5,47.5,2.25,4904382412,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,2.5,4904382417,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,1.6667,4896951495,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.5,4904382416,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,2.6,4904382422,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.4546,4904382423,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.4,4904382428,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,2.75,4904382429,0,False
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.7693,4904382430,0,True
 18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,1.9091,4904382431,0,True
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.1,4896826907,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.625,4896826908,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,1.5264,4904382649,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.4546,4904382647,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.6451,4896826904,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,2.4,4904382648,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,2.6,4904382646,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,2.15,4896826903,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+1.5),1.5,1.5715,4904382680,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,2.25,4904382681,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.25,4904382650,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.5715,4904382651,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.8,4904382652,0,True
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,1.8696,4904382653,0,True
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.7143,4904382654,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,2.0,4904382655,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,1.8334,4904382564,0,True
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,1.8334,4904382565,0,True
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.9091,4904382566,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,1.7693,4904382567,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,1.6897,4904382568,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,2.05,4904382569,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.625,4904382570,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,2.2,4904382571,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 49.5,49.5,1.5715,4904382578,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.7408,4901021458,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 49.5,49.5,2.25,4904382579,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,1.9524,4901021459,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.6451,4896826905,0,False
-18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,2.15,4896826906,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,2.15,4904382440,0,False
+18532940,Liberty Flames vs. Jacksonville State Gamecocks,2026-12-04T23:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,1.6451,4904382441,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.2,4896826907,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.5715,4896826908,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,1.9524,4896826903,0,True
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.7408,4896826904,0,True
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,3.75,4904382626,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,1.2353,4904382627,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+3.5),3.5,1.3572,4904382630,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-3.5),3.5,3.0,4904382631,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+4.5),4.5,1.3125,4904382636,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-4.5),4.5,3.2,4904382637,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,3.0,4904382640,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.3572,4904382641,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,2.85,4904382642,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.3847,4904382643,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,2.7,4904382644,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.4167,4904382645,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,2.35,4904382646,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.5455,4904382647,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,2.2,4904382648,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,1.625,4904382649,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.1,4904382650,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.6667,4904382651,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.6897,4904382652,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,2.05,4904382653,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.6451,4904382654,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,2.15,4904382655,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+5.5),5.5,1.2858,4904382662,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-5.5),5.5,3.4,4904382663,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,3.5,4904382672,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,1.2667,4904382673,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.2858,4904382674,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,3.4,4904382675,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+1.5),1.5,1.5264,4904382680,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,2.4,4904382681,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+2.5),2.5,1.4762,4904382682,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-2.5),2.5,2.55,4904382683,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.8,4901021458,0,True
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,1.8696,4901021459,0,True
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.6897,4896826905,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,2.05,4896826906,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 46.5,46.5,2.6,4904382556,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 46.5,46.5,1.4546,4904382557,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.5455,4904382558,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,2.35,4904382559,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 48.5,48.5,2.25,4904382560,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 48.5,48.5,1.5715,4904382561,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,1.4348,4904382562,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,2.65,4904382563,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,1.9091,4904382564,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,1.7693,4904382565,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,2.0,4904382566,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,1.7143,4904382567,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,1.6667,4904382568,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,2.1,4904382569,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.5715,4904382570,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,2.25,4904382571,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,2.5,4904382572,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.5,4904382573,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,2.85,4904382574,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.3847,4904382575,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 47.5,47.5,1.5264,4904382576,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 47.5,47.5,2.4,4904382577,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 49.5,49.5,1.6451,4904382578,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 49.5,49.5,2.15,4904382579,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 44.5,44.5,1.3637,4904382580,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 44.5,44.5,2.9,4904382581,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 45.5,45.5,2.65,4904382582,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 45.5,45.5,1.4348,4904382583,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 43.5,43.5,1.3125,4904382584,0,False
+18532725,Georgia Southern Eagles vs. Louisiana Tech Bulldogs,2026-12-05T00:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 43.5,43.5,3.2,4904382585,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.1112,4863784412,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,5.25,4863784413,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,1.7693,4897838048,0,True
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+18.5),-18.5,1.6897,4904372296,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-18.5),-18.5,2.05,4904372297,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,2.05,4897140077,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,1.6897,4897140078,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-19.5),-19.5,2.1,4904372302,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,1.4,4904372276,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,2.75,4904372277,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+17.5),-17.5,1.8,4904372280,0,True
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-17.5),-17.5,1.8696,4904372281,0,True
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-24.5),-24.5,2.85,4904372284,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+24.5),-24.5,1.3847,4904372285,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-25.5),-25.5,3.1,4904372286,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+25.5),-25.5,1.3334,4904372287,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-20.5),-20.5,2.15,4904372288,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+20.5),-20.5,1.6451,4904372289,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-21.5),-21.5,2.35,4904372290,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+21.5),-21.5,1.5455,4904372291,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-22.5),-22.5,2.5,4904372292,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+22.5),-22.5,1.5,4904372293,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-23.5),-23.5,2.6,4904372294,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+23.5),-23.5,1.4546,4904372295,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+18.5),-18.5,1.7408,4904372296,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-18.5),-18.5,1.9524,4904372297,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,2.5,4904372298,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,1.5,4904372299,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+19.5),-19.5,1.6667,4904372301,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-19.5),-19.5,2.1,4904372302,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,2.6,4904372303,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,1.4546,4904372304,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,2.35,4904372305,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,1.5455,4904372307,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,2.25,4904372309,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+17.5),-17.5,1.7693,4904372280,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,1.5715,4904372311,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,1.9524,4863784408,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,1.7408,4863784409,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.9091,4897838047,0,True
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-17.5),-17.5,1.9091,4904372281,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,2.2,4904372256,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,1.625,4904372257,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,2.1,4904372266,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,1.7693,4904372235,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,2.05,4863784408,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,1.6897,4863784409,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.9524,4897838047,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,1.7408,4897838048,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,2.1,4897140077,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,1.6667,4897140078,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.9091,4904372234,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.6667,4904372267,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,1.7693,4904372235,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 65.5,65.5,1.3572,4904372238,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 65.5,65.5,3.0,4904372239,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,2.0,4904372240,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.7143,4904372241,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 60.5,60.5,1.625,4904372248,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 60.5,60.5,2.2,4904372249,0,False
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.8334,4863784410,0,True
-18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.8334,4863784411,0,True
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 63.5,63.5,2.6,4904372242,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 63.5,63.5,1.4546,4904372243,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 62.5,62.5,2.5,4904372244,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 62.5,62.5,1.5,4904372245,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 61.5,61.5,2.3,4904372246,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 61.5,61.5,1.5556,4904372247,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 60.5,60.5,1.6451,4904372248,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 60.5,60.5,2.15,4904372249,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 64.5,64.5,1.4167,4904372252,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 64.5,64.5,2.7,4904372253,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,2.2,4904372256,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,1.625,4904372257,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.5556,4904372258,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,2.3,4904372259,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,1.5264,4904372260,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,2.4,4904372261,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.4762,4904372262,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,2.55,4904372263,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.3847,4904372264,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,2.85,4904372265,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,2.1,4904372266,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.6667,4904372267,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 49.5,49.5,1.3572,4904372268,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 49.5,49.5,3.0,4904372269,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,1.9524,4880364477,0,False
 18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,1.7408,4880364478,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.1,4886580712,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.625,4886580713,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.15,4904382941,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,1.5715,4904382946,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,2.25,4904382947,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.5455,4904382952,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,2.35,4904382953,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,2.1,4904382954,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.6667,4904382955,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.7143,4904382956,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,2.0,4904382957,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+1.5),1.5,1.5715,4904382928,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,2.25,4904382929,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.6451,4904382940,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,1.9091,4886580732,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.7693,4886580733,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 60.5,60.5,1.7408,4896698596,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 60.5,60.5,1.9524,4896698597,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,1.625,4904382886,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,2.2,4904382887,0,False
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.8334,4863784410,0,True
+18463312,Boise State Broncos vs. San Diego State Aztecs,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.8334,4863784411,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.0,4886580712,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.6897,4886580713,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,3.4,4904382976,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.2858,4904382977,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+2.5),2.5,1.5556,4904382924,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-2.5),2.5,2.3,4904382925,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+3.5),3.5,1.4348,4904382926,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-3.5),3.5,2.65,4904382927,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+1.5),1.5,1.625,4904382928,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,2.2,4904382929,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-6.5),6.5,3.2,4904382930,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+6.5),6.5,1.3125,4904382931,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+4.5),4.5,1.3847,4904382934,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-4.5),4.5,2.85,4904382935,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-5.5),5.5,3.0,4904382936,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+5.5),5.5,1.3572,4904382937,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.3572,4904382938,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,3.0,4904382939,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.625,4904382940,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.2,4904382941,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,1.5556,4904382946,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,2.3,4904382947,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.3847,4904382950,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,2.85,4904382951,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.5,4904382952,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,2.5,4904382953,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,1.9524,4904382954,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.7408,4904382955,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.6667,4904382956,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,2.1,4904382957,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.3334,4904382958,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,3.1,4904382959,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,1.8696,4886580732,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.8,4886580733,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,3.5,4904382974,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,1.2667,4904382975,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 61.5,61.5,1.8334,4901021454,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 64.5,64.5,2.15,4904382894,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 61.5,61.5,1.8334,4901021455,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 64.5,64.5,1.6451,4904382895,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 67.5,67.5,2.55,4904382876,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 67.5,67.5,1.4762,4904382877,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 69.5,69.5,2.85,4904382878,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 69.5,69.5,1.3847,4904382879,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 66.5,66.5,2.4,4904382880,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 66.5,66.5,1.5264,4904382881,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 68.5,68.5,2.65,4904382884,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 68.5,68.5,1.4348,4904382885,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,1.6451,4904382886,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,2.15,4904382887,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 65.5,65.5,2.3,4904382888,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 65.5,65.5,1.5556,4904382889,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.4762,4904382892,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,2.55,4904382893,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 64.5,64.5,2.1,4904382894,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 64.5,64.5,1.6667,4904382895,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,2.7,4904382898,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,1.4167,4904382899,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 63.5,63.5,2.05,4904382900,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 63.5,63.5,1.6897,4904382901,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.3637,4904382904,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,2.9,4904382905,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 62.5,62.5,1.9091,4904382906,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 62.5,62.5,1.7693,4904382907,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,1.6897,4890334397,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,2.05,4890334398,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 60.5,60.5,1.7408,4896698596,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 60.5,60.5,1.9524,4896698597,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,1.5,4886580714,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,2.5,4886580715,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.5556,4890236788,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,2026-12-05T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,2.3,4890236789,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,3.05,4900246064,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.3125,4900246065,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.9524,4902070562,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.7408,4902070563,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,2.9,4904382722,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,1.3637,4904382723,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.6667,4904382726,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,2.1,4904382727,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,1.625,4904382704,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,2.2,4904382705,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.9524,4900246066,0,True
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,2.05,4904382707,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,2.3,4904382739,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.7408,4900246067,0,True
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.6897,4904382706,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.5556,4904382738,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,2.1,4904382712,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.6667,4904382713,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,3.1,4904382728,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,1.3334,4904382729,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,2.75,4904382732,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.4,4904382733,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,2.4,4904382734,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,1.5264,4904382735,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,3.0,4904382736,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.3572,4904382737,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.5715,4904382738,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,2.25,4904382739,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,1.5264,4904382740,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,2.4,4904382741,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,1.4546,4904382742,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,2.6,4904382743,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,3.2,4904382744,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.3125,4904382745,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,2.0,4902070562,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.7143,4902070563,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.9091,4900246066,0,True
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.7693,4900246067,0,True
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,1.5715,4904382704,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,2.25,4904382705,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.7143,4904382706,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,2.0,4904382707,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,2.15,4904382712,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.6451,4904382713,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+1.5),1.5,1.2858,4904382714,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,3.4,4904382715,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,1.5,4904382716,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,2.5,4904382717,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 39.5,39.5,1.8334,4902070560,0,True
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 36.5,36.5,2.25,4904382782,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 39.5,39.5,1.8334,4902070561,0,True
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 40.5,40.5,1.9524,4901018787,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 40.5,40.5,1.7408,4901018786,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 38.5,38.5,1.9091,4904382815,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 42.5,42.5,2.25,4900286439,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 40.5,40.5,1.9524,4901018787,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 41.5,41.5,1.6451,4900306733,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 31.5,31.5,1.3334,4904382766,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 41.5,41.5,2.15,4900306734,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 31.5,31.5,3.1,4904382767,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 43.5,43.5,2.4,4900246068,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 43.5,43.5,1.5264,4900246069,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 33.5,33.5,1.4167,4904382774,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 33.5,33.5,2.7,4904382775,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 46.5,46.5,1.3637,4904382778,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 46.5,46.5,2.9,4904382779,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 36.5,36.5,2.25,4904382782,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 36.5,36.5,1.5715,4904382783,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 32.5,32.5,1.3572,4904382784,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 32.5,32.5,3.0,4904382785,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 47.5,47.5,1.3125,4904382788,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 47.5,47.5,3.2,4904382789,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 37.5,37.5,2.05,4904382792,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 37.5,37.5,1.6897,4904382793,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 42.5,42.5,1.5715,4900286438,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 41.5,41.5,1.625,4900306733,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 41.5,41.5,2.2,4900306734,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 44.5,44.5,2.6,4904382794,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 44.5,44.5,1.4546,4904382795,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 34.5,34.5,1.4762,4904382800,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 34.5,34.5,2.55,4904382801,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 45.5,45.5,2.85,4904382808,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 45.5,45.5,1.3847,4904382809,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 35.5,35.5,1.5264,4904382810,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 35.5,35.5,2.4,4904382811,0,False
 18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 38.5,38.5,1.7693,4904382814,0,False
-18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 36.5,36.5,1.5715,4904382783,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.5556,4863789240,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.25,4863789241,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.6897,4864071812,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,2.05,4864071813,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.05,4901421639,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.6897,4901421640,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,1.8696,4901421661,0,True
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.8,4901421662,0,True
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 38.5,38.5,1.9091,4904382815,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 42.5,42.5,1.5715,4900286438,0,False
+18540176,NOUVEAU MEXIQUE vs. DAKOTA DU NORD ETAT DU BISON,2026-12-05T02:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 42.5,42.5,2.25,4900286439,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.5715,4863789240,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.2,4863789241,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,2.2,4901421665,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,1.625,4901421666,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,2.65,4901421667,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-2.5),-2.5,1.7143,4864071812,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,2.35,4901421669,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+2.5),-2.5,2.0,4864071813,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,2.1,4901421639,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,1.6667,4901421640,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.5455,4901421670,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.4348,4901421668,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.6451,4901421623,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,2.15,4901421624,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,1.9524,4901421661,0,True
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,1.7408,4901421662,0,True
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.7693,4901421719,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,2.1,4901421740,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,1.6667,4901421741,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,2.25,4901421744,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.5715,4901421745,0,False
 18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 58.5,58.5,1.6897,4897716115,0,False
 18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 58.5,58.5,2.05,4897716116,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.8696,4863789238,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,1.8,4863789239,0,False
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.8,4867998398,0,True
-18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.8696,4867998399,0,True
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,2.2,4901421749,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.9091,4901421718,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,1.8,4863789239,0,True
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.8696,4863789238,0,True
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.625,4901421748,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.7693,4867998398,0,False
+18462736,Miami Hurricanes vs. Wake Forest Demon Deacons,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.9091,4867998399,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,1.3125,4891197565,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,3.05,4891197566,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-5.5),5.5,1.625,4904372324,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+5.5),5.5,2.2,4904372325,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-6.5),6.5,1.6897,4904372358,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+6.5),6.5,2.05,4904372359,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-7.5),7.5,1.9091,4901021390,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+7.5),7.5,1.7693,4901021391,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-8.5),8.5,1.9524,4904372340,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+8.5),8.5,1.7408,4904372341,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-9.5),9.5,2.0,4904372332,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+9.5),9.5,1.7143,4904372333,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-7.5),7.5,1.8334,4901021390,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+7.5),7.5,1.8334,4901021391,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+4.5),4.5,2.3,4904372335,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-4.5),4.5,1.5556,4904372334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-8.5),8.5,1.9091,4904372340,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+8.5),8.5,1.7693,4904372341,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-10.5),10.5,2.2,4904372348,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+10.5),10.5,1.625,4904372349,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 49.5,49.5,1.8696,4891197568,0,True
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 48.5,48.5,1.8,4904372388,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 48.5,48.5,1.8696,4904372389,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.9524,4904372374,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,1.7408,4904372375,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 46.5,46.5,1.6451,4904372390,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 46.5,46.5,2.15,4904372391,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 47.5,47.5,1.7143,4904372372,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 47.5,47.5,2.0,4904372373,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,2.0,4904372374,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,1.7143,4904372375,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,1.6451,4904372376,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,2.15,4904372377,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,1.5715,4904372378,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,2.25,4904372379,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 49.5,49.5,1.8,4891197567,0,True
 18535235,Youngstown State Penguins vs. Tennessee Tech Golden Eagles,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,3.85,4909659043,0,False
 18535235,Youngstown State Penguins vs. Tennessee Tech Golden Eagles,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.2,4909659044,0,False
@@ -185,16 +417,18 @@ event_id,match,start_date,market_type,market_name,market_type_id,sport_market_id
 18535235,Youngstown State Penguins vs. Tennessee Tech Golden Eagles,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 62.5,62.5,1.8334,4909659052,0,True
 18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,3.3,4909659001,0,False
 18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,1.2667,4909659002,0,False
-18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+7.5),7.5,1.8334,4909658997,0,True
-18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-7.5),7.5,1.8334,4909658998,0,True
-18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.8334,4909659000,0,True
-18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.8334,4909658999,0,True
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+7.5),7.5,1.7693,4915826426,0,True
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (+8.5),8.5,1.6897,4910052691,7,False
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-8.5),8.5,2.05,4910052692,7,False
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-7.5),7.5,1.9091,4915826427,0,True
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.7693,4909659000,0,True
+18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,1.9091,4909658999,0,True
 18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,5.25,4909664002,0,False
 18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.1112,4909664003,0,False
-18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.8696,4909664004,0,True
-18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,1.8,4909664005,0,True
-18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.9091,4909664044,0,True
-18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,1.7693,4909664045,0,True
+18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.8334,4909664004,0,True
+18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,1.8334,4909664005,0,True
+18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.8334,4916124411,0,True
+18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,1.8334,4916124412,0,True
 18535237,Lamar Cardinals vs. Austin Peay State Governors,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,1.7693,4909664121,0,False
 18535237,Lamar Cardinals vs. Austin Peay State Governors,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.9091,4909664122,0,False
 18535237,Lamar Cardinals vs. Austin Peay State Governors,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (-1.5),1.5,1.8334,4909664128,0,True
@@ -203,10 +437,10 @@ event_id,match,start_date,market_type,market_name,market_type_id,sport_market_id
 18535237,Lamar Cardinals vs. Austin Peay State Governors,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.8334,4909664126,0,True
 18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,1.9091,4909667347,0,False
 18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.7693,4909667348,0,False
-18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,1.8,4909667470,0,True
-18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.8696,4909667471,0,True
-18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 50.5,50.5,1.8334,4909667446,0,True
-18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 50.5,50.5,1.8334,4909667447,0,True
+18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+1.5),-1.5,1.7693,4909667470,0,True
+18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-1.5),-1.5,1.9091,4909667471,0,True
+18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 48.5,48.5,1.8334,4916103189,0,True
+18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 48.5,48.5,1.8334,4916103190,0,True
 18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.0834,4909658616,0,False
 18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,6.0,4909658617,0,False
 18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-18.5),-18.5,1.8334,4909658618,0,True
@@ -221,55 +455,105 @@ event_id,match,start_date,market_type,market_name,market_type_id,sport_market_id
 18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.9524,4909667332,0,True
 18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.25,4892130539,0,False
 18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,3.4,4892130540,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.8696,4897108803,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,1.8,4897108804,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,1.8334,4897136678,0,True
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.8334,4897136679,0,True
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,2.05,4904383258,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.6897,4904383259,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 43.5,43.5,1.9524,4904383200,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 43.5,43.5,1.7408,4904383201,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 44.5,44.5,1.8334,4892130541,0,True
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 44.5,44.5,1.8334,4892130542,0,True
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 45.5,45.5,1.7143,4904383196,0,False
-18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 45.5,45.5,2.0,4904383197,0,False
-18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.65,4909667291,0,False
-18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.4,4909667292,0,False
-18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.8,4909667296,0,True
-18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.8696,4909667295,0,True
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,2.25,4904383266,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.5715,4904383267,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,1.8696,4897108804,0,True
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,2.25,4904383237,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,1.9091,4897136678,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.8,4897108803,0,True
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.7693,4897136679,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,1.5715,4904383236,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,2.15,4904383278,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.8,4892130543,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.6451,4904383279,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.8696,4892130544,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-10.5),-10.5,2.1,4904383258,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+10.5),-10.5,1.6667,4904383259,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 43.5,43.5,1.8696,4904383200,0,True
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 43.5,43.5,1.8,4904383201,0,True
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 44.5,44.5,1.9091,4892130541,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 44.5,44.5,1.7693,4892130542,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 40.5,40.5,2.3,4904383188,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 40.5,40.5,1.5556,4904383189,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 46.5,46.5,2.15,4904383190,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 46.5,46.5,1.6451,4904383191,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 41.5,41.5,2.1,4904383194,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 41.5,41.5,1.6667,4904383195,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 45.5,45.5,1.6667,4904383196,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 45.5,45.5,2.1,4904383197,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 42.5,42.5,2.0,4904383198,0,False
+18524466,GEORGIE BULLDOGS vs. Texas Longhorns,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 42.5,42.5,1.7143,4904383199,0,False
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.9,4909667291,0,False
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.3449,4909667292,0,False
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.9091,4915790434,0,True
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.7693,4915790435,0,True
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.7408,4910084158,7,False
+18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.9524,4910084159,7,False
 18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 67.5,67.5,1.8334,4909667297,0,True
 18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 67.5,67.5,1.8334,4909667298,0,True
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.3125,4897133531,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,3.05,4897133532,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.7408,4904383008,0,True
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.9524,4904383009,0,True
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,1.9524,4897133551,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.7408,4897133552,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.6667,4904383058,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,2.1,4904383059,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.3334,4897133531,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,2.95,4897133532,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-6.5),-6.5,1.8,4904383008,0,True
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+6.5),-6.5,1.8696,4904383009,0,True
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,2.15,4901423658,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.6451,4901423659,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,2.2,4904383054,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-7.5),-7.5,2.05,4897133551,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-3.5),-3.5,1.5715,4904383056,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+3.5),-3.5,2.25,4904383057,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-5.5),-5.5,1.7143,4904383058,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+5.5),-5.5,2.0,4904383059,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+7.5),-7.5,1.6897,4897133552,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.625,4904383055,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-4.5),-4.5,1.6667,4904383062,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+4.5),-4.5,2.1,4904383063,0,False
 18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 54.5,54.5,1.8696,4903387457,0,True
 18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 54.5,54.5,1.8,4903387458,0,True
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,2.0,4897133553,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.7143,4897133554,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.7408,4904383070,0,False
-18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.9524,4904383071,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.1112,4897590325,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,5.25,4897590326,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,1.9091,4897835272,0,True
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,1.7693,4897835273,0,True
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,1.7143,4897590323,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,2.0,4897590324,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,1.9524,4904382359,0,False
-18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,1.7408,4904382360,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 57.5,57.5,2.1,4904383069,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 53.5,53.5,2.05,4897133553,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 53.5,53.5,1.6897,4897133554,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 52.5,52.5,2.1,4901021396,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 52.5,52.5,1.6667,4901021397,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 57.5,57.5,1.6667,4904383068,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 56.5,56.5,1.7143,4904383066,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 56.5,56.5,2.0,4904383067,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 51.5,51.5,2.2,4901743420,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 51.5,51.5,1.625,4901743421,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 55.5,55.5,1.7693,4904383070,0,False
+18533580,UT San Antonio Roadrunners vs. North Texas,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 55.5,55.5,1.9091,4904383071,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.125,4897590325,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,5.0,4897590326,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-16.5),-16.5,2.05,4904382339,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+16.5),-16.5,1.6897,4904382340,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+13.5),-13.5,1.9524,4897835272,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-13.5),-13.5,1.7408,4897835273,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-17.5),-17.5,2.25,4904382347,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+17.5),-17.5,1.5715,4904382348,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-12.5),-12.5,1.6667,4897590323,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-11.5),-11.5,1.6451,4904382324,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-15.5),-15.5,1.9091,4904382357,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+11.5),-11.5,2.15,4904382323,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-14.5),-14.5,1.8696,4904382359,0,True
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+12.5),-12.5,2.1,4897590324,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+14.5),-14.5,1.8,4904382360,0,True
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+15.5),-15.5,1.7693,4904382358,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 38.5,38.5,1.8,4901734080,0,True
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 40.5,40.5,1.6667,4904382307,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 40.5,40.5,2.1,4904382308,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 35.5,35.5,1.625,4904382257,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 39.5,39.5,1.9524,4897590321,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 36.5,36.5,1.6667,4904382291,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 35.5,35.5,2.2,4904382258,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 36.5,36.5,2.1,4904382292,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 39.5,39.5,1.7408,4897590322,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 37.5,37.5,1.7693,4904382263,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 37.5,37.5,1.9091,4904382264,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 41.5,41.5,1.5556,4904382299,0,False
+18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 41.5,41.5,2.3,4904382300,0,False
 18535138,Indiana Hoosiers vs. UCLA Bruins,2026-12-06T01:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 38.5,38.5,1.8696,4901734079,0,True
 18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,2,,3.6,4909674558,0,False
 18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,moneyline,Vainqueur (prolongations incluses),219,70793,1,,1.2353,4909674559,0,False
-18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+9.5),-9.5,1.8,4909674560,0,True
-18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-9.5),-9.5,1.8696,4909674561,0,True
+18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,Écart (prolongation incluse),223,70799,1 (-8.5),-8.5,1.8334,4916124386,0,True
+18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,Écart (prolongation incluse),223,70799,2 (+8.5),-8.5,1.8334,4916124387,0,True
 18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Total (prolongations incluses),225,70803,Moins de 59.5,59.5,1.7693,4909674562,0,True
 18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Total (prolongations incluses),225,70803,Plus de 59.5,59.5,1.9091,4909674563,0,True

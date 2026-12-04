@@ -1,41 +1,331 @@
 event_id,match,player,market,market_type_id,sport_market_id,child_market_id,odd_id,selection,line,price,odd_status,is_main_bet
-18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863974338,4902003398,Devon Dampier (UTAH) Plus de 239.5,Devon Dampier (UTAH) Plus de 239.5,1.8334,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863974338,4902003399,Devon Dampier (UTAH) moins de 239.5,Devon Dampier (UTAH) moins de 239.5,1.7693,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863991556,4902041096,Thomas Castellanos (TTU) Plus de 220.5,Thomas Castellanos (TTU) Plus de 220.5,1.7693,0,True
-18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863991556,4902041097,Thomas Castellanos (TTU) moins de 220.5,Thomas Castellanos (TTU) moins de 220.5,1.8334,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863961705,4901965163,Devon Dampier (UTAH) Plus de 238.5,Devon Dampier (UTAH) Plus de 238.5,1.8334,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1863961705,4901965164,Devon Dampier (UTAH) moins de 238.5,Devon Dampier (UTAH) moins de 238.5,1.7693,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1864057929,4902253993,Thomas Castellanos (TTU) Plus de 224.5,Thomas Castellanos (TTU) Plus de 224.5,1.8334,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1864057929,4902253994,Thomas Castellanos (TTU) moins de 224.5,Thomas Castellanos (TTU) moins de 224.5,1.7693,0,True
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663668,20+,20+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663669,30+,30+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663670,40+,40+,2.55,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663671,50+,50+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663672,60+,60+,3.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663673,70+,70+,4.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663674,80+,80+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663675,90+,90+,7.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663676,100+,100+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Verges de réception du joueur au moins (Ricky Johnson (UTH)),2143,72898,1865246868,4915663677,10+,10+,1.3334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627406,22+,22+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627407,32+,32+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627408,42+,42+,2.55,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627409,52+,52+,3.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627410,62+,62+,3.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627411,72+,72+,4.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627412,82+,82+,6.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627413,92+,92+,8.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Verges de réception du joueur au moins (Noah Bennee (UTH)),2143,72898,1865247016,4915627415,12+,12+,1.3449,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929088,26+,26+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929089,36+,36+,2.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929090,46+,46+,2.95,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929091,56+,56+,3.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929092,66+,66+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929093,76+,76+,7.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929094,86+,86+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929095,96+,96+,19.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929096,106+,106+,31.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Verges de réception du joueur au moins (Micah Hudson (TT)),2143,72898,1865246860,4905929097,16+,16+,1.4167,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784627,33+,33+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784628,43+,43+,2.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784629,53+,53+,2.7,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784630,63+,63+,3.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784631,73+,73+,4.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784633,83+,83+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784634,93+,93+,8.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784635,103+,103+,11.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784636,113+,113+,17.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Verges de réception du joueur au moins (Creed Whittemore (UTH)),2143,72898,1865246858,4915784637,23+,23+,1.4546,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627424,113+,113+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627425,23+,23+,1.4762,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627416,33+,33+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627417,43+,43+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627418,53+,53+,2.55,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627419,63+,63+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627420,73+,73+,3.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627421,83+,83+,4.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627422,93+,93+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Verges de réception du joueur au moins (Larry Simmons (UTH)),2143,72898,1868062041,4915627423,103+,103+,7.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929123,60+,60+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929124,70+,70+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929125,80+,80+,2.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929126,90+,90+,3.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929127,100+,100+,3.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929128,110+,110+,4.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929129,120+,120+,6.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Verges de réception du joueur au moins (Kenny Johnson (TT)),2143,72898,1865246864,4905929132,50+,50+,1.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271463,38+,38+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271464,48+,48+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271465,58+,58+,2.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271466,68+,68+,3.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271467,78+,78+,3.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271468,88+,88+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271469,98+,98+,6.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271470,108+,108+,8.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271471,118+,118+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Verges de réception du joueur au moins (Terrance Carter (TT)),2143,72898,1865246873,4909271472,28+,28+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929184,92+,92+,3.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929186,112+,112+,5.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929187,122+,122+,6.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929188,132+,132+,9.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929189,142+,142+,13.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929190,52+,52+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929181,62+,62+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929182,72+,72+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Verges de réception du joueur au moins (Braden Pegan (UTH)),2143,72898,1865246871,4905929183,82+,82+,2.65,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905940550,97+,97+,16.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929173,17+,17+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929174,27+,27+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929175,37+,37+,2.7,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929176,47+,47+,3.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929177,57+,57+,4.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929178,67+,67+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929179,77+,77+,7.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges de réception du joueur au moins (J'Koby Williams (TT)),2143,72898,1865246870,4905929180,87+,87+,11.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532320,98+,98+,20.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532312,18+,18+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532313,28+,28+,2.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532314,38+,38+,2.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532315,48+,48+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532316,58+,58+,4.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532317,68+,68+,6.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532318,78+,78+,9.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges de réception du joueur au moins (Wayshawn Parker (UTH)),2143,72898,1868260197,4916532319,88+,88+,13.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467552,79+,79+,16.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467553,89+,89+,26.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467546,19+,19+,2.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467547,29+,29+,2.9,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467548,39+,39+,3.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467549,49+,49+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467550,59+,59+,7.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Hunter Andrews,Verges de réception du joueur au moins (Hunter Andrews (UTH)),2143,72898,1868238687,4916467551,69+,69+,11.0,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863652873,4901162268,Devon Dampier (UTAH) Plus de 1.5,Devon Dampier (UTAH) Plus de 1.5,1.6667,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863652873,4901162269,Devon Dampier (UTAH) moins de 1.5,Devon Dampier (UTAH) moins de 1.5,1.9524,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863652754,4901162030,Thomas Castellanos (TTU) Plus de 1.5,Thomas Castellanos (TTU) Plus de 1.5,1.6667,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863652754,4901162031,Thomas Castellanos (TTU) moins de 1.5,Thomas Castellanos (TTU) moins de 1.5,1.9524,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863976372,4902008457,Kenny Johnson (TTU) Plus de 65.5,Kenny Johnson (TTU) Plus de 65.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863976372,4902008458,Kenny Johnson (TTU) moins de 65.5,Kenny Johnson (TTU) moins de 65.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863999021,4902059504,Kenny Johnson (TTU) moins de 62.5,Kenny Johnson (TTU) moins de 62.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863999021,4902059503,Kenny Johnson (TTU) Plus de 62.5,Kenny Johnson (TTU) Plus de 62.5,1.7693,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652841,4901162204,Braden Pegan (UTAH) Plus de 61.5,Braden Pegan (UTAH) Plus de 61.5,1.8334,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652841,4901162205,Braden Pegan (UTAH) moins de 61.5,Braden Pegan (UTAH) moins de 61.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863997334,4902055329,Terrance Carter (TTU) Plus de 36.5,Terrance Carter (TTU) Plus de 36.5,1.8,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863997334,4902055330,Terrance Carter (TTU) moins de 36.5,Terrance Carter (TTU) moins de 36.5,1.8,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865263506,4905970641,Creed Whittemore (UTAH) Plus de 32.5,Creed Whittemore (UTAH) Plus de 32.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865263506,4905970642,Creed Whittemore (UTAH) moins de 32.5,Creed Whittemore (UTAH) moins de 32.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868486157,4916179923,Larry Simmons (UTAH) Plus de 30.5,Larry Simmons (UTAH) Plus de 30.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868486157,4916179924,Larry Simmons (UTAH) moins de 30.5,Larry Simmons (UTAH) moins de 30.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865259722,4905961528,Micah Hudson (TTU) Plus de 23.5,Micah Hudson (TTU) Plus de 23.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865259722,4905961529,Micah Hudson (TTU) moins de 23.5,Micah Hudson (TTU) moins de 23.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863674078,4901239244,Noah Bennee (UTAH) Plus de 20.5,Noah Bennee (UTAH) Plus de 20.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863674078,4901239245,Noah Bennee (UTAH) moins de 20.5,Noah Bennee (UTAH) moins de 20.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868465743,4916128084,Wayshawn Parker (UTAH) Plus de 16.5,Wayshawn Parker (UTAH) Plus de 16.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868465743,4916128085,Wayshawn Parker (UTAH) moins de 16.5,Wayshawn Parker (UTAH) moins de 16.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863993597,4902045577,J'Koby Williams (TTU) Plus de 15.5,J'Koby Williams (TTU) Plus de 15.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863993597,4902045578,J'Koby Williams (TTU) moins de 15.5,J'Koby Williams (TTU) moins de 15.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868485265,4916177928,Ricky Johnson (UTAH) moins de 15.5,Ricky Johnson (UTAH) moins de 15.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868485265,4916177927,Ricky Johnson (UTAH) Plus de 15.5,Ricky Johnson (UTAH) Plus de 15.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863999420,4902060438,Terrance Carter (TTU) Plus de 37.5,Terrance Carter (TTU) Plus de 37.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863999420,4902060439,Terrance Carter (TTU) moins de 37.5,Terrance Carter (TTU) moins de 37.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865350183,4906182452,Creed Whittemore (UTAH) Plus de 31.5,Creed Whittemore (UTAH) Plus de 31.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865350183,4906182453,Creed Whittemore (UTAH) moins de 31.5,Creed Whittemore (UTAH) moins de 31.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868470781,4916140032,Larry Simmons (UTAH) Plus de 29.5,Larry Simmons (UTAH) Plus de 29.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868470781,4916140033,Larry Simmons (UTAH) moins de 29.5,Larry Simmons (UTAH) moins de 29.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1866136871,4908938893,Micah Hudson (TTU) Plus de 24.5,Micah Hudson (TTU) Plus de 24.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1866136871,4908938894,Micah Hudson (TTU) moins de 24.5,Micah Hudson (TTU) moins de 24.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652788,4901162098,Noah Bennee (UTAH) Plus de 19.5,Noah Bennee (UTAH) Plus de 19.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652788,4901162099,Noah Bennee (UTAH) moins de 19.5,Noah Bennee (UTAH) moins de 19.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868466880,4916130858,Wayshawn Parker (UTAH) Plus de 17.5,Wayshawn Parker (UTAH) Plus de 17.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868466880,4916130859,Wayshawn Parker (UTAH) moins de 17.5,Wayshawn Parker (UTAH) moins de 17.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864000664,4902063602,J'Koby Williams (TTU) Plus de 16.5,J'Koby Williams (TTU) Plus de 16.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864000664,4902063603,J'Koby Williams (TTU) moins de 16.5,J'Koby Williams (TTU) moins de 16.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1870660290,4923292174,Ricky Johnson (UTAH) Plus de 14.5,Ricky Johnson (UTAH) Plus de 14.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1870660290,4923292175,Ricky Johnson (UTAH) moins de 14.5,Ricky Johnson (UTAH) moins de 14.5,1.8334,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Jett Carpenter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652746,4901162014,Jett Carpenter (TTU) Plus de 0.5,Jett Carpenter (TTU) Plus de 0.5,1.9524,0,False
 18514100,Utah Utes vs. Texas Tech Red Raiders,Jett Carpenter,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1863652746,4901162015,Jett Carpenter (TTU) moins de 0.5,Jett Carpenter (TTU) moins de 0.5,1.6667,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1864000665,4902063604,J'Koby Williams (TTU) Plus de 78.5,J'Koby Williams (TTU) Plus de 78.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1864000665,4902063605,J'Koby Williams (TTU) moins de 78.5,J'Koby Williams (TTU) moins de 78.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868549050,4916352389,Devon Dampier (UTAH) Plus de 70.5,Devon Dampier (UTAH) Plus de 70.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868549050,4916352390,Devon Dampier (UTAH) moins de 70.5,Devon Dampier (UTAH) moins de 70.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1867991515,4914797852,Thomas Castellanos (TTU) Plus de 66.5,Thomas Castellanos (TTU) Plus de 66.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1867991515,4914797853,Thomas Castellanos (TTU) moins de 66.5,Thomas Castellanos (TTU) moins de 66.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865350186,4906182458,Wayshawn Parker (UTAH) Plus de 56.5,Wayshawn Parker (UTAH) Plus de 56.5,1.8334,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865350186,4906182459,Wayshawn Parker (UTAH) moins de 56.5,Wayshawn Parker (UTAH) moins de 56.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Daniel Bray,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868549052,4916352393,Daniel Bray (UTAH) Plus de 32.5,Daniel Bray (UTAH) Plus de 32.5,1.7693,0,False
-18514100,Utah Utes vs. Texas Tech Red Raiders,Daniel Bray,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868549052,4916352394,Daniel Bray (UTAH) moins de 32.5,Daniel Bray (UTAH) moins de 32.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1864001610,4902066083,J'Koby Williams (TTU) Plus de 79.5,J'Koby Williams (TTU) Plus de 79.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1864001610,4902066084,J'Koby Williams (TTU) moins de 79.5,J'Koby Williams (TTU) moins de 79.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870621308,4923197636,Devon Dampier (UTAH) Plus de 68.5,Devon Dampier (UTAH) Plus de 68.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870621308,4923197637,Devon Dampier (UTAH) moins de 68.5,Devon Dampier (UTAH) moins de 68.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870501050,4922826697,Thomas Castellanos (TTU) Plus de 60.5,Thomas Castellanos (TTU) Plus de 60.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870501050,4922826698,Thomas Castellanos (TTU) moins de 60.5,Thomas Castellanos (TTU) moins de 60.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865525966,4906734923,Wayshawn Parker (UTAH) Plus de 57.5,Wayshawn Parker (UTAH) Plus de 57.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865525966,4906734924,Wayshawn Parker (UTAH) moins de 57.5,Wayshawn Parker (UTAH) moins de 57.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Daniel Bray,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870501051,4922826699,Daniel Bray (UTAH) Plus de 34.5,Daniel Bray (UTAH) Plus de 34.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Daniel Bray,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870501051,4922826700,Daniel Bray (UTAH) moins de 34.5,Daniel Bray (UTAH) moins de 34.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863983066,4902022374,Braden Pegan (UTAH) Plus de 4.5,Braden Pegan (UTAH) Plus de 4.5,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863983066,4902022375,Braden Pegan (UTAH) moins de 4.5,Braden Pegan (UTAH) moins de 4.5,1.5715,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863652909,4901162340,Kenny Johnson (TTU) Plus de 3.5,Kenny Johnson (TTU) Plus de 3.5,1.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863652909,4901162341,Kenny Johnson (TTU) moins de 3.5,Kenny Johnson (TTU) moins de 3.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863994863,4902048531,Terrance Carter (TTU) Plus de 3.5,Terrance Carter (TTU) Plus de 3.5,2.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863994863,4902048532,Terrance Carter (TTU) moins de 3.5,Terrance Carter (TTU) moins de 3.5,1.6061,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1868465577,4916127714,Wayshawn Parker (UTAH) Plus de 2.5,Wayshawn Parker (UTAH) Plus de 2.5,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1868465577,4916127715,Wayshawn Parker (UTAH) moins de 2.5,Wayshawn Parker (UTAH) moins de 2.5,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863974336,4902003394,Creed Whittemore (UTAH) Plus de 2.5,Creed Whittemore (UTAH) Plus de 2.5,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863974336,4902003395,Creed Whittemore (UTAH) moins de 2.5,Creed Whittemore (UTAH) moins de 2.5,1.7408,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863674112,4901239323,J'Koby Williams (TTU) Plus de 2.5,J'Koby Williams (TTU) Plus de 2.5,2.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863674112,4901239324,J'Koby Williams (TTU) moins de 2.5,J'Koby Williams (TTU) moins de 2.5,1.6061,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1868468630,4916134947,Larry Simmons (UTAH) Plus de 2.5,Larry Simmons (UTAH) Plus de 2.5,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1868468630,4916134948,Larry Simmons (UTAH) moins de 2.5,Larry Simmons (UTAH) moins de 2.5,1.5715,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863652790,4901162102,Noah Bennee (UTAH) Plus de 1.5,Noah Bennee (UTAH) Plus de 1.5,1.4762,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863652790,4901162103,Noah Bennee (UTAH) moins de 1.5,Noah Bennee (UTAH) moins de 1.5,2.35,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863998931,4902059320,Micah Hudson (TTU) Plus de 1.5,Micah Hudson (TTU) Plus de 1.5,2.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863998931,4902059321,Micah Hudson (TTU) moins de 1.5,Micah Hudson (TTU) moins de 1.5,1.6667,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863653013,4901162548,Ricky Johnson (UTAH) Plus de 1.5,Ricky Johnson (UTAH) Plus de 1.5,2.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863653013,4901162549,Ricky Johnson (UTAH) moins de 1.5,Ricky Johnson (UTAH) moins de 1.5,1.6061,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863976801,4902009434,Devon Dampier (UTAH) Plus de 18.5,Devon Dampier (UTAH) Plus de 18.5,1.9524,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863976801,4902009435,Devon Dampier (UTAH) moins de 18.5,Devon Dampier (UTAH) moins de 18.5,1.6897,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863652757,4901162036,Thomas Castellanos (TTU) Plus de 14.5,Thomas Castellanos (TTU) Plus de 14.5,1.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,"Passes complétées, Joueur (prolongations incluses)",760,71921,1863652757,4901162037,Thomas Castellanos (TTU) moins de 14.5,Thomas Castellanos (TTU) moins de 14.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1864000667,4902063608,J'Koby Williams (TTU) Plus de 101.5,J'Koby Williams (TTU) Plus de 101.5,1.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1864000667,4902063609,J'Koby Williams (TTU) moins de 101.5,J'Koby Williams (TTU) moins de 101.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1868465578,4916127716,Wayshawn Parker (UTAH) Plus de 80.5,Wayshawn Parker (UTAH) Plus de 80.5,1.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1868465578,4916127717,Wayshawn Parker (UTAH) moins de 80.5,Wayshawn Parker (UTAH) moins de 80.5,1.8334,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Touchés par la passe du joueur au moins (Thomas Castellanos (TT)),2138,72893,1865246863,4905929120,3+,3+,2.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Touchés par la passe du joueur au moins (Thomas Castellanos (TT)),2138,72893,1865246863,4905929121,4+,4+,5.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Touchés par la passe du joueur au moins (Thomas Castellanos (TT)),2138,72893,1865246863,4905929122,1+,1+,1.1819,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Touchés par la passe du joueur au moins (Thomas Castellanos (TT)),2138,72893,1865246863,4905929119,2+,2+,1.7693,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Touchés par la passe du joueur au moins (Devon Dampier (UTH)),2138,72893,1865246862,4905929115,2+,2+,1.7408,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Touchés par la passe du joueur au moins (Devon Dampier (UTH)),2138,72893,1865246862,4905929116,3+,3+,2.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Touchés par la passe du joueur au moins (Devon Dampier (UTH)),2138,72893,1865246862,4905929117,4+,4+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Touchés par la passe du joueur au moins (Devon Dampier (UTH)),2138,72893,1865246862,4905929118,1+,1+,1.1819,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020417,225+,225+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020418,235+,235+,2.05,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020419,245+,245+,2.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020420,255+,255+,2.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020421,265+,265+,2.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020422,275+,275+,3.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020423,285+,285+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020424,295+,295+,4.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020425,305+,305+,4.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020426,315+,315+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020427,325+,325+,6.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020428,335+,335+,7.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020429,345+,345+,9.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020430,355+,355+,11.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020431,365+,365+,14.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020432,215+,215+,1.6897,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges par la passe du joueur au moins (Thomas Castellanos (TT)),2136,72891,1865246861,4906020433,205+,205+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004417,244+,244+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004418,254+,254+,2.05,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004419,264+,264+,2.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004420,274+,274+,2.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004421,284+,284+,2.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004422,294+,294+,3.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004423,304+,304+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004424,314+,314+,4.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004425,324+,324+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004426,334+,334+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004427,344+,344+,6.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004428,354+,354+,8.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004429,364+,364+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004430,374+,374+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004431,384+,384+,15.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004432,234+,234+,1.6897,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges par la passe du joueur au moins (Devon Dampier (UTH)),2136,72891,1865247017,4906004433,224+,224+,1.5556,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929216,86+,86+,2.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929217,96+,96+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929569,106+,106+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929570,116+,116+,4.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929571,126+,126+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929572,136+,136+,7.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929574,56+,56+,1.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929575,46+,46+,1.2667,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929573,146+,146+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929214,66+,66+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Devon Dampier,Verges au sol du joueur au moins (Devon Dampier (UTH)),2140,72895,1865246875,4905929215,76+,76+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001536,75+,75+,2.35,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001537,85+,85+,2.65,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001538,95+,95+,3.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001539,105+,105+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001541,125+,125+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001542,135+,135+,6.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001543,45+,45+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001544,35+,35+,1.2858,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001534,55+,55+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Verges au sol du joueur au moins (Wayshawn Parker (UTH)),2140,72895,1867664519,4922001535,65+,65+,2.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712643,84+,84+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712644,94+,94+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712645,104+,104+,2.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712646,114+,114+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712647,124+,124+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712648,134+,134+,4.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712649,144+,144+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712650,154+,154+,7.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712651,164+,164+,9.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712652,74+,74+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Verges au sol du joueur au moins (J'Koby Williams (TT)),2140,72895,1865246865,4920712653,64+,64+,1.3077,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001512,58+,58+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001513,68+,68+,2.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001514,78+,78+,2.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001515,88+,88+,3.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001516,98+,98+,4.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001517,108+,108+,6.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001518,118+,118+,8.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001519,128+,128+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001520,138+,138+,17.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001521,48+,48+,1.5264,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Thomas Castellanos,Verges au sol du joueur au moins (Thomas Castellanos (TT)),2140,72895,1865246859,4922001522,38+,38+,1.3077,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001545,32+,32+,1.9091,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001546,42+,42+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001547,52+,52+,2.45,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001548,62+,62+,2.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001549,72+,72+,3.4,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001550,82+,82+,4.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001551,92+,92+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001553,112+,112+,7.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001554,22+,22+,1.5556,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Brayden Daniels,Verges au sol du joueur au moins (Brayden Daniels (UTH)),2140,72895,1868260196,4922001555,12+,12+,1.3449,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915598746,8+,8+,41.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596664,3+,3+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596665,4+,4+,2.85,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596666,5+,5+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596667,6+,6+,9.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596668,7+,7+,20.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Wayshawn Parker,Joueur total de réception (Wayshawn Parker (UTH)) (incl. OT),2142,72897,1868260198,4915596669,2+,2+,1.2353,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929144,4+,4+,1.8696,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929145,5+,5+,2.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929146,6+,6+,4.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929147,7+,7+,6.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929148,8+,8+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929149,9+,9+,26.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Kenny Johnson,Joueur total de réception (Kenny Johnson (TT)) (incl. OT),2142,72897,1865246866,4905929150,3+,3+,1.2667,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905973399,8+,8+,41.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929208,3+,3+,2.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929209,4+,4+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929210,5+,5+,5.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929211,6+,6+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929212,7+,7+,21.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Creed Whittemore,Joueur total de réception (Creed Whittemore (UTH)) (incl. OT),2142,72897,1865246874,4905929213,2+,2+,1.2858,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929060,3+,3+,2.2,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929061,4+,4+,3.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929062,5+,5+,4.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929063,6+,6+,7.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929064,7+,7+,14.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929065,8+,8+,26.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,J'Koby Williams,Joueur total de réception (J'Koby Williams (TT)) (incl. OT),2142,72897,1865246857,4905929066,2+,2+,1.3637,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929191,3+,3+,2.35,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929192,4+,4+,3.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929193,5+,5+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929194,6+,6+,11.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929195,7+,7+,20.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929196,8+,8+,41.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Larry Simmons,Joueur total de réception (Larry Simmons (UTH)) (incl. OT),2142,72897,1865246872,4905929197,2+,2+,1.3847,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929166,4+,4+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929167,5+,5+,2.65,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929168,6+,6+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929169,7+,7+,5.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929170,8+,8+,7.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929171,9+,9+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Terrance Carter,Joueur total de réception (Terrance Carter (TT)) (incl. OT),2142,72897,1865246869,4905929172,3+,3+,1.4546,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973400,5+,5+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973401,6+,6+,2.8,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973402,7+,7+,4.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973403,8+,8+,6.25,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973404,9+,9+,10.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973405,10+,10+,17.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Braden Pegan,Joueur total de réception (Braden Pegan (UTH)) (incl. OT),2142,72897,1865264698,4905973406,4+,4+,1.4546,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175315,2+,2+,1.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175316,3+,3+,2.15,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175317,4+,4+,3.3,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175318,5+,5+,5.5,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175319,6+,6+,11.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Noah Bennee,Joueur total de réception (Noah Bennee (UTH)) (incl. OT),2142,72897,1868484086,4916175320,7+,7+,21.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Joueur total de réception (Micah Hudson (TT)) (incl. OT),2142,72897,1865246867,4905929152,3+,3+,3.1,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Joueur total de réception (Micah Hudson (TT)) (incl. OT),2142,72897,1865246867,4905929153,4+,4+,5.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Joueur total de réception (Micah Hudson (TT)) (incl. OT),2142,72897,1865246867,4905929154,5+,5+,12.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Joueur total de réception (Micah Hudson (TT)) (incl. OT),2142,72897,1865246867,4905929155,6+,6+,26.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Micah Hudson,Joueur total de réception (Micah Hudson (TT)) (incl. OT),2142,72897,1865246867,4905929151,2+,2+,1.9524,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Joueur total de réception (Ricky Johnson (UTH)) (incl. OT),2142,72897,1868483991,4916175311,3+,3+,3.6,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Joueur total de réception (Ricky Johnson (UTH)) (incl. OT),2142,72897,1868483991,4916175312,4+,4+,6.75,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Joueur total de réception (Ricky Johnson (UTH)) (incl. OT),2142,72897,1868483991,4916175313,5+,5+,14.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Joueur total de réception (Ricky Johnson (UTH)) (incl. OT),2142,72897,1868483991,4916175314,6+,6+,31.0,0,False
+18514100,Utah Utes vs. Texas Tech Red Raiders,Ricky Johnson,Joueur total de réception (Ricky Johnson (UTH)) (incl. OT),2142,72897,1868483991,4916175094,2+,2+,2.3,0,False

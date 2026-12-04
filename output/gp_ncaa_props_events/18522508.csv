@@ -1,43 +1,310 @@
 event_id,match,player,market,market_type_id,sport_market_id,child_market_id,odd_id,selection,line,price,odd_status,is_main_bet
-18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865305491,4906078528,John Alan Richter (TOL) moins de 229.5,John Alan Richter (TOL) moins de 229.5,1.8334,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865305491,4906078527,John Alan Richter (TOL) Plus de 229.5,John Alan Richter (TOL) Plus de 229.5,1.7693,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865287394,4906030097,Jason Wright (Buff) Plus de 159.5,Jason Wright (Buff) Plus de 159.5,1.8334,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865287394,4906030098,Jason Wright (Buff) moins de 159.5,Jason Wright (Buff) moins de 159.5,1.7693,0,True
-18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651309,4901159066,John Alan Richter (TOL) Plus de 1.5,John Alan Richter (TOL) Plus de 1.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651309,4901159067,John Alan Richter (TOL) moins de 1.5,John Alan Richter (TOL) moins de 1.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651518,4901159484,Jason Wright (Buff) Plus de 0.5,Jason Wright (Buff) Plus de 0.5,1.4,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651518,4901159485,Jason Wright (Buff) moins de 0.5,Jason Wright (Buff) moins de 0.5,2.55,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865255230,4905950802,Adjatay Dabbs (TOL) Plus de 66.5,Adjatay Dabbs (TOL) Plus de 66.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865255230,4905950803,Adjatay Dabbs (TOL) moins de 66.5,Adjatay Dabbs (TOL) moins de 66.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304750,4906076731,Chance Morrow (Buff) Plus de 49.5,Chance Morrow (Buff) Plus de 49.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304750,4906076732,Chance Morrow (Buff) moins de 49.5,Chance Morrow (Buff) moins de 49.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864057436,4902252824,Bryson Hammer (TOL) moins de 43.5,Bryson Hammer (TOL) moins de 43.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1864057436,4902252823,Bryson Hammer (TOL) Plus de 43.5,Bryson Hammer (TOL) Plus de 43.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865305498,4906078541,Daryl Barnett Jr. (TOL) Plus de 42.5,Daryl Barnett Jr. (TOL) Plus de 42.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865305498,4906078542,Daryl Barnett Jr. (TOL) moins de 42.5,Daryl Barnett Jr. (TOL) moins de 42.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865275069,4905998097,Dwayne Early Jr. (Buff) Plus de 22.5,Dwayne Early Jr. (Buff) Plus de 22.5,1.8,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865275069,4905998098,Dwayne Early Jr. (Buff) moins de 22.5,Dwayne Early Jr. (Buff) moins de 22.5,1.8,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868539592,4916327888,Clint Walker (Buff) moins de 21.5,Clint Walker (Buff) moins de 21.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1868539592,4916327887,Clint Walker (Buff) Plus de 21.5,Clint Walker (Buff) Plus de 21.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865292564,4906044558,Patrick Clacks III (Buff) Plus de 19.5,Patrick Clacks III (Buff) Plus de 19.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865292564,4906044559,Patrick Clacks III (Buff) moins de 19.5,Patrick Clacks III (Buff) moins de 19.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865295885,4906052380,Jaylen Andrews (Buff) Plus de 18.5,Jaylen Andrews (Buff) Plus de 18.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865295885,4906052381,Jaylen Andrews (Buff) moins de 18.5,Jaylen Andrews (Buff) moins de 18.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304269,4906075500,Sam Lee (TOL) Plus de 16.5,Sam Lee (TOL) Plus de 16.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304269,4906075501,Sam Lee (TOL) moins de 16.5,Sam Lee (TOL) moins de 16.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865393548,4906394022,John Alan Richter (TOL) Plus de 228.5,John Alan Richter (TOL) Plus de 228.5,1.7693,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865393548,4906394023,John Alan Richter (TOL) moins de 228.5,John Alan Richter (TOL) moins de 228.5,1.8334,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865287394,4906030097,Jason Wright (Buff) Plus de 159.5,Jason Wright (Buff) Plus de 159.5,1.7693,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la passe du joueur Plus/Moins(Incl. Prolongations),759,71922,1865287394,4906030098,Jason Wright (Buff) moins de 159.5,Jason Wright (Buff) moins de 159.5,1.8334,0,True
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340008,20+,20+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340009,30+,30+,2.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340010,40+,40+,2.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340011,50+,50+,3.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340012,60+,60+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340013,70+,70+,6.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340014,80+,80+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340015,90+,90+,14.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340016,100+,100+,21.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Verges de réception du joueur au moins (Dwayne Early Jr (BUF)),2143,72898,1868541870,4916340017,10+,10+,1.3847,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336002,20+,20+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336003,30+,30+,2.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336004,40+,40+,2.95,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336005,50+,50+,3.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336006,60+,60+,5.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336007,70+,70+,7.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336008,80+,80+,12.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336009,90+,90+,18.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336010,100+,100+,31.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Verges de réception du joueur au moins (Andrews Jaylen Robert (BUF)),2143,72898,1868543049,4916336011,10+,10+,1.4167,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264244,20+,20+,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264245,30+,30+,2.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264246,40+,40+,3.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264247,50+,50+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264248,60+,60+,7.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264249,70+,70+,13.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264250,80+,80+,21.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264251,90+,90+,41.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Verges de réception du joueur au moins (Sam Lee (TOL)),2143,72898,1866261644,4909264252,10+,10+,1.4546,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374988,44+,44+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374989,54+,54+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374990,64+,64+,2.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374991,74+,74+,3.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374992,84+,84+,3.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374993,94+,94+,4.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374994,104+,104+,6.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374995,114+,114+,8.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374996,124+,124+,11.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Verges de réception du joueur au moins (Bryson Hammer (TOL)),2143,72898,1866261652,4916374997,34+,34+,1.5264,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264294,43+,43+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264295,53+,53+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264296,63+,63+,2.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264297,73+,73+,3.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264298,83+,83+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264299,93+,93+,5.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264300,103+,103+,6.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264301,113+,113+,9.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264302,123+,123+,13.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Verges de réception du joueur au moins (Daryl Barnett (TOL)),2143,72898,1866261650,4909264303,33+,33+,1.5264,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264165,65+,65+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264166,75+,75+,2.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264167,85+,85+,2.7,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264168,95+,95+,3.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264169,105+,105+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264171,125+,125+,7.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264172,135+,135+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264173,145+,145+,13.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Verges de réception du joueur au moins (Adjatay Dabbs (TOL)),2143,72898,1866261635,4909264174,55+,55+,1.5556,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921505,48+,48+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921506,58+,58+,2.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921507,68+,68+,2.35,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921508,78+,78+,2.65,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921509,88+,88+,3.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921510,98+,98+,3.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921511,108+,108+,4.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921512,118+,118+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921513,128+,128+,6.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Verges de réception du joueur au moins (Chance Morrow (BUF)),2143,72898,1866261653,4912921514,38+,38+,1.6061,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273222,38+,38+,2.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273223,48+,48+,3.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273011,18+,18+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273012,28+,28+,2.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273013,58+,58+,4.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273014,68+,68+,6.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273015,78+,78+,9.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273016,88+,88+,13.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Verges de réception du joueur au moins (Patrick Clacks (BUF)),2143,72898,1866261646,4909273017,98+,98+,20.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214496,80+,80+,20.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214497,90+,90+,31.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214489,10+,10+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214490,20+,20+,2.35,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214491,30+,30+,3.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214492,40+,40+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214493,50+,50+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214494,60+,60+,8.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges de réception du joueur au moins (Connor Walendzak (TOL)),2143,72898,1866261655,4921214495,70+,70+,12.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855716,19+,19+,1.9524,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855717,29+,29+,2.35,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855718,39+,39+,2.9,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855719,49+,49+,3.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855720,59+,59+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855721,69+,69+,6.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855722,79+,79+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855723,89+,89+,14.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Verges de réception du joueur au moins (Clint Walker (BUF)),2143,72898,1866261640,4922855724,99+,99+,21.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651309,4901159066,John Alan Richter (TOL) Plus de 1.5,John Alan Richter (TOL) Plus de 1.5,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651309,4901159067,John Alan Richter (TOL) moins de 1.5,John Alan Richter (TOL) moins de 1.5,1.7408,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651518,4901159484,Jason Wright (Buff) Plus de 0.5,Jason Wright (Buff) Plus de 0.5,1.3637,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de Touchdowns à la passe du joueur (Incl. Prolongations),761,71923,1863651518,4901159485,Jason Wright (Buff) moins de 0.5,Jason Wright (Buff) moins de 0.5,2.65,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865255230,4905950802,Adjatay Dabbs (TOL) Plus de 66.5,Adjatay Dabbs (TOL) Plus de 66.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865255230,4905950803,Adjatay Dabbs (TOL) moins de 66.5,Adjatay Dabbs (TOL) moins de 66.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304750,4906076731,Chance Morrow (Buff) Plus de 49.5,Chance Morrow (Buff) Plus de 49.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304750,4906076732,Chance Morrow (Buff) moins de 49.5,Chance Morrow (Buff) moins de 49.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865254552,4905949096,Bryson Hammer (TOL) moins de 44.5,Bryson Hammer (TOL) moins de 44.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865254552,4905949095,Bryson Hammer (TOL) Plus de 44.5,Bryson Hammer (TOL) Plus de 44.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865305498,4906078541,Daryl Barnett Jr. (TOL) Plus de 42.5,Daryl Barnett Jr. (TOL) Plus de 42.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865305498,4906078542,Daryl Barnett Jr. (TOL) moins de 42.5,Daryl Barnett Jr. (TOL) moins de 42.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865275069,4905998097,Dwayne Early Jr. (Buff) Plus de 22.5,Dwayne Early Jr. (Buff) Plus de 22.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865275069,4905998098,Dwayne Early Jr. (Buff) moins de 22.5,Dwayne Early Jr. (Buff) moins de 22.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304267,4906075496,Patrick Clacks III (Buff) Plus de 20.5,Patrick Clacks III (Buff) Plus de 20.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865304267,4906075497,Patrick Clacks III (Buff) moins de 20.5,Patrick Clacks III (Buff) moins de 20.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865274208,4905996000,Clint Walker (Buff) moins de 19.5,Clint Walker (Buff) moins de 19.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865274208,4905995999,Clint Walker (Buff) Plus de 19.5,Clint Walker (Buff) Plus de 19.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1870500050,4922823837,Jaylen Andrews (Buff) Plus de 19.5,Jaylen Andrews (Buff) Plus de 19.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1870500050,4922823838,Jaylen Andrews (Buff) moins de 19.5,Jaylen Andrews (Buff) moins de 19.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865303916,4906074552,Sam Lee (TOL) Plus de 15.5,Sam Lee (TOL) Plus de 15.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865303916,4906074553,Sam Lee (TOL) moins de 15.5,Sam Lee (TOL) moins de 15.5,1.8334,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1866980506,4911155547,Connor Walendzak (TOL) Plus de 9.5,Connor Walendzak (TOL) Plus de 9.5,1.8334,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1866980506,4911155548,Connor Walendzak (TOL) moins de 9.5,Connor Walendzak (TOL) moins de 9.5,1.7693,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865302402,4906070376,CJ Miller (TOL) Plus de 7.5,CJ Miller (TOL) Plus de 7.5,1.7693,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total des yards après réception du joueur Plus/Moins(Incl. Prolongations),765,71925,1865302402,4906070377,CJ Miller (TOL) moins de 7.5,CJ Miller (TOL) moins de 7.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865284783,4906022080,Messiah Burch (Buff) moins de 103.5,Messiah Burch (Buff) moins de 103.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865284783,4906022079,Messiah Burch (Buff) Plus de 103.5,Messiah Burch (Buff) Plus de 103.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865298519,4906058440,CJ Miller (TOL) moins de 74.5,CJ Miller (TOL) moins de 74.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865298519,4906058439,CJ Miller (TOL) Plus de 74.5,CJ Miller (TOL) Plus de 74.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865398199,4906405872,Connor Walendzak (TOL) moins de 71.5,Connor Walendzak (TOL) moins de 71.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865398199,4906405871,Connor Walendzak (TOL) Plus de 71.5,Connor Walendzak (TOL) Plus de 71.5,1.8334,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868644472,4916591706,Terrance Shelton Jr. (Buff) Plus de 34.5,Terrance Shelton Jr. (Buff) Plus de 34.5,1.7693,0,False
-18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868644472,4916591707,Terrance Shelton Jr. (Buff) moins de 34.5,Terrance Shelton Jr. (Buff) moins de 34.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865299785,4906061835,Messiah Burch (Buff) Plus de 105.5,Messiah Burch (Buff) Plus de 105.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865299785,4906061836,Messiah Burch (Buff) moins de 105.5,Messiah Burch (Buff) moins de 105.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865300131,4906062632,CJ Miller (TOL) Plus de 73.5,CJ Miller (TOL) Plus de 73.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865300131,4906062633,CJ Miller (TOL) moins de 73.5,CJ Miller (TOL) moins de 73.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868615462,4916522884,Connor Walendzak (TOL) Plus de 70.5,Connor Walendzak (TOL) Plus de 70.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1868615462,4916522885,Connor Walendzak (TOL) moins de 70.5,Connor Walendzak (TOL) moins de 70.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870500048,4922823833,Terrance Shelton Jr. (Buff) Plus de 33.5,Terrance Shelton Jr. (Buff) Plus de 33.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1870500048,4922823834,Terrance Shelton Jr. (Buff) moins de 33.5,Terrance Shelton Jr. (Buff) moins de 33.5,1.8334,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865304272,4906075506,Jason Wright (Buff) Plus de 12.5,Jason Wright (Buff) Plus de 12.5,1.8334,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865304272,4906075507,Jason Wright (Buff) moins de 12.5,Jason Wright (Buff) moins de 12.5,1.7693,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865390783,4906371035,John Alan Richter (TOL) Plus de 0.5,John Alan Richter (TOL) Plus de 0.5,1.8334,0,False
 18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Total de yards à la course du joueur Plus/Moins (Incl. Prolongations),764,71924,1865390783,4906371036,John Alan Richter (TOL) moins de 0.5,John Alan Richter (TOL) moins de 0.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651426,4901159300,Adjatay Dabbs (TOL) Plus de 4.5,Adjatay Dabbs (TOL) Plus de 4.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651426,4901159301,Adjatay Dabbs (TOL) moins de 4.5,Adjatay Dabbs (TOL) moins de 4.5,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651437,4901159322,Bryson Hammer (TOL) Plus de 3.5,Bryson Hammer (TOL) Plus de 3.5,1.7408,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Bryson Hammer,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651437,4901159323,Bryson Hammer (TOL) moins de 3.5,Bryson Hammer (TOL) moins de 3.5,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651324,4901159096,Chance Morrow (Buff) Plus de 3.5,Chance Morrow (Buff) Plus de 3.5,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651324,4901159097,Chance Morrow (Buff) moins de 3.5,Chance Morrow (Buff) moins de 3.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651511,4901159470,Daryl Barnett Jr. (TOL) Plus de 3.5,Daryl Barnett Jr. (TOL) Plus de 3.5,2.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett Jr.,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651511,4901159471,Daryl Barnett Jr. (TOL) moins de 3.5,Daryl Barnett Jr. (TOL) moins de 3.5,1.6667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865263965,4905971704,Clint Walker (Buff) Plus de 2.5,Clint Walker (Buff) Plus de 2.5,2.35,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865263965,4905971705,Clint Walker (Buff) moins de 2.5,Clint Walker (Buff) moins de 2.5,1.4762,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651533,4901159514,Dwayne Early Jr. (Buff) Plus de 1.5,Dwayne Early Jr. (Buff) Plus de 1.5,1.625,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr.,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651533,4901159515,Dwayne Early Jr. (Buff) moins de 1.5,Dwayne Early Jr. (Buff) moins de 1.5,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651639,4901159726,Jaylen Andrews (Buff) Plus de 1.5,Jaylen Andrews (Buff) Plus de 1.5,1.625,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jaylen Andrews,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651639,4901159727,Jaylen Andrews (Buff) moins de 1.5,Jaylen Andrews (Buff) moins de 1.5,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651457,4901159362,Patrick Clacks III (Buff) Plus de 1.5,Patrick Clacks III (Buff) Plus de 1.5,1.625,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks III,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651457,4901159363,Patrick Clacks III (Buff) moins de 1.5,Patrick Clacks III (Buff) moins de 1.5,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651496,4901159440,Sam Lee (TOL) Plus de 1.5,Sam Lee (TOL) Plus de 1.5,1.6667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651496,4901159441,Sam Lee (TOL) moins de 1.5,Sam Lee (TOL) moins de 1.5,2.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865270504,4905987400,Connor Walendzak (TOL) Plus de 1.5,Connor Walendzak (TOL) Plus de 1.5,1.7693,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1865270504,4905987401,Connor Walendzak (TOL) moins de 1.5,Connor Walendzak (TOL) moins de 1.5,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651361,4901159170,CJ Miller (TOL) Plus de 1.5,CJ Miller (TOL) Plus de 1.5,2.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Total de réceptions Plus/Moins(Incl. Prolongations),767,71926,1863651361,4901159171,CJ Miller (TOL) moins de 1.5,CJ Miller (TOL) moins de 1.5,1.6667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,"Passes complétées, Joueur (prolongations incluses)",760,71921,1865292561,4906044552,John Alan Richter (TOL) Plus de 18.5,John Alan Richter (TOL) Plus de 18.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,"Passes complétées, Joueur (prolongations incluses)",760,71921,1865292561,4906044553,John Alan Richter (TOL) moins de 18.5,John Alan Richter (TOL) moins de 18.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1865284785,4906022083,Messiah Burch (Buff) Plus de 110.5,Messiah Burch (Buff) Plus de 110.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1865284785,4906022084,Messiah Burch (Buff) moins de 110.5,Messiah Burch (Buff) moins de 110.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1865304264,4906075490,CJ Miller (TOL) Plus de 85.5,CJ Miller (TOL) Plus de 85.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1865304264,4906075491,CJ Miller (TOL) moins de 85.5,CJ Miller (TOL) moins de 85.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1868567310,4916399294,Connor Walendzak (TOL) Plus de 84.5,Connor Walendzak (TOL) Plus de 84.5,1.8,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges à la course et à la réception Plus/Moins (prolongation incluse),3317,73841,1868567310,4916399295,Connor Walendzak (TOL) moins de 84.5,Connor Walendzak (TOL) moins de 84.5,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Touchés par la passe du joueur au moins (John Alan Richter (TOL)),2138,72893,1866261634,4909264161,2+,2+,2.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Touchés par la passe du joueur au moins (John Alan Richter (TOL)),2138,72893,1866261634,4909264162,3+,3+,3.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Touchés par la passe du joueur au moins (John Alan Richter (TOL)),2138,72893,1866261634,4909264163,4+,4+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Touchés par la passe du joueur au moins (John Alan Richter (TOL)),2138,72893,1866261634,4909264164,1+,1+,1.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Touchés par la passe du joueur au moins (Jason Wright (BUF)),2138,72893,1866261633,4909264160,3+,3+,4.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Touchés par la passe du joueur au moins (Jason Wright (BUF)),2138,72893,1866261633,4909265177,4+,4+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Touchés par la passe du joueur au moins (Jason Wright (BUF)),2138,72893,1866261633,4909264158,1+,1+,1.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Touchés par la passe du joueur au moins (Jason Wright (BUF)),2138,72893,1866261633,4909264159,2+,2+,2.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855873,212+,212+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855874,222+,222+,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855875,232+,232+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855876,242+,242+,2.45,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855877,252+,252+,2.7,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855878,262+,262+,2.95,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855879,272+,272+,3.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855880,282+,282+,3.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855881,292+,292+,4.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855882,302+,302+,4.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855883,312+,312+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855884,322+,322+,6.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855885,332+,332+,7.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855886,342+,342+,9.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855887,352+,352+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855888,202+,202+,1.6897,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,John Alan Richter,Verges par la passe du joueur au moins (John Alan Richter (TOL)),2136,72891,1866261656,4922855889,192+,192+,1.5264,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264175,157+,157+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264176,167+,167+,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264177,177+,177+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264178,187+,187+,2.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264179,197+,197+,2.65,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264180,207+,207+,2.95,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264181,217+,217+,3.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264182,227+,227+,3.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264183,237+,237+,4.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264184,247+,247+,4.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264185,257+,257+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264186,267+,267+,6.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264187,277+,277+,7.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264188,287+,287+,8.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges par la passe du joueur au moins (Jason Wright (BUF)),2136,72891,1866261636,4909264189,297+,297+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673952,32+,32+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673953,42+,42+,2.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673954,52+,52+,2.95,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673955,62+,62+,3.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673956,72+,72+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673957,82+,82+,7.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673958,92+,92+,12.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673960,112+,112+,31.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673961,22+,22+,1.3847,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Terrance Shelton Jr.,Verges au sol du joueur au moins (Terrance Shelton Jr. (BUF)),2140,72895,1866261648,4921673962,12+,12+,1.1334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213920,109+,109+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213921,119+,119+,5.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213922,129+,129+,7.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213923,139+,139+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213924,149+,149+,14.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213925,59+,59+,1.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213926,49+,49+,1.2667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213916,69+,69+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213917,79+,79+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213918,89+,89+,2.65,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Connor Walendzak,Verges au sol du joueur au moins (Connor Walendzak (TOL)),2140,72895,1866261651,4921213919,99+,99+,3.3,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302132,75+,75+,1.9091,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302133,85+,85+,2.15,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302134,95+,95+,2.45,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302135,105+,105+,2.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302137,125+,125+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302138,135+,135+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302139,145+,145+,6.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302140,155+,155+,7.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302141,65+,65+,1.6061,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,CJ Miller,Verges au sol du joueur au moins (CJ Miller (TOL)),2140,72895,1866261638,4912302142,55+,55+,1.3847,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564992,95+,95+,1.6667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564993,85+,85+,1.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564983,105+,105+,1.8696,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564985,125+,125+,2.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564986,135+,135+,2.45,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564987,145+,145+,2.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564988,155+,155+,3.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564989,165+,165+,3.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564990,175+,175+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Messiah Burch,Verges au sol du joueur au moins (Messiah Burch (BUF)),2140,72895,1866261649,4922564991,185+,185+,4.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855725,11+,11+,2.05,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855726,21+,21+,2.35,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855727,31+,31+,2.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855728,41+,41+,3.6,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855729,51+,51+,4.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855730,61+,61+,6.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855731,71+,71+,8.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855732,81+,81+,12.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Jason Wright,Verges au sol du joueur au moins (Jason Wright (BUF)),2140,72895,1866261654,4922855733,91+,91+,17.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264230,5+,5+,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264231,6+,6+,2.45,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264232,7+,7+,3.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264233,8+,8+,5.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264234,9+,9+,8.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264235,10+,10+,14.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Adjatay Dabbs,Joueur total de réception (Adjatay Dabbs (TOL)) (incl. OT),2142,72897,1866261642,4909264236,4+,4+,1.3125,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264237,4+,4+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264238,5+,5+,3.1,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264239,6+,6+,5.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264240,7+,7+,9.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264241,8+,8+,18.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264242,9+,9+,36.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Daryl Barnett,Joueur total de réception (Daryl Barnett (TOL)) (incl. OT),2142,72897,1866261643,4909264243,3+,3+,1.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264192,6+,6+,2.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264193,7+,7+,3.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264194,8+,8+,4.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264195,9+,9+,6.25,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264196,3+,3+,1.4348,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264190,4+,4+,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Chance Morrow,Joueur total de réception (Chance Morrow (BUF)) (incl. OT),2142,72897,1866261637,4909264191,5+,5+,2.2,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264256,5+,5+,5.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264257,6+,6+,10.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264258,7+,7+,18.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4916336000,8+,8+,36.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264253,2+,2+,1.5556,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264254,3+,3+,2.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Clint Walker,Joueur total de réception (Clint Walker (BUF)) (incl. OT),2142,72897,1866261645,4909264255,4+,4+,3.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340018,3+,3+,2.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340019,4+,4+,3.75,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340020,5+,5+,6.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340021,6+,6+,12.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340022,7+,7+,26.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Andrews Jaylen Robert,Joueur total de réception (Andrews Jaylen Robert (BUF)) (incl. OT),2142,72897,1868544529,4916340023,2+,2+,1.625,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333248,7+,7+,31.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333243,2+,2+,1.6667,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333244,3+,3+,2.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333245,4+,4+,4.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333246,5+,5+,7.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Dwayne Early Jr,Joueur total de réception (Dwayne Early Jr (BUF)) (incl. OT),2142,72897,1868541871,4916333247,6+,6+,16.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909264268,2+,2+,1.7143,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909264269,3+,3+,2.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909264270,4+,4+,3.85,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909264271,5+,5+,6.5,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909264272,6+,6+,13.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Sam Lee,Joueur total de réception (Sam Lee (TOL)) (incl. OT),2142,72897,1866261647,4909265178,7+,7+,26.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4909264208,2+,2+,1.8334,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4909264209,3+,3+,2.7,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4909264210,4+,4+,4.4,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4909264211,5+,5+,8.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4909264212,6+,6+,16.0,0,False
+18522508,Buffalo Bulls vs. Toledo Rockets,Patrick Clacks,Joueur total de réception (Patrick Clacks (BUF)) (incl. OT),2142,72897,1866261639,4916330707,7+,7+,31.0,0,False

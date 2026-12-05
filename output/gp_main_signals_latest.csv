@@ -4,7 +4,7 @@ ARZ Cardinals vs. DET Lions,total,MAIN_LINE_MOVE,54.0,55.0,,
 ARZ Cardinals vs. LA Rams,spread,MAIN_LINE_MOVE,-7.5,-9.5,2,2
 ARZ Cardinals vs. LA Rams,total,MAIN_LINE_MOVE,39.5,38.5,,
 ARZ Cardinals vs. PHI Eagles,spread,MAIN_LINE_MOVE,-4.5,-3.5,2,2
-ARZ Cardinals vs. PHI Eagles,total,MAIN_LINE_MOVE,38.5,37.5,,
+ARZ Cardinals vs. PHI Eagles,total,MAIN_LINE_MOVE,38.5,38.0,,
 ATL Falcons vs. BAL Ravens,total,MAIN_LINE_MOVE,43.5,44.0,,
 ATL Falcons vs. CHI Bears,spread,MAIN_LINE_MOVE,-3.5,-1.0,CHI Bears,CHI Bears
 ATL Falcons vs. CHI Bears,total,MAIN_LINE_MOVE,47.5,51.0,,
@@ -33,7 +33,7 @@ CAR Panthers vs. DEN Broncos,total,MAIN_LINE_MOVE,43.5,44.5,,
 CAR Panthers vs. DET Lions,spread,MAIN_LINE_MOVE,-2.5,-4.0,DET Lions,DET Lions
 CAR Panthers vs. DET Lions,total,MAIN_LINE_MOVE,49.0,52.0,,
 CAR Panthers vs. TB Buccaneers,spread,MAIN_LINE_MOVE,-3.0,-2.5,CAR Panthers,CAR Panthers
-CHI Bears vs. JAX Jaguars,total,MAIN_LINE_MOVE,44.5,43.5,,
+CHI Bears vs. JAX Jaguars,total,MAIN_LINE_MOVE,44.5,43.0,,
 CHI Bears vs. NE Patriots,spread,MAIN_LINE_MOVE,-2.5,-3.0,CHI Bears,CHI Bears
 CHI Bears vs. NE Patriots,total,MAIN_LINE_MOVE,49.5,50.5,,
 CHI Bears vs. NO Saints,spread,MAIN_LINE_MOVE,-10.0,-11.5,1,1
@@ -64,7 +64,6 @@ DAL Cowboys vs. TEN Titans,total,MAIN_LINE_MOVE,53.5,55.0,,
 DEN Broncos vs. LA Rams,spread,MAIN_LINE_MOVE,-2.5,-1.0,LA Rams,LA Rams
 DEN Broncos vs. LA Rams,total,MAIN_LINE_MOVE,45.5,44.0,,
 DEN Broncos vs. LV Raiders,spread,MAIN_LINE_MOVE,-9.5,-10.0,1,1
-DEN Broncos vs. MIA Dolphins,spread,MAIN_LINE_MOVE,-16.5,-17.5,1,1
 DEN Broncos vs. SEA Seahawks,spread,MAIN_LINE_MOVE,-1.5,-2.5,SEA Seahawks,SEA Seahawks
 DEN Broncos vs. SEA Seahawks,total,MAIN_LINE_MOVE,41.5,40.5,,
 DET Lions vs. GB Packers,spread,MAIN_LINE_MOVE,-3.0,-3.5,DET Lions,DET Lions
@@ -132,9 +131,10 @@ MIA Dolphins vs. NE Patriots,total,MAIN_LINE_MOVE,44.5,41.5,,
 MIN Vikings vs. IND Colts,spread,MAIN_LINE_MOVE,-5.5,-6.5,MIN Vikings,MIN Vikings
 MIN Vikings vs. MIA Dolphins,spread,MAIN_LINE_MOVE,-10.5,-9.5,MIN Vikings,MIN Vikings
 MIN Vikings vs. MIA Dolphins,total,MAIN_LINE_MOVE,41.5,38.5,,
-NE Patriots vs. BUF Bills,total,MAIN_LINE_MOVE,44.0,44.5,,
+NE Patriots vs. BUF Bills,spread,MAIN_LINE_MOVE,-9.5,-8.5,2,2
 NE Patriots vs. GB Packers,total,MAIN_LINE_MOVE,47.5,44.5,,
 NE Patriots vs. LV Raiders,total,MAIN_LINE_MOVE,45.5,45.0,,
+NE Patriots vs. MIN Vikings,spread,MAIN_LINE_MOVE,-6.5,-6.0,2,2
 NE Patriots vs. NY Jets,spread,MAIN_LINE_MOVE,-7.5,-7.0,NE Patriots,NE Patriots
 NE Patriots vs. NY Jets,total,MAIN_LINE_MOVE,44.5,42.5,,
 NO Saints vs. ATL Falcons,spread,MAIN_LINE_MOVE,-2.5,-1.0,NO Saints,NO Saints
@@ -143,6 +143,7 @@ NO Saints vs. CAR Panthers,spread,MAIN_LINE_MOVE,-1.5,-1.0,2,1
 NO Saints vs. CAR Panthers,total,MAIN_LINE_MOVE,47.5,48.5,,
 NO Saints vs. CLE Browns,spread,MAIN_LINE_MOVE,-2.5,-3.0,NO Saints,1
 NO Saints vs. CLE Browns,total,MAIN_LINE_MOVE,43.5,42.5,,
+NO Saints vs. GB Packers,spread,MAIN_LINE_MOVE,-6.0,-5.5,2,2
 NO Saints vs. LV Raiders,spread,MAIN_LINE_MOVE,-3.0,-3.5,NO Saints,NO Saints
 NO Saints vs. LV Raiders,total,MAIN_LINE_MOVE,44.0,43.5,,
 NO Saints vs. MIN Vikings,spread,MAIN_LINE_MOVE,-1.5,-2.5,MIN Vikings,MIN Vikings
@@ -152,7 +153,6 @@ NO Saints vs. PIT Steelers,total,MAIN_LINE_MOVE,44.0,43.0,,
 NY Giants vs. ARZ Cardinals,total,MAIN_LINE_MOVE,43.5,44.0,,
 NY Giants vs. NO Saints,spread,MAIN_LINE_MOVE,-1.5,-1.0,NY Giants,NO Saints
 NY Giants vs. NO Saints,total,MAIN_LINE_MOVE,45.0,46.0,,
-NY Giants vs. SF 49ers,total,MAIN_LINE_MOVE,46.5,45.5,,
 NY Giants vs. TEN Titans,spread,MAIN_LINE_MOVE,-5.5,-2.5,NY Giants,NY Giants
 NY Giants vs. TEN Titans,total,MAIN_LINE_MOVE,43.0,37.5,,
 NY Giants vs. WAS Commanders,spread,MAIN_LINE_MOVE,-2.0,-1.5,1,1
@@ -174,6 +174,7 @@ PIT Steelers vs. IND Colts,spread,MAIN_LINE_MOVE,-2.0,-3.0,PIT Steelers,PIT Stee
 PIT Steelers vs. IND Colts,total,MAIN_LINE_MOVE,44.0,41.5,,
 SEA Seahawks vs. ARZ Cardinals,spread,MAIN_LINE_MOVE,-11.5,-9.0,SEA Seahawks,1
 SEA Seahawks vs. ARZ Cardinals,total,MAIN_LINE_MOVE,42.5,39.5,,
+SEA Seahawks vs. DAL Cowboys,spread,MAIN_LINE_MOVE,-6.5,-7.0,1,1
 SEA Seahawks vs. KC Chiefs,spread,MAIN_LINE_MOVE,-2.0,-2.5,SEA Seahawks,SEA Seahawks
 SEA Seahawks vs. KC Chiefs,total,MAIN_LINE_MOVE,42.5,43.0,,
 SEA Seahawks vs. LA Chargers,spread,MAIN_LINE_MOVE,-6.5,-7.0,SEA Seahawks,SEA Seahawks
@@ -199,7 +200,6 @@ TB Buccaneers vs. PIT Steelers,total,MAIN_LINE_MOVE,40.5,38.5,,
 TEN Titans vs. CLE Browns,total,MAIN_LINE_MOVE,36.5,37.5,,
 TEN Titans vs. JAX Jaguars,spread,MAIN_LINE_MOVE,-10.0,-10.5,2,2
 TEN Titans vs. JAX Jaguars,total,MAIN_LINE_MOVE,45.5,46.5,,
-TEN Titans vs. WAS Commanders,total,MAIN_LINE_MOVE,42.5,43.5,,
 WAS Commanders vs. CIN Bengals,total,MAIN_LINE_MOVE,52.5,55.0,,
 WAS Commanders vs. IND Colts,spread,MAIN_LINE_MOVE,-4.5,-4.0,IND Colts,IND Colts
 WAS Commanders vs. LA Rams,spread,MAIN_LINE_MOVE,-5.5,-4.5,LA Rams,2

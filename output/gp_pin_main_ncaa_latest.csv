@@ -1,336 +1,190 @@
 match_gp,match_pin,market,selection,gp_line,gp_price,pin_main_line,line_gap,pin_exact_line,pin_exact_price,pin_exact_fair_prob,pin_exact_fair_price,exact_ev_pct,pricing_status,pin_line,pin_price,pin_fair_prob,pin_fair_price,price_ev_pct,line_edge,gp_odd_id,pin_snapshot_at,abs_line_edge
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 40.5,40.5,2.1,40.0,-0.5,40.5,1.99,0.4794663876536751,2.0856519367157667,0.6879414072717749,EXACT_ALT,40.5,1.99,0.4794663876536751,2.0856519367157667,0.6879414072717749,-0.5,4904382308,2026-12-05T13:56:46+00:00,0.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 39.5,39.5,1.9524,40.0,0.5,39.5,1.869,0.5108610311436798,1.957479508196721,-0.2594922795079668,EXACT_ALT,39.5,1.869,0.5108610311436798,1.957479508196721,-0.2594922795079668,0.5,4897590321,2026-12-05T13:56:46+00:00,0.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 38.5,38.5,1.8696,40.0,1.5,38.5,1.819,0.5249412379211282,1.9049751243781095,-1.856986158265872,EXACT_ALT,38.5,1.819,0.5249412379211282,1.9049751243781095,-1.856986158265872,1.5,4901734079,2026-12-05T13:56:46+00:00,1.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 41.5,41.5,2.25,40.0,-1.5,41.5,2.22,0.4294525828835775,2.3285457809694794,-3.373168851195063,EXACT_ALT,41.5,2.22,0.4294525828835775,2.3285457809694794,-3.373168851195063,-1.5,4904382300,2026-12-05T13:56:46+00:00,1.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 45.5,45.5,1.6451,43.5,2.0,45.5,1.649,0.5781529803018676,1.7296460176991149,-4.888053210539766,EXACT_ALT,45.5,1.649,0.5781529803018676,1.7296460176991149,-4.888053210539766,2.0,4904383196,2026-12-05T13:56:46+00:00,2.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 41.5,41.5,2.05,43.5,-2.0,41.5,2.06,0.46368133298620146,2.15665356541269,-4.945326737828715,EXACT_ALT,41.5,2.06,0.46368133298620146,2.15665356541269,-4.945326737828715,-2.0,4904383194,2026-12-05T13:56:46+00:00,2.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 42.5,42.5,1.9524,43.5,-1.0,42.5,1.97,0.483887870055017,2.066594477531132,-5.525732250458493,EXACT_ALT,42.5,1.97,0.483887870055017,2.066594477531132,-5.525732250458493,-1.0,4904383198,2026-12-05T13:56:46+00:00,1.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 59.5,59.5,1.8,58.5,1.0,59.5,1.826,0.5227391531625719,1.9129999999999998,-5.906952430737055,EXACT_ALT,59.5,1.826,0.5227391531625719,1.9129999999999998,-5.906952430737055,1.0,4901421748,2026-12-05T13:56:46+00:00,1.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 60.5,60.5,1.7408,58.5,2.0,60.5,1.769,0.5392029174264131,1.8545893719806763,-6.1355561344100025,EXACT_ALT,60.5,1.769,0.5392029174264131,1.8545893719806763,-6.1355561344100025,2.0,4901421755,2026-12-05T13:56:46+00:00,2.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 57.5,57.5,2.05,58.5,-1.0,57.5,2.09,0.4567195217052249,2.189527603870233,-6.372498050428909,EXACT_ALT,57.5,2.09,0.4567195217052249,2.189527603870233,-6.372498050428909,-1.0,4867998398,2026-12-05T13:56:46+00:00,1.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 56.5,56.5,2.15,58.5,-2.0,56.5,2.19,0.43542150038669764,2.2966252220248666,-6.38437741686001,EXACT_ALT,56.5,2.19,0.43542150038669764,2.2966252220248666,-6.38437741686001,-2.0,4863789238,2026-12-05T13:56:46+00:00,2.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 44.5,44.5,1.7143,43.5,1.0,44.5,1.751,0.5453129057387692,1.8338095238095236,-6.5170085692027975,EXACT_ALT,44.5,1.751,0.5453129057387692,1.8338095238095236,-6.5170085692027975,1.0,4892130542,2026-12-05T13:56:46+00:00,1.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 50.5,50.5,1.7408,49.0,1.5,50.5,1.781,0.535108326807622,1.8687804878048782,-6.848342469329172,EXACT_ALT,50.5,1.781,0.535108326807622,1.8687804878048782,-6.848342469329172,1.5,4904372375,2026-12-05T13:56:46+00:00,1.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 47.5,47.5,1.7143,49.0,1.5,47.5,1.757,0.5432804782947751,1.8406698564593302,-6.86542760592671,EXACT_ALT,47.5,1.757,0.5432804782947751,1.8406698564593302,-6.86542760592671,1.5,4904372372,2026-12-05T13:56:46+00:00,1.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 43.5,43.5,1.8334,43.5,0.0,43.5,1.892,0.5078043704474505,1.9692622950819674,-6.899146722164429,EXACT_MAIN,43.5,1.892,0.5078043704474505,1.9692622950819674,-6.899146722164429,0.0,4904383200,2026-12-05T13:56:46+00:00,0.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 56.5,56.5,1.6451,58.5,2.0,56.5,1.689,0.5645784996133024,1.7712328767123287,-7.121191028615614,EXACT_ALT,56.5,1.689,0.5645784996133024,1.7712328767123287,-7.121191028615614,2.0,4863789239,2026-12-05T13:56:46+00:00,2.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 49.5,49.5,1.8,49.0,0.5,49.5,1.854,0.5151673640167365,1.9411167512690353,-7.269874476987437,EXACT_ALT,49.5,1.854,0.5151673640167365,1.9411167512690353,-7.269874476987437,0.5,4891197567,2026-12-05T13:56:46+00:00,0.5
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 58.5,58.5,1.8,58.5,0.0,58.5,1.884,0.5111572392319668,1.9563451776649747,-7.991696938245985,EXACT_MAIN,58.5,1.884,0.5111572392319668,1.9563451776649747,-7.991696938245985,0.0,4897716116,2026-12-05T13:56:46+00:00,0.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 48.5,48.5,1.8696,49.0,-0.5,48.5,1.943,0.4913612565445027,2.0351624933404366,-8.135099476439777,EXACT_ALT,48.5,1.943,0.4913612565445027,2.0351624933404366,-8.135099476439777,-0.5,4904372389,2026-12-05T13:56:46+00:00,0.5
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 57.5,57.5,1.6897,58.5,1.0,57.5,1.757,0.5432804782947751,1.8406698564593302,-8.201897582531847,EXACT_ALT,57.5,1.757,0.5432804782947751,1.8406698564593302,-8.201897582531847,1.0,4867998399,2026-12-05T13:56:46+00:00,1.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 48.5,48.5,1.8,49.0,0.5,48.5,1.877,0.5086387434554974,1.9660319094184249,-8.445026178010462,EXACT_ALT,48.5,1.877,0.5086387434554974,1.9660319094184249,-8.445026178010462,0.5,4904372388,2026-12-05T13:56:46+00:00,0.5
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 58.5,58.5,1.8696,58.5,0.0,58.5,1.97,0.4888427607680331,2.0456475583864124,-8.605957446808532,EXACT_MAIN,58.5,1.97,0.4888427607680331,2.0456475583864124,-8.605957446808532,0.0,4897716115,2026-12-05T13:56:46+00:00,0.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 47.5,47.5,2.0,49.0,-1.5,47.5,2.09,0.4567195217052249,2.189527603870233,-8.65609565895502,EXACT_ALT,47.5,2.09,0.4567195217052249,2.189527603870233,-8.65609565895502,-1.5,4904372373,2026-12-05T13:56:46+00:00,1.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 44.5,44.5,2.0,43.5,-1.0,44.5,2.1,0.45468709426123083,2.1993146773272416,-9.062581147753834,EXACT_ALT,44.5,2.1,0.45468709426123083,2.1993146773272416,-9.062581147753834,-1.0,4892130541,2026-12-05T13:56:46+00:00,1.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 50.5,50.5,1.9524,49.0,-1.5,50.5,2.05,0.46489167319237795,2.1510387422796184,-9.234549725920138,EXACT_ALT,50.5,2.05,0.46489167319237795,2.1510387422796184,-9.234549725920138,-1.5,4904372374,2026-12-05T13:56:46+00:00,1.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 45.5,45.5,2.15,43.5,-2.0,45.5,2.26,0.4218470196981326,2.3705275924802907,-9.302890764901495,EXACT_ALT,45.5,2.26,0.4218470196981326,2.3705275924802907,-9.302890764901495,-2.0,4904383197,2026-12-05T13:56:46+00:00,2.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 49.5,49.5,1.8696,49.0,-0.5,49.5,1.97,0.48483263598326365,2.0625674217907224,-9.355690376569036,EXACT_ALT,49.5,1.97,0.48483263598326365,2.0625674217907224,-9.355690376569036,-0.5,4891197568,2026-12-05T13:56:46+00:00,0.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 41.5,41.5,1.6897,43.5,2.0,41.5,1.781,0.5363186670137984,1.8645631067961168,-9.378234834678489,EXACT_ALT,41.5,1.781,0.5363186670137984,1.8645631067961168,-9.378234834678489,2.0,4904383195,2026-12-05T13:56:46+00:00,2.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 43.5,43.5,1.8334,43.5,0.0,43.5,1.952,0.49219562955254936,2.031712473572939,-9.7608532778356,EXACT_MAIN,43.5,1.952,0.49219562955254936,2.031712473572939,-9.7608532778356,0.0,4904383201,2026-12-05T13:56:46+00:00,0.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 60.5,60.5,1.9524,58.5,-2.0,60.5,2.07,0.4607970825735869,2.1701526286037307,-10.03397759833289,EXACT_ALT,60.5,2.07,0.4607970825735869,2.1701526286037307,-10.03397759833289,-2.0,4901421754,2026-12-05T13:56:46+00:00,2.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 42.5,42.5,1.7408,43.5,1.0,42.5,1.847,0.516112129944983,1.9375634517766496,-10.155200419177357,EXACT_ALT,42.5,1.847,0.516112129944983,1.9375634517766496,-10.155200419177357,1.0,4904383199,2026-12-05T13:56:46+00:00,1.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 41.5,41.5,1.5715,40.0,1.5,41.5,1.671,0.5705474171164227,1.7527027027027022,-10.338473400154191,EXACT_ALT,41.5,1.671,0.5705474171164227,1.7527027027027022,-10.338473400154191,1.5,4904382299,2026-12-05T13:56:46+00:00,1.5
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 59.5,59.5,1.8696,58.5,-1.0,59.5,2.0,0.4772608468374281,2.095290251916758,-10.771312075274453,EXACT_ALT,59.5,2.0,0.4772608468374281,2.095290251916758,-10.771312075274453,-1.0,4901421749,2026-12-05T13:56:46+00:00,1.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 40.5,40.5,1.6667,40.0,0.5,40.5,1.833,0.5205336123463249,1.921105527638191,-13.242662830238029,EXACT_ALT,40.5,1.833,0.5205336123463249,1.921105527638191,-13.242662830238029,0.5,4904382307,2026-12-05T13:56:46+00:00,0.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 38.5,38.5,1.8,40.0,-1.5,38.5,2.01,0.4750587620788718,2.1050027487630563,-14.489422825803066,EXACT_ALT,38.5,2.01,0.4750587620788718,2.1050027487630563,-14.489422825803066,-1.5,4901734080,2026-12-05T13:56:46+00:00,1.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 39.5,39.5,1.7408,40.0,-0.5,39.5,1.952,0.4891389688563203,2.0444087747458535,-14.850688301491765,EXACT_ALT,39.5,1.952,0.4891389688563203,2.0444087747458535,-14.850688301491765,-0.5,4897590322,2026-12-05T13:56:46+00:00,0.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 23.5,23.5,1.1,40.0,16.5,,,,,,NO_EXACT_PIN_LINE,,,,,,16.5,4904382272,2026-12-05T13:56:46+00:00,16.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 23.5,23.5,6.5,40.0,-16.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-16.5,4904382271,2026-12-05T13:56:46+00:00,16.5
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 74.5,74.5,5.0,58.5,-16.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-16.0,4931900789,2026-12-05T13:56:46+00:00,16.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 74.5,74.5,1.1429,58.5,16.0,,,,,,NO_EXACT_PIN_LINE,,,,,,16.0,4931900790,2026-12-05T13:56:46+00:00,16.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 24.5,24.5,1.1112,40.0,15.5,,,,,,NO_EXACT_PIN_LINE,,,,,,15.5,4904382275,2026-12-05T13:56:46+00:00,15.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 24.5,24.5,6.0,40.0,-15.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.5,4904382276,2026-12-05T13:56:46+00:00,15.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 58.5,58.5,5.5,43.5,-15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.0,4904383145,2026-12-05T13:56:46+00:00,15.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 58.5,58.5,1.125,43.5,15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,15.0,4904383144,2026-12-05T13:56:46+00:00,15.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 28.5,28.5,1.1,43.5,15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,15.0,4917799382,2026-12-05T13:56:46+00:00,15.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 28.5,28.5,6.5,43.5,-15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.0,4917799383,2026-12-05T13:56:46+00:00,15.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 73.5,73.5,4.75,58.5,-15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.0,4901421767,2026-12-05T13:56:46+00:00,15.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 73.5,73.5,1.1539,58.5,15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,15.0,4901421766,2026-12-05T13:56:46+00:00,15.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 25.5,25.5,5.5,40.0,-14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.5,4904382255,2026-12-05T13:56:46+00:00,14.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 25.5,25.5,1.125,40.0,14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,14.5,4904382256,2026-12-05T13:56:46+00:00,14.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 41.5,41.5,2.15,43.5,-2.0,41.5,2.06,0.46368133298620146,2.15665356541269,-0.3085134079666929,EXACT_ALT,41.5,2.06,0.46368133298620146,2.15665356541269,-0.3085134079666929,-2.0,4904383194,2026-12-05T13:56:46+00:00,2.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 42.5,42.5,2.05,43.5,-1.0,42.5,1.97,0.483887870055017,2.066594477531132,-0.8029866387215256,EXACT_ALT,42.5,1.97,0.483887870055017,2.066594477531132,-0.8029866387215256,-1.0,4904383198,2026-12-05T13:56:46+00:00,1.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 45.5,45.5,1.6897,43.5,2.0,45.5,1.649,0.5781529803018676,1.7296460176991149,-2.309490918393442,EXACT_ALT,45.5,1.649,0.5781529803018676,1.7296460176991149,-2.309490918393442,2.0,4904383196,2026-12-05T13:56:46+00:00,2.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 43.5,43.5,1.9091,43.5,0.0,43.5,1.892,0.5078043704474505,1.9692622950819674,-3.055067637877218,EXACT_MAIN,43.5,1.892,0.5078043704474505,1.9692622950819674,-3.055067637877218,0.0,4904383200,2026-12-05T13:56:46+00:00,0.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 44.5,44.5,1.7693,43.5,1.0,44.5,1.751,0.5453129057387692,1.8338095238095236,-3.5177875876395537,EXACT_ALT,44.5,1.751,0.5453129057387692,1.8338095238095236,-3.5177875876395537,1.0,4892130542,2026-12-05T13:56:46+00:00,1.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 41.5,41.5,1.6667,40.0,1.5,41.5,1.671,0.5705474171164227,1.7527027027027022,-4.906861989205835,EXACT_ALT,41.5,1.671,0.5705474171164227,1.7527027027027022,-4.906861989205835,1.5,4904382299,2026-12-05T13:56:46+00:00,1.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 38.5,38.5,2.0,40.0,-1.5,38.5,2.01,0.4750587620788718,2.1050027487630563,-4.988247584225636,EXACT_ALT,38.5,2.01,0.4750587620788718,2.1050027487630563,-4.988247584225636,-1.5,4901734080,2026-12-05T13:56:46+00:00,1.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 40.5,40.5,1.8,40.0,0.5,40.5,1.833,0.5205336123463249,1.921105527638191,-6.303949777661522,EXACT_ALT,40.5,1.833,0.5205336123463249,1.921105527638191,-6.303949777661522,0.5,4904382307,2026-12-05T13:56:46+00:00,0.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 39.5,39.5,1.9091,40.0,-0.5,39.5,1.952,0.4891389688563203,2.0444087747458535,-6.618479455639892,EXACT_ALT,39.5,1.952,0.4891389688563203,2.0444087747458535,-6.618479455639892,-0.5,4897590322,2026-12-05T13:56:46+00:00,0.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 39.5,39.5,1.7693,40.0,0.5,39.5,1.869,0.5108610311436798,1.957479508196721,-9.61335775974873,EXACT_ALT,39.5,1.869,0.5108610311436798,1.957479508196721,-9.61335775974873,0.5,4897590321,2026-12-05T13:56:46+00:00,0.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 41.5,41.5,2.1,40.0,-1.5,41.5,2.22,0.4294525828835775,2.3285457809694794,-9.814957594448714,EXACT_ALT,41.5,2.22,0.4294525828835775,2.3285457809694794,-9.814957594448714,-1.5,4904382300,2026-12-05T13:56:46+00:00,1.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 38.5,38.5,1.7143,40.0,1.5,38.5,1.819,0.5249412379211282,1.9049751243781095,-10.009323583180995,EXACT_ALT,38.5,1.819,0.5249412379211282,1.9049751243781095,-10.009323583180995,1.5,4901734079,2026-12-05T13:56:46+00:00,1.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 40.5,40.5,1.8696,40.0,-0.5,40.5,1.99,0.4794663876536751,2.0856519367157667,-10.358964164268903,EXACT_ALT,40.5,1.99,0.4794663876536751,2.0856519367157667,-10.358964164268903,-0.5,4904382308,2026-12-05T13:56:46+00:00,0.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 41.5,41.5,1.6451,43.5,2.0,41.5,1.781,0.5363186670137984,1.8645631067961168,-11.770216089560027,EXACT_ALT,41.5,1.781,0.5363186670137984,1.8645631067961168,-11.770216089560027,2.0,4904383195,2026-12-05T13:56:46+00:00,2.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 42.5,42.5,1.6897,43.5,1.0,42.5,1.847,0.516112129944983,1.9375634517766496,-12.792533403196227,EXACT_ALT,42.5,1.847,0.516112129944983,1.9375634517766496,-12.792533403196227,1.0,4904383199,2026-12-05T13:56:46+00:00,1.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 43.5,43.5,1.7693,43.5,0.0,43.5,1.952,0.49219562955254936,2.031712473572939,-12.915827263267431,EXACT_MAIN,43.5,1.952,0.49219562955254936,2.031712473572939,-12.915827263267431,0.0,4904383201,2026-12-05T13:56:46+00:00,0.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 44.5,44.5,1.9091,43.5,-1.0,44.5,2.1,0.45468709426123083,2.1993146773272416,-13.195686834588427,EXACT_ALT,44.5,2.1,0.45468709426123083,2.1993146773272416,-13.195686834588427,-1.0,4892130541,2026-12-05T13:56:46+00:00,1.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 45.5,45.5,2.05,43.5,-2.0,45.5,2.26,0.4218470196981326,2.3705275924802907,-13.521360961882822,EXACT_ALT,45.5,2.26,0.4218470196981326,2.3705275924802907,-13.521360961882822,-2.0,4904383197,2026-12-05T13:56:46+00:00,2.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 59.5,59.5,1.1112,43.5,16.0,,,,,,NO_EXACT_PIN_LINE,,,,,,16.0,4904383146,2026-12-05T13:56:46+00:00,16.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 59.5,59.5,6.0,43.5,-16.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-16.0,4904383147,2026-12-05T13:56:46+00:00,16.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 55.5,55.5,1.1112,40.0,15.5,,,,,,NO_EXACT_PIN_LINE,,,,,,15.5,4932787753,2026-12-05T13:56:46+00:00,15.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 55.5,55.5,6.0,40.0,-15.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.5,4932787754,2026-12-05T13:56:46+00:00,15.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 58.5,58.5,1.1334,43.5,15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,15.0,4904383144,2026-12-05T13:56:46+00:00,15.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 58.5,58.5,5.25,43.5,-15.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-15.0,4904383145,2026-12-05T13:56:46+00:00,15.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 54.5,54.5,1.125,40.0,14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,14.5,4932080594,2026-12-05T13:56:46+00:00,14.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 25.5,25.5,6.5,40.0,-14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.5,4904382255,2026-12-05T13:56:46+00:00,14.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 25.5,25.5,1.1,40.0,14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,14.5,4904382256,2026-12-05T13:56:46+00:00,14.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 54.5,54.5,5.5,40.0,-14.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.5,4932080593,2026-12-05T13:56:46+00:00,14.5
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 29.5,29.5,1.1112,43.5,14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,14.0,4904383142,2026-12-05T13:56:46+00:00,14.0
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 29.5,29.5,6.0,43.5,-14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.0,4904383143,2026-12-05T13:56:46+00:00,14.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 57.5,57.5,1.1429,43.5,14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,14.0,4904383162,2026-12-05T13:56:46+00:00,14.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 57.5,57.5,5.0,43.5,-14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.0,4904383163,2026-12-05T13:56:46+00:00,14.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 44.5,44.5,1.1429,58.5,14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,14.0,4901421728,2026-12-05T13:56:46+00:00,14.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 44.5,44.5,5.0,58.5,-14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.0,4901421729,2026-12-05T13:56:46+00:00,14.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 72.5,72.5,4.2,58.5,-14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.0,4901421738,2026-12-05T13:56:46+00:00,14.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 72.5,72.5,1.2,58.5,14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,14.0,4901421739,2026-12-05T13:56:46+00:00,14.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 26.5,26.5,1.1429,40.0,13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,13.5,4904382274,2026-12-05T13:56:46+00:00,13.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 26.5,26.5,5.0,40.0,-13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.5,4904382273,2026-12-05T13:56:46+00:00,13.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 53.5,53.5,5.5,40.0,-13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.5,4904382280,2026-12-05T13:56:46+00:00,13.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 53.5,53.5,1.125,40.0,13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,13.5,4904382279,2026-12-05T13:56:46+00:00,13.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 56.5,56.5,4.4,43.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4904383159,2026-12-05T13:56:46+00:00,13.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 57.5,57.5,1.1539,43.5,14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,14.0,4904383162,2026-12-05T13:56:46+00:00,14.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 57.5,57.5,4.75,43.5,-14.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-14.0,4904383163,2026-12-05T13:56:46+00:00,14.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 26.5,26.5,6.0,40.0,-13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.5,4904382273,2026-12-05T13:56:46+00:00,13.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 26.5,26.5,1.1112,40.0,13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,13.5,4904382274,2026-12-05T13:56:46+00:00,13.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 53.5,53.5,1.1429,40.0,13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,13.5,4904382279,2026-12-05T13:56:46+00:00,13.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 53.5,53.5,5.0,40.0,-13.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.5,4904382280,2026-12-05T13:56:46+00:00,13.5
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 56.5,56.5,1.1819,43.5,13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,13.0,4904383158,2026-12-05T13:56:46+00:00,13.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 30.5,30.5,1.1429,43.5,13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,13.0,4904383184,2026-12-05T13:56:46+00:00,13.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 30.5,30.5,5.0,43.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4904383185,2026-12-05T13:56:46+00:00,13.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 45.5,45.5,4.5,58.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4901421720,2026-12-05T13:56:46+00:00,13.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 45.5,45.5,1.1667,58.5,13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,13.0,4901421721,2026-12-05T13:56:46+00:00,13.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 71.5,71.5,4.0,58.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4901421764,2026-12-05T13:56:46+00:00,13.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 71.5,71.5,1.2223,58.5,13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,13.0,4901421765,2026-12-05T13:56:46+00:00,13.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 27.5,27.5,4.2,40.0,-12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.5,4904382265,2026-12-05T13:56:46+00:00,12.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 27.5,27.5,1.2,40.0,12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,12.5,4904382266,2026-12-05T13:56:46+00:00,12.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 52.5,52.5,5.25,40.0,-12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.5,4904382286,2026-12-05T13:56:46+00:00,12.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 52.5,52.5,1.1334,40.0,12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,12.5,4904382285,2026-12-05T13:56:46+00:00,12.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 56.5,56.5,4.4,43.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4904383159,2026-12-05T13:56:46+00:00,13.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 30.5,30.5,1.1334,43.5,13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,13.0,4904383184,2026-12-05T13:56:46+00:00,13.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 30.5,30.5,5.25,43.5,-13.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-13.0,4904383185,2026-12-05T13:56:46+00:00,13.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 27.5,27.5,4.75,40.0,-12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.5,4904382265,2026-12-05T13:56:46+00:00,12.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 27.5,27.5,1.1539,40.0,12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,12.5,4904382266,2026-12-05T13:56:46+00:00,12.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 52.5,52.5,1.1539,40.0,12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,12.5,4904382285,2026-12-05T13:56:46+00:00,12.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 52.5,52.5,4.75,40.0,-12.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.5,4904382286,2026-12-05T13:56:46+00:00,12.5
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 55.5,55.5,1.2,43.5,12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,12.0,4904383160,2026-12-05T13:56:46+00:00,12.0
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 55.5,55.5,4.2,43.5,-12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.0,4904383161,2026-12-05T13:56:46+00:00,12.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 31.5,31.5,1.1819,43.5,12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,12.0,4904383180,2026-12-05T13:56:46+00:00,12.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 31.5,31.5,4.4,43.5,-12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.0,4904383181,2026-12-05T13:56:46+00:00,12.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 46.5,46.5,4.4,58.5,-12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.0,4901421730,2026-12-05T13:56:46+00:00,12.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 46.5,46.5,1.1819,58.5,12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,12.0,4901421731,2026-12-05T13:56:46+00:00,12.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 70.5,70.5,3.7,58.5,-12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.0,4901421762,2026-12-05T13:56:46+00:00,12.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 70.5,70.5,1.25,58.5,12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,12.0,4901421763,2026-12-05T13:56:46+00:00,12.0
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 28.5,28.5,4.0,40.0,-11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.5,4904382269,2026-12-05T13:56:46+00:00,11.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 28.5,28.5,1.2223,40.0,11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,11.5,4904382270,2026-12-05T13:56:46+00:00,11.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 51.5,51.5,5.0,40.0,-11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.5,4904382284,2026-12-05T13:56:46+00:00,11.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 51.5,51.5,1.1429,40.0,11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,11.5,4904382283,2026-12-05T13:56:46+00:00,11.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 54.5,54.5,3.75,43.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4904383154,2026-12-05T13:56:46+00:00,11.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 54.5,54.5,1.2353,43.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4904383155,2026-12-05T13:56:46+00:00,11.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 32.5,32.5,4.2,43.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4904383182,2026-12-05T13:56:46+00:00,11.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 32.5,32.5,1.2,43.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4904383183,2026-12-05T13:56:46+00:00,11.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 47.5,47.5,4.0,58.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4901421726,2026-12-05T13:56:46+00:00,11.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 47.5,47.5,1.2223,58.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4901421727,2026-12-05T13:56:46+00:00,11.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 69.5,69.5,3.5,58.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4901421761,2026-12-05T13:56:46+00:00,11.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 69.5,69.5,1.2667,58.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4901421760,2026-12-05T13:56:46+00:00,11.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 59.5,59.5,1.2667,49.0,10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,10.5,4904372364,2026-12-05T13:56:46+00:00,10.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 59.5,59.5,3.5,49.0,-10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.5,4904372365,2026-12-05T13:56:46+00:00,10.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 29.5,29.5,3.7,40.0,-10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.5,4904382259,2026-12-05T13:56:46+00:00,10.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 29.5,29.5,1.25,40.0,10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,10.5,4904382260,2026-12-05T13:56:46+00:00,10.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 50.5,50.5,1.2,40.0,10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,10.5,4904382287,2026-12-05T13:56:46+00:00,10.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 50.5,50.5,4.2,40.0,-10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.5,4904382288,2026-12-05T13:56:46+00:00,10.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 53.5,53.5,1.2667,43.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4904383156,2026-12-05T13:56:46+00:00,10.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 53.5,53.5,3.5,43.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4904383157,2026-12-05T13:56:46+00:00,10.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 33.5,33.5,3.75,43.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4904383176,2026-12-05T13:56:46+00:00,10.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 33.5,33.5,1.2353,43.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4904383177,2026-12-05T13:56:46+00:00,10.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 48.5,48.5,3.7,58.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4901421712,2026-12-05T13:56:46+00:00,10.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 48.5,48.5,1.25,58.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4901421713,2026-12-05T13:56:46+00:00,10.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 68.5,68.5,1.3125,58.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4901421714,2026-12-05T13:56:46+00:00,10.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 68.5,68.5,3.2,58.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4901421715,2026-12-05T13:56:46+00:00,10.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 39.5,39.5,3.5,49.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904372362,2026-12-05T13:56:46+00:00,9.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 39.5,39.5,1.2667,49.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904372363,2026-12-05T13:56:46+00:00,9.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 58.5,58.5,3.25,49.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904372386,2026-12-05T13:56:46+00:00,9.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 58.5,58.5,1.3031,49.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904372387,2026-12-05T13:56:46+00:00,9.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 49.5,49.5,1.2223,40.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904382261,2026-12-05T13:56:46+00:00,9.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 49.5,49.5,4.0,40.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904382262,2026-12-05T13:56:46+00:00,9.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 30.5,30.5,1.3125,40.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904382293,2026-12-05T13:56:46+00:00,9.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 30.5,30.5,3.2,40.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904382294,2026-12-05T13:56:46+00:00,9.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 52.5,52.5,1.2858,43.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4904383150,2026-12-05T13:56:46+00:00,9.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 52.5,52.5,3.4,43.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4904383151,2026-12-05T13:56:46+00:00,9.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 34.5,34.5,1.2858,43.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4904383178,2026-12-05T13:56:46+00:00,9.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 34.5,34.5,3.4,43.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4904383179,2026-12-05T13:56:46+00:00,9.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 49.5,49.5,3.4,58.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4901421722,2026-12-05T13:56:46+00:00,9.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 49.5,49.5,1.2858,58.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4901421723,2026-12-05T13:56:46+00:00,9.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 67.5,67.5,3.0,58.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4901421733,2026-12-05T13:56:46+00:00,9.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 67.5,67.5,1.3572,58.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4901421732,2026-12-05T13:56:46+00:00,9.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 57.5,57.5,1.3334,49.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904372370,2026-12-05T13:56:46+00:00,8.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 57.5,57.5,3.1,49.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904372371,2026-12-05T13:56:46+00:00,8.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 40.5,40.5,1.3125,49.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904372400,2026-12-05T13:56:46+00:00,8.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 40.5,40.5,3.2,49.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904372401,2026-12-05T13:56:46+00:00,8.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 31.5,31.5,1.3572,40.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904382297,2026-12-05T13:56:46+00:00,8.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 31.5,31.5,3.0,40.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904382298,2026-12-05T13:56:46+00:00,8.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 48.5,48.5,3.75,40.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904382303,2026-12-05T13:56:46+00:00,8.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 48.5,48.5,1.2353,40.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904382304,2026-12-05T13:56:46+00:00,8.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 51.5,51.5,3.1,43.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4904383153,2026-12-05T13:56:46+00:00,8.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 31.5,31.5,1.1539,43.5,12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,12.0,4904383180,2026-12-05T13:56:46+00:00,12.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 31.5,31.5,4.75,43.5,-12.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-12.0,4904383181,2026-12-05T13:56:46+00:00,12.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 28.5,28.5,4.4,40.0,-11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.5,4904382269,2026-12-05T13:56:46+00:00,11.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 28.5,28.5,1.1819,40.0,11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,11.5,4904382270,2026-12-05T13:56:46+00:00,11.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 51.5,51.5,1.2,40.0,11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,11.5,4904382283,2026-12-05T13:56:46+00:00,11.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 51.5,51.5,4.2,40.0,-11.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.5,4904382284,2026-12-05T13:56:46+00:00,11.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 54.5,54.5,3.7,43.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4904383154,2026-12-05T13:56:46+00:00,11.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 54.5,54.5,1.25,43.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4904383155,2026-12-05T13:56:46+00:00,11.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 32.5,32.5,4.4,43.5,-11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-11.0,4904383182,2026-12-05T13:56:46+00:00,11.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 32.5,32.5,1.1819,43.5,11.0,,,,,,NO_EXACT_PIN_LINE,,,,,,11.0,4904383183,2026-12-05T13:56:46+00:00,11.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 29.5,29.5,4.2,40.0,-10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.5,4904382259,2026-12-05T13:56:46+00:00,10.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 29.5,29.5,1.2,40.0,10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,10.5,4904382260,2026-12-05T13:56:46+00:00,10.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 50.5,50.5,1.2353,40.0,10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,10.5,4904382287,2026-12-05T13:56:46+00:00,10.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 50.5,50.5,3.75,40.0,-10.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.5,4904382288,2026-12-05T13:56:46+00:00,10.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 53.5,53.5,1.2858,43.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4904383156,2026-12-05T13:56:46+00:00,10.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 53.5,53.5,3.4,43.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4904383157,2026-12-05T13:56:46+00:00,10.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 33.5,33.5,4.0,43.5,-10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-10.0,4904383176,2026-12-05T13:56:46+00:00,10.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 33.5,33.5,1.2223,43.5,10.0,,,,,,NO_EXACT_PIN_LINE,,,,,,10.0,4904383177,2026-12-05T13:56:46+00:00,10.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 49.5,49.5,1.2667,40.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904382261,2026-12-05T13:56:46+00:00,9.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 49.5,49.5,3.5,40.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904382262,2026-12-05T13:56:46+00:00,9.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 30.5,30.5,1.25,40.0,9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,9.5,4904382293,2026-12-05T13:56:46+00:00,9.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 30.5,30.5,3.7,40.0,-9.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.5,4904382294,2026-12-05T13:56:46+00:00,9.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 52.5,52.5,1.3031,43.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4904383150,2026-12-05T13:56:46+00:00,9.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 52.5,52.5,3.25,43.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4904383151,2026-12-05T13:56:46+00:00,9.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 34.5,34.5,1.2667,43.5,9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,9.0,4904383178,2026-12-05T13:56:46+00:00,9.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 34.5,34.5,3.5,43.5,-9.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-9.0,4904383179,2026-12-05T13:56:46+00:00,9.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 31.5,31.5,1.2858,40.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904382297,2026-12-05T13:56:46+00:00,8.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 31.5,31.5,3.4,40.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904382298,2026-12-05T13:56:46+00:00,8.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 48.5,48.5,3.4,40.0,-8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.5,4904382303,2026-12-05T13:56:46+00:00,8.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 48.5,48.5,1.2858,40.0,8.5,,,,,,NO_EXACT_PIN_LINE,,,,,,8.5,4904382304,2026-12-05T13:56:46+00:00,8.5
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 51.5,51.5,1.3334,43.5,8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,8.0,4904383152,2026-12-05T13:56:46+00:00,8.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 35.5,35.5,3.2,43.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4904383172,2026-12-05T13:56:46+00:00,8.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 35.5,35.5,1.3125,43.5,8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,8.0,4904383173,2026-12-05T13:56:46+00:00,8.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 66.5,66.5,1.3847,58.5,8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,8.0,4901421750,2026-12-05T13:56:46+00:00,8.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 50.5,50.5,1.3125,58.5,8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,8.0,4901421742,2026-12-05T13:56:46+00:00,8.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 50.5,50.5,3.2,58.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4901421743,2026-12-05T13:56:46+00:00,8.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 66.5,66.5,2.85,58.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4901421751,2026-12-05T13:56:46+00:00,8.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 56.5,56.5,2.85,49.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904372384,2026-12-05T13:56:46+00:00,7.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 56.5,56.5,1.3847,49.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904372385,2026-12-05T13:56:46+00:00,7.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 41.5,41.5,1.3847,49.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904372398,2026-12-05T13:56:46+00:00,7.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 41.5,41.5,2.85,49.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904372399,2026-12-05T13:56:46+00:00,7.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 47.5,47.5,1.2858,40.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904382267,2026-12-05T13:56:46+00:00,7.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 47.5,47.5,3.4,40.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904382268,2026-12-05T13:56:46+00:00,7.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 32.5,32.5,2.85,40.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904382295,2026-12-05T13:56:46+00:00,7.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 32.5,32.5,1.3847,40.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904382296,2026-12-05T13:56:46+00:00,7.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 50.5,50.5,1.3847,43.5,7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,7.0,4904383148,2026-12-05T13:56:46+00:00,7.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 50.5,50.5,2.85,43.5,-7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.0,4904383149,2026-12-05T13:56:46+00:00,7.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 51.5,51.5,3.1,43.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4904383153,2026-12-05T13:56:46+00:00,8.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 35.5,35.5,3.4,43.5,-8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-8.0,4904383172,2026-12-05T13:56:46+00:00,8.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 35.5,35.5,1.2858,43.5,8.0,,,,,,NO_EXACT_PIN_LINE,,,,,,8.0,4904383173,2026-12-05T13:56:46+00:00,8.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 47.5,47.5,3.1,40.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904382268,2026-12-05T13:56:46+00:00,7.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 47.5,47.5,1.3334,40.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904382267,2026-12-05T13:56:46+00:00,7.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 32.5,32.5,3.15,40.0,-7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.5,4904382295,2026-12-05T13:56:46+00:00,7.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 32.5,32.5,1.3226,40.0,7.5,,,,,,NO_EXACT_PIN_LINE,,,,,,7.5,4904382296,2026-12-05T13:56:46+00:00,7.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 50.5,50.5,1.4167,43.5,7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,7.0,4904383148,2026-12-05T13:56:46+00:00,7.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 50.5,50.5,2.7,43.5,-7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.0,4904383149,2026-12-05T13:56:46+00:00,7.0
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 36.5,36.5,1.3334,43.5,7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,7.0,4904383174,2026-12-05T13:56:46+00:00,7.0
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 36.5,36.5,3.1,43.5,-7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.0,4904383175,2026-12-05T13:56:46+00:00,7.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 65.5,65.5,2.65,58.5,-7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.0,4901421717,2026-12-05T13:56:46+00:00,7.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 65.5,65.5,1.4348,58.5,7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,7.0,4901421716,2026-12-05T13:56:46+00:00,7.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 51.5,51.5,1.3847,58.5,7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,7.0,4901421746,2026-12-05T13:56:46+00:00,7.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 51.5,51.5,2.85,58.5,-7.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-7.0,4901421747,2026-12-05T13:56:46+00:00,7.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 55.5,55.5,1.4167,49.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904372366,2026-12-05T13:56:46+00:00,6.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 55.5,55.5,2.7,49.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904372367,2026-12-05T13:56:46+00:00,6.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 42.5,42.5,2.75,49.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904372396,2026-12-05T13:56:46+00:00,6.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 42.5,42.5,1.4,49.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904372397,2026-12-05T13:56:46+00:00,6.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 33.5,33.5,1.4546,40.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904382281,2026-12-05T13:56:46+00:00,6.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 33.5,33.5,2.6,40.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904382282,2026-12-05T13:56:46+00:00,6.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 46.5,46.5,1.3334,40.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904382301,2026-12-05T13:56:46+00:00,6.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 46.5,46.5,3.1,40.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904382302,2026-12-05T13:56:46+00:00,6.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 37.5,37.5,1.4348,43.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4904383166,2026-12-05T13:56:46+00:00,6.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 37.5,37.5,2.65,43.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4904383167,2026-12-05T13:56:46+00:00,6.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 49.5,49.5,2.65,43.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4904383168,2026-12-05T13:56:46+00:00,6.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 49.5,49.5,1.4348,43.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4904383169,2026-12-05T13:56:46+00:00,6.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 52.5,52.5,1.4167,58.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4901421734,2026-12-05T13:56:46+00:00,6.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 52.5,52.5,2.7,58.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4901421735,2026-12-05T13:56:46+00:00,6.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 64.5,64.5,2.5,58.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4901421753,2026-12-05T13:56:46+00:00,6.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 64.5,64.5,1.5,58.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4901421752,2026-12-05T13:56:46+00:00,6.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 54.5,54.5,2.55,49.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904372382,2026-12-05T13:56:46+00:00,5.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 54.5,54.5,1.4762,49.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904372383,2026-12-05T13:56:46+00:00,5.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 43.5,43.5,1.4546,49.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904372394,2026-12-05T13:56:46+00:00,5.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 43.5,43.5,2.6,49.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904372395,2026-12-05T13:56:46+00:00,5.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 45.5,45.5,3.0,40.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904382253,2026-12-05T13:56:46+00:00,5.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 45.5,45.5,1.3572,40.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904382254,2026-12-05T13:56:46+00:00,5.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 34.5,34.5,1.5455,40.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904382289,2026-12-05T13:56:46+00:00,5.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 34.5,34.5,2.35,40.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904382290,2026-12-05T13:56:46+00:00,5.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 38.5,38.5,1.5,43.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4904383186,2026-12-05T13:56:46+00:00,5.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 38.5,38.5,2.5,43.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4904383187,2026-12-05T13:56:46+00:00,5.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 48.5,48.5,2.55,43.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4904383192,2026-12-05T13:56:46+00:00,5.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 48.5,48.5,1.4762,43.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4904383193,2026-12-05T13:56:46+00:00,5.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 53.5,53.5,2.6,58.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4901421744,2026-12-05T13:56:46+00:00,5.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 53.5,53.5,1.4546,58.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4901421745,2026-12-05T13:56:46+00:00,5.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 63.5,63.5,1.5455,58.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4901421756,2026-12-05T13:56:46+00:00,5.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 63.5,63.5,2.35,58.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4901421757,2026-12-05T13:56:46+00:00,5.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 53.5,53.5,1.5455,49.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904372380,2026-12-05T13:56:46+00:00,4.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 53.5,53.5,2.35,49.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904372381,2026-12-05T13:56:46+00:00,4.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 44.5,44.5,1.5455,49.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904372392,2026-12-05T13:56:46+00:00,4.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 44.5,44.5,2.35,49.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904372393,2026-12-05T13:56:46+00:00,4.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 35.5,35.5,1.5715,40.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904382257,2026-12-05T13:56:46+00:00,4.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 35.5,35.5,2.25,40.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904382258,2026-12-05T13:56:46+00:00,4.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 44.5,44.5,2.75,40.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904382305,2026-12-05T13:56:46+00:00,4.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 44.5,44.5,1.4,40.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904382306,2026-12-05T13:56:46+00:00,4.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 47.5,47.5,2.35,43.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4904383164,2026-12-05T13:56:46+00:00,4.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 47.5,47.5,1.5455,43.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4904383165,2026-12-05T13:56:46+00:00,4.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 39.5,39.5,1.5264,43.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4904383170,2026-12-05T13:56:46+00:00,4.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 39.5,39.5,2.4,43.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4904383171,2026-12-05T13:56:46+00:00,4.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 62.5,62.5,2.25,58.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4901421736,2026-12-05T13:56:46+00:00,4.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 62.5,62.5,1.5715,58.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4901421737,2026-12-05T13:56:46+00:00,4.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 54.5,54.5,2.5,58.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4901421740,2026-12-05T13:56:46+00:00,4.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 54.5,54.5,1.5,58.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4901421741,2026-12-05T13:56:46+00:00,4.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 45.5,45.5,1.5715,49.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904372368,2026-12-05T13:56:46+00:00,3.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 45.5,45.5,2.25,49.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904372369,2026-12-05T13:56:46+00:00,3.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 52.5,52.5,1.5715,49.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904372378,2026-12-05T13:56:46+00:00,3.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 52.5,52.5,2.25,49.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904372379,2026-12-05T13:56:46+00:00,3.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 43.5,43.5,2.55,40.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904382278,2026-12-05T13:56:46+00:00,3.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 43.5,43.5,1.4762,40.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904382277,2026-12-05T13:56:46+00:00,3.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 36.5,36.5,1.6667,40.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904382291,2026-12-05T13:56:46+00:00,3.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 36.5,36.5,2.1,40.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904382292,2026-12-05T13:56:46+00:00,3.5
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 46.5,46.5,1.625,43.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4904383191,2026-12-05T13:56:46+00:00,3.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 40.5,40.5,2.25,43.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4904383188,2026-12-05T13:56:46+00:00,3.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 40.5,40.5,1.5715,43.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4904383189,2026-12-05T13:56:46+00:00,3.0
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 46.5,46.5,2.2,43.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4904383190,2026-12-05T13:56:46+00:00,3.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 55.5,55.5,2.25,58.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4901421718,2026-12-05T13:56:46+00:00,3.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 55.5,55.5,1.5715,58.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4901421719,2026-12-05T13:56:46+00:00,3.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Plus de 61.5,61.5,2.1,58.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4901421758,2026-12-05T13:56:46+00:00,3.0
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,total,Moins de 61.5,61.5,1.6667,58.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4901421759,2026-12-05T13:56:46+00:00,3.0
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 51.5,51.5,1.6451,49.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904372376,2026-12-05T13:56:46+00:00,2.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 51.5,51.5,2.15,49.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904372377,2026-12-05T13:56:46+00:00,2.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Plus de 46.5,46.5,1.6451,49.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904372390,2026-12-05T13:56:46+00:00,2.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,total,Moins de 46.5,46.5,2.15,49.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904372391,2026-12-05T13:56:46+00:00,2.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 37.5,37.5,1.7693,40.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904382263,2026-12-05T13:56:46+00:00,2.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 37.5,37.5,1.9091,40.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904382264,2026-12-05T13:56:46+00:00,2.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 42.5,42.5,1.5264,40.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904382309,2026-12-05T13:56:46+00:00,2.5
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 42.5,42.5,2.4,40.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904382310,2026-12-05T13:56:46+00:00,2.5
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (+2.5),2.5,1.2353,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372352,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (-2.5),-2.5,3.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372353,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+16.5),16.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372354,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-16.5),-16.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372355,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-17.5),-17.5,3.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372356,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+17.5),17.5,1.2858,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372357,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-6.5),-6.5,1.6667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372358,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+6.5),6.5,2.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372359,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-1.5),-1.5,1.3334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372360,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+1.5),1.5,3.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372361,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-7.5),-7.5,1.8334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901021390,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+7.5),7.5,1.8334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901021391,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-12.5),-12.5,2.35,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372322,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+12.5),12.5,1.5455,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372323,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-5.5),-5.5,1.625,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372324,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+5.5),5.5,2.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372325,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-13.5),-13.5,2.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372326,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+13.5),13.5,1.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372327,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (+3.5),3.5,1.1667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372328,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (-3.5),-3.5,4.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372329,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+2.5),2.5,2.85,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372330,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-2.5),-2.5,1.3847,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372331,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-9.5),-9.5,2.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372332,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+9.5),9.5,1.7143,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372333,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-4.5),-4.5,1.5455,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372334,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+4.5),4.5,2.35,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372335,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-3.5),-3.5,1.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372336,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+3.5),3.5,2.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372337,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-14.5),-14.5,2.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372338,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+14.5),14.5,1.4167,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372339,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-8.5),-8.5,1.9091,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372340,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+8.5),8.5,1.7693,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372341,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-11.5),-11.5,2.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372342,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+11.5),11.5,1.5715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372343,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-18.5),-18.5,3.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372344,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+18.5),18.5,1.2667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372345,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-15.5),-15.5,2.85,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372346,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+15.5),15.5,1.3847,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372347,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (-10.5),-10.5,2.15,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372348,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (+10.5),10.5,1.6451,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372349,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,1 (-1.5),-1.5,3.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372350,2026-12-05T13:56:46+00:00,
-Buffalo Bulls vs. Toledo Rockets,Buffalo Bulls vs Toledo Rockets,spread,2 (+1.5),1.5,1.2667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904372351,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 33.5,33.5,1.3847,40.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904382281,2026-12-05T13:56:46+00:00,6.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 33.5,33.5,2.85,40.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904382282,2026-12-05T13:56:46+00:00,6.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 46.5,46.5,2.75,40.0,-6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.5,4904382302,2026-12-05T13:56:46+00:00,6.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 46.5,46.5,1.4,40.0,6.5,,,,,,NO_EXACT_PIN_LINE,,,,,,6.5,4904382301,2026-12-05T13:56:46+00:00,6.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 37.5,37.5,1.4,43.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4904383166,2026-12-05T13:56:46+00:00,6.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 37.5,37.5,2.75,43.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4904383167,2026-12-05T13:56:46+00:00,6.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 49.5,49.5,2.6,43.5,-6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-6.0,4904383168,2026-12-05T13:56:46+00:00,6.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 49.5,49.5,1.4546,43.5,6.0,,,,,,NO_EXACT_PIN_LINE,,,,,,6.0,4904383169,2026-12-05T13:56:46+00:00,6.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 45.5,45.5,2.65,40.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904382253,2026-12-05T13:56:46+00:00,5.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 45.5,45.5,1.4348,40.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904382254,2026-12-05T13:56:46+00:00,5.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 34.5,34.5,1.4546,40.0,5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,5.5,4904382289,2026-12-05T13:56:46+00:00,5.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 34.5,34.5,2.6,40.0,-5.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.5,4904382290,2026-12-05T13:56:46+00:00,5.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 38.5,38.5,1.4546,43.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4904383186,2026-12-05T13:56:46+00:00,5.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 38.5,38.5,2.6,43.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4904383187,2026-12-05T13:56:46+00:00,5.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 48.5,48.5,2.5,43.5,-5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-5.0,4904383192,2026-12-05T13:56:46+00:00,5.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 48.5,48.5,1.5,43.5,5.0,,,,,,NO_EXACT_PIN_LINE,,,,,,5.0,4904383193,2026-12-05T13:56:46+00:00,5.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 35.5,35.5,1.5,40.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904382257,2026-12-05T13:56:46+00:00,4.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 35.5,35.5,2.5,40.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904382258,2026-12-05T13:56:46+00:00,4.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 44.5,44.5,2.5,40.0,-4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.5,4904382305,2026-12-05T13:56:46+00:00,4.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 44.5,44.5,1.5,40.0,4.5,,,,,,NO_EXACT_PIN_LINE,,,,,,4.5,4904382306,2026-12-05T13:56:46+00:00,4.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 47.5,47.5,2.25,43.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4904383164,2026-12-05T13:56:46+00:00,4.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 47.5,47.5,1.5715,43.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4904383165,2026-12-05T13:56:46+00:00,4.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 39.5,39.5,1.5,43.5,4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,4.0,4904383170,2026-12-05T13:56:46+00:00,4.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 39.5,39.5,2.5,43.5,-4.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-4.0,4904383171,2026-12-05T13:56:46+00:00,4.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 43.5,43.5,1.5556,40.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904382277,2026-12-05T13:56:46+00:00,3.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 43.5,43.5,2.3,40.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904382278,2026-12-05T13:56:46+00:00,3.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 36.5,36.5,1.5455,40.0,3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,3.5,4904382291,2026-12-05T13:56:46+00:00,3.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 36.5,36.5,2.35,40.0,-3.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.5,4904382292,2026-12-05T13:56:46+00:00,3.5
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 40.5,40.5,2.35,43.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4904383188,2026-12-05T13:56:46+00:00,3.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 40.5,40.5,1.5455,43.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4904383189,2026-12-05T13:56:46+00:00,3.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Plus de 46.5,46.5,2.1,43.5,-3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,-3.0,4904383190,2026-12-05T13:56:46+00:00,3.0
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,total,Moins de 46.5,46.5,1.6667,43.5,3.0,,,,,,NO_EXACT_PIN_LINE,,,,,,3.0,4904383191,2026-12-05T13:56:46+00:00,3.0
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 37.5,37.5,1.6451,40.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904382263,2026-12-05T13:56:46+00:00,2.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 37.5,37.5,2.15,40.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904382264,2026-12-05T13:56:46+00:00,2.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Moins de 42.5,42.5,1.6451,40.0,2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,2.5,4904382309,2026-12-05T13:56:46+00:00,2.5
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,total,Plus de 42.5,42.5,2.15,40.0,-2.5,,,,,,NO_EXACT_PIN_LINE,,,,,,-2.5,4904382310,2026-12-05T13:56:46+00:00,2.5
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+1.5),1.5,1.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383232,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-1.5),-1.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383233,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+2.5),2.5,1.2223,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383234,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-2.5),-2.5,4.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383235,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+11.5),11.5,1.625,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383236,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-11.5),-11.5,2.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383237,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+21.5),21.5,1.1819,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383238,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-21.5),-21.5,4.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383239,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+11.5),11.5,1.5715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383236,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-11.5),-11.5,2.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383237,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+16.5),16.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383253,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-21.5),-21.5,4.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383239,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+4.5),4.5,2.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383240,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-4.5),-4.5,1.5264,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383241,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-3.5),-3.5,1.4546,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383242,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+3.5),3.5,2.6,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383243,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-12.5),-12.5,2.3,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383244,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+12.5),12.5,1.5556,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383245,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+22.5),22.5,1.1539,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383246,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-3.5),-3.5,1.4762,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383242,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+3.5),3.5,2.55,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383243,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-12.5),-12.5,2.35,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383244,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+12.5),12.5,1.5455,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383245,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+21.5),21.5,1.1667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383238,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-22.5),-22.5,4.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383247,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+17.5),17.5,1.3125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383248,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-17.5),-17.5,3.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383249,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-15.5),-15.5,2.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383250,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+15.5),15.5,1.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383251,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-16.5),-16.5,2.85,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383252,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+16.5),16.5,1.3847,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383253,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-13.5),-13.5,2.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383254,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+13.5),13.5,1.5264,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383255,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+14.5),14.5,1.4348,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383256,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-14.5),-14.5,2.65,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383257,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-10.5),-10.5,2.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383258,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+10.5),10.5,1.6667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383259,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-19.5),-19.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383260,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+19.5),19.5,1.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383261,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-18.5),-18.5,3.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383262,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+18.5),18.5,1.2858,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383263,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+24.5),24.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383264,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-24.5),-24.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383265,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+5.5),5.5,2.3,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383266,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-5.5),-5.5,1.5556,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383267,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-20.5),-20.5,3.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383268,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+20.5),20.5,1.2353,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383269,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+17.5),17.5,1.3031,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383248,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-17.5),-17.5,3.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383249,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-15.5),-15.5,2.85,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383250,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+15.5),15.5,1.3847,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383251,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-16.5),-16.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383252,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+8.5),8.5,1.05,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4915163669,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-13.5),-13.5,2.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383254,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-8.5),-8.5,8.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4915163668,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+13.5),13.5,1.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383255,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-14.5),-14.5,2.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383257,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-10.5),-10.5,2.15,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383258,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+10.5),10.5,1.6451,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383259,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-19.5),-19.5,3.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383260,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+14.5),14.5,1.4167,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383256,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-18.5),-18.5,3.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383262,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+18.5),18.5,1.2667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383263,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+19.5),19.5,1.2353,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383261,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+5.5),5.5,2.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383266,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-5.5),-5.5,1.5715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383267,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-20.5),-20.5,4.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383268,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+20.5),20.5,1.2223,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383269,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-9.5),-9.5,1.9091,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897136678,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-23.5),-23.5,5.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383270,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-23.5),-23.5,5.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383270,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+9.5),9.5,1.7693,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897136679,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+23.5),23.5,1.1429,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383271,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-2.5),-2.5,1.3334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383274,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+2.5),2.5,3.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383275,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+1.5),1.5,3.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383276,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-1.5),-1.5,1.3031,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383277,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+23.5),23.5,1.1334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383271,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-2.5),-2.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383274,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+2.5),2.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383275,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+1.5),1.5,3.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383276,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-1.5),-1.5,1.3125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383277,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+6.5),6.5,2.15,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383278,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-6.5),-6.5,1.6451,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383279,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+8.5),8.5,1.8,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897108803,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-8.5),-8.5,1.8696,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897108804,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+22.5),22.5,1.1539,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383246,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (-7.5),-7.5,1.8,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4892130543,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (+7.5),7.5,1.8696,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4892130544,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-7.5),-7.5,7.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4905163378,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+7.5),7.5,1.0715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4905163379,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+5.5),5.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383224,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-5.5),-5.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383225,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-7.5),-7.5,8.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4905163378,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+7.5),7.5,1.0625,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4905163379,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+5.5),5.5,1.1112,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383224,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-5.5),-5.5,6.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383225,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-6.5),-6.5,6.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383226,2026-12-05T13:56:46+00:00,
 GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+6.5),6.5,1.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383227,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+3.5),3.5,1.1539,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383228,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-3.5),-3.5,4.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383229,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-4.5),-4.5,5.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383230,2026-12-05T13:56:46+00:00,
-GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+4.5),4.5,1.1334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383231,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+3.5),3.5,1.1429,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383228,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-3.5),-3.5,5.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383229,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,2 (-4.5),-4.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383230,2026-12-05T13:56:46+00:00,
+GEORGIE BULLDOGS vs. Texas Longhorns,Georgia Bulldogs vs Texas Longhorns,spread,1 (+4.5),4.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904383231,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (-2.5),-2.5,6.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382336,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-5.5),-5.5,1.3125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382337,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+5.5),5.5,3.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382338,2026-12-05T13:56:46+00:00,
@@ -341,7 +195,7 @@ Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-26.5
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-8.5),-8.5,1.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382343,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+8.5),8.5,2.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382344,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-13.5),-13.5,1.7693,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897835273,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-23.5),-23.5,3.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382346,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-23.5),-23.5,3.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382346,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-17.5),-17.5,2.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382347,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+13.5),13.5,1.9091,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897835272,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-27.5),-27.5,4.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382349,2026-12-05T13:56:46+00:00,
@@ -362,28 +216,28 @@ Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-3.5)
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+3.5),3.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382364,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-6.5),-6.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382365,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+6.5),6.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382366,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+28.5),28.5,1.1334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382367,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-28.5),-28.5,5.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382368,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+28.5),28.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382367,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-28.5),-28.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382368,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-25.5),-25.5,4.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382369,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+25.5),25.5,1.2223,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382370,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-24.5),-24.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382371,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+24.5),24.5,1.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382372,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-29.5),-29.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382373,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+29.5),29.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382374,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+23.5),23.5,1.3031,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382345,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-24.5),-24.5,3.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382371,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+24.5),24.5,1.2353,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382372,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-29.5),-29.5,6.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382373,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+29.5),29.5,1.1112,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382374,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+23.5),23.5,1.2858,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382345,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-12.5),-12.5,1.6897,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897590323,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+12.5),12.5,2.05,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4897590324,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+27.5),27.5,1.1539,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382350,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (-1.5),-1.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382317,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (+1.5),1.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382318,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-20.5),-20.5,2.65,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382319,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+20.5),20.5,1.4348,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382320,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-20.5),-20.5,2.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382319,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+20.5),20.5,1.4167,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382320,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-10.5),-10.5,1.625,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382321,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+10.5),10.5,2.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382322,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+11.5),11.5,2.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382323,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-11.5),-11.5,1.6667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382324,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+21.5),21.5,1.3637,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382325,2026-12-05T13:56:46+00:00,
-Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-21.5),-21.5,2.9,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382326,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+21.5),21.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382325,2026-12-05T13:56:46+00:00,
+Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-21.5),-21.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382326,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+2.5),2.5,4.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382327,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-2.5),-2.5,1.1819,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382328,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-7.5),-7.5,1.4546,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382329,2026-12-05T13:56:46+00:00,
@@ -393,65 +247,3 @@ Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-9.5)
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (-4.5),-4.5,1.2858,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382333,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,2 (+4.5),4.5,3.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382334,2026-12-05T13:56:46+00:00,
 Indiana Hoosiers vs. UCLA Bruins,Indiana Hoosiers vs UCLA Bruins,spread,1 (+2.5),2.5,1.1112,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4904382335,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-2.5),-2.5,1.7408,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4864071812,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+2.5),2.5,1.9524,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4864071813,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-9.5),-9.5,5.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421619,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+9.5),9.5,1.1334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421620,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-5.5),-5.5,3.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421621,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+5.5),5.5,1.2667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421622,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-1.5),-1.5,1.6667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421623,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+1.5),1.5,2.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421624,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+2.5),2.5,1.4762,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421625,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-2.5),-2.5,2.55,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421626,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-8.5),-8.5,5.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421627,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+8.5),8.5,1.1429,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421628,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-17.5),-17.5,6.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421629,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+17.5),17.5,1.1112,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421630,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-12.5),-12.5,4.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421631,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+12.5),12.5,1.2223,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421632,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+10.5),10.5,1.1112,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421633,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-10.5),-10.5,6.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421634,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-4.5),-4.5,3.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421635,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+4.5),4.5,1.3125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421636,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-14.5),-14.5,4.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421637,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+14.5),14.5,1.1539,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421638,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-4.5),-4.5,2.15,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421639,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+4.5),4.5,1.6451,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421640,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-18.5),-18.5,6.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421643,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+18.5),18.5,1.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421644,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-11.5),-11.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421645,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+11.5),11.5,1.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421646,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-13.5),-13.5,4.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421647,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+13.5),13.5,1.2,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421648,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-10.5),-10.5,3.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421649,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+10.5),10.5,1.2858,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421650,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+15.5),15.5,1.1429,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421651,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-15.5),-15.5,5.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421652,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+16.5),16.5,1.125,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421653,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-16.5),-16.5,5.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421654,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-3.5),-3.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421655,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+3.5),3.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421656,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-8.5),-8.5,3.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421657,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+8.5),8.5,1.3572,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421658,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+11.5),11.5,1.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421659,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-11.5),-11.5,6.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421660,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-3.5),-3.5,2.05,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421661,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+3.5),3.5,1.6897,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421662,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-9.5),-9.5,3.1,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421663,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+9.5),9.5,1.3334,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421664,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-5.5),-5.5,2.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421665,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+5.5),5.5,1.5715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421666,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-7.5),-7.5,2.75,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421667,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+7.5),7.5,1.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421668,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (-6.5),-6.5,2.4,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421669,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (+6.5),6.5,1.5264,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421670,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+12.5),12.5,1.0834,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421671,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-12.5),-12.5,7.0,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421672,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-7.5),-7.5,4.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421673,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+7.5),7.5,1.1667,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421674,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-6.5),-6.5,3.7,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421675,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+6.5),6.5,1.25,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421676,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-1.5),-1.5,2.35,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421677,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+1.5),1.5,1.5455,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4901421678,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,1 (+13.5),13.5,1.0715,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4927879024,2026-12-05T13:56:46+00:00,
-Miami Hurricanes vs. Wake Forest Demon Deacons,Miami Hurricanes vs Wake Forest Demon Deacons,spread,2 (-13.5),-13.5,7.5,,,,,,,,NO_EXACT_PIN_LINE,,,,,,,4927879025,2026-12-05T13:56:46+00:00,

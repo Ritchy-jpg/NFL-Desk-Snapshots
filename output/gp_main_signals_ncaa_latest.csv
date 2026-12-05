@@ -1,19 +1,15 @@
 captured_at,event_id,match,start_date,market,selection,side,signal,old_line,new_line,old_price,new_price,old_status,new_status,old_is_main_bet,new_is_main_bet
-2026-12-05T16:14:14.944643+00:00,18535235,Youngstown State Penguins vs. Tennessee Tech Golden Eagles,2026-12-05T17:00:00Z,spread,2 (+12.5),2,MAIN_PRICE_MOVE,12.5,12.5,1.8,1.8334,0,0.0,1,1.0
-2026-12-05T16:14:14.944643+00:00,18535235,Youngstown State Penguins vs. Tennessee Tech Golden Eagles,2026-12-05T17:00:00Z,spread,1 (-12.5),1,MAIN_PRICE_MOVE,-12.5,-12.5,1.8696,1.8334,0,0.0,1,1.0
-2026-12-05T16:14:14.944643+00:00,18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,2 (+1.5),2,MAIN_PRICE_MOVE,1.5,1.5,1.8334,1.9091,0,0.0,1,1.0
-2026-12-05T16:14:14.944643+00:00,18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,spread,1 (-1.5),1,MAIN_PRICE_MOVE,-1.5,-1.5,1.8334,1.7693,0,0.0,1,1.0
-2026-12-05T16:14:14.944643+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,total,Moins de 55.5,under,REMOVED_MAIN,55.5,,1.8334,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,total,Plus de 55.5,over,REMOVED_MAIN,55.5,,1.8334,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,1 (-17.5),1,REMOVED_MAIN,-17.5,,1.8696,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535236,Stephen F Austin Lumberjacks vs. Lehigh Mountain Hawks,2026-12-05T19:00:00Z,spread,2 (+17.5),2,REMOVED_MAIN,17.5,,1.8,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,spread,2 (+20.5),2,REMOVED_MAIN,20.5,,1.8696,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,spread,1 (-20.5),1,REMOVED_MAIN,-20.5,,1.8,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,total,Moins de 62.5,under,REMOVED_MAIN,62.5,,1.8696,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,total,Plus de 62.5,over,REMOVED_MAIN,62.5,,1.8,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Plus de 56.5,over,REMOVED_MAIN,56.5,,1.8334,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535239,Mercer Bears vs. North Dakota Fighting Hawks,2026-12-05T17:00:00Z,total,Moins de 56.5,under,REMOVED_MAIN,56.5,,1.8334,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Moins de 58.5,under,REMOVED_MAIN,58.5,,1.8696,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Plus de 58.5,over,REMOVED_MAIN,58.5,,1.8,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Plus de 49.5,over,REMOVED_MAIN,49.5,,1.8334,,0,,1,
-2026-12-05T16:14:14.944643+00:00,18535281,Prairie View A&M Panthers vs. Alabama A&M Bulldogs,2026-12-05T19:00:00Z,total,Moins de 49.5,under,REMOVED_MAIN,49.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,total,Moins de 61.5,under,MAIN_PRICE_MOVE,61.5,61.5,1.8334,1.8,0,0.0,1,1.0
+2026-12-05T19:41:20.808998+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,total,Plus de 61.5,over,MAIN_PRICE_MOVE,61.5,61.5,1.8334,1.8696,0,0.0,1,1.0
+2026-12-05T19:41:20.808998+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Moins de 60.5,under,MAIN_PRICE_MOVE,60.5,60.5,1.8696,1.8334,0,0.0,1,1.0
+2026-12-05T19:41:20.808998+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,total,Plus de 60.5,over,MAIN_PRICE_MOVE,60.5,60.5,1.8,1.8334,0,0.0,1,1.0
+2026-12-05T19:41:20.808998+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,spread,1 (-19.5),1,REMOVED_MAIN,-19.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,spread,2 (+19.5),2,REMOVED_MAIN,19.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,total,Moins de 54.5,under,REMOVED_MAIN,54.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535234,Montana State Bobcats vs. Harvard Crimson,2026-12-05T20:00:00Z,total,Plus de 54.5,over,REMOVED_MAIN,54.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,spread,2 (+21.5),2,REMOVED_MAIN,21.5,,1.7693,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535238,South Dakota State Jackrabbits vs. Weber State Wildcats,2026-12-05T20:00:00Z,spread,1 (-21.5),1,REMOVED_MAIN,-21.5,,1.9091,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,1 (-8.5),1,REMOVED_MAIN,-8.5,,1.8696,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535242,South Dakota Coyotes vs. Northern Arizona Lumberjacks,2026-12-06T03:00:00Z,spread,2 (+8.5),2,REMOVED_MAIN,8.5,,1.8,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,total,Moins de 68.5,under,REMOVED_MAIN,68.5,,1.8334,,0,,1,
+2026-12-05T19:41:20.808998+00:00,18535258,Tarleton State Texans vs. Montana Grizzlies,2026-12-05T21:00:00Z,total,Plus de 68.5,over,REMOVED_MAIN,68.5,,1.8334,,0,,1,

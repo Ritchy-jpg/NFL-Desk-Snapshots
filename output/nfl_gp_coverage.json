@@ -1,34 +1,34 @@
 {
-  "observed_at": "2026-12-06T21:45:11.744955+00:00",
+  "observed_at": "2026-12-06T22:52:53.347259+00:00",
   "expected_events": 2,
   "successful_events": 2,
   "events": [
     {
       "event_id": 17113624,
       "match": "PIT Steelers vs. HOU Texans",
-      "prop_selections": 1691,
-      "players": 53,
-      "prop_markets": 570,
+      "prop_selections": 1698,
+      "players": 54,
+      "prop_markets": 573,
       "main_selections": 102,
-      "raw_child_markets": 754,
-      "raw_named_child_markets": 688,
-      "raw_odds": 3389,
+      "raw_child_markets": 758,
+      "raw_named_child_markets": 692,
+      "raw_odds": 3404,
       "props_status": "PARSED"
     },
     {
       "event_id": 16782471,
       "match": "SEA Seahawks vs. DAL Cowboys",
-      "prop_selections": 1330,
+      "prop_selections": 1345,
       "players": 41,
-      "prop_markets": 445,
+      "prop_markets": 449,
       "main_selections": 102,
-      "raw_child_markets": 574,
-      "raw_named_child_markets": 539,
-      "raw_odds": 2703,
+      "raw_child_markets": 583,
+      "raw_named_child_markets": 544,
+      "raw_odds": 2731,
       "props_status": "PARSED"
     }
   ],
-  "props": 3021,
+  "props": 3043,
   "main_contracts": 204,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

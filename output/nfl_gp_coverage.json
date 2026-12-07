@@ -1,31 +1,31 @@
 {
-  "observed_at": "2026-12-07T05:12:37.429483+00:00",
+  "observed_at": "2026-12-07T16:43:35.889756+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 16782471,
       "match": "SEA Seahawks vs. DAL Cowboys",
-      "prop_selections": 1457,
-      "players": 41,
-      "prop_markets": 500,
+      "prop_selections": 1623,
+      "players": 50,
+      "prop_markets": 553,
       "main_selections": 102,
-      "raw_child_markets": 647,
-      "raw_named_child_markets": 608,
-      "raw_odds": 2880,
+      "raw_child_markets": 701,
+      "raw_named_child_markets": 660,
+      "raw_odds": 3144,
       "props_status": "PARSED"
     },
     {
       "event_id": 17113631,
       "match": "NE Patriots vs. MIN Vikings",
-      "prop_selections": 0,
-      "players": 0,
-      "prop_markets": 0,
+      "prop_selections": 672,
+      "players": 25,
+      "prop_markets": 223,
       "main_selections": 6,
-      "raw_child_markets": 0,
-      "raw_named_child_markets": 0,
-      "raw_odds": 12,
-      "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
+      "raw_child_markets": 321,
+      "raw_named_child_markets": 284,
+      "raw_odds": 1468,
+      "props_status": "PARSED"
     },
     {
       "event_id": 17113632,
@@ -36,7 +36,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 138,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -48,7 +48,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 154,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -60,7 +60,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 115,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -72,7 +72,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 160,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 158,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -96,7 +96,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 75,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -108,7 +108,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 150,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -120,7 +120,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 157,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -132,7 +132,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 153,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -144,7 +144,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 115,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -156,7 +156,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 115,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -168,7 +168,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 35,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -180,7 +180,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 115,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -192,11 +192,11 @@
       "main_selections": 2,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 2,
+      "raw_odds": 107,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 1457,
+  "props": 2295,
   "main_contracts": 188,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

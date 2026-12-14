@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-14T04:57:03.436746+00:00",
-  "expected_events": 15,
-  "successful_events": 15,
+  "observed_at": "2026-12-14T06:39:26.418119+00:00",
+  "expected_events": 17,
+  "successful_events": 17,
   "events": [
     {
       "event_id": 17114703,
       "match": "JAX Jaguars vs. PIT Steelers",
-      "prop_selections": 1451,
+      "prop_selections": 1446,
       "players": 40,
-      "prop_markets": 513,
+      "prop_markets": 509,
       "main_selections": 102,
-      "raw_child_markets": 693,
-      "raw_named_child_markets": 630,
-      "raw_odds": 2750,
+      "raw_child_markets": 688,
+      "raw_named_child_markets": 625,
+      "raw_odds": 2743,
       "props_status": "PARSED"
     },
     {
@@ -30,6 +30,30 @@
     {
       "event_id": 17114711,
       "match": "PHI Eagles vs. SEA Seahawks",
+      "prop_selections": 0,
+      "players": 0,
+      "prop_markets": 0,
+      "main_selections": 6,
+      "raw_child_markets": 0,
+      "raw_named_child_markets": 0,
+      "raw_odds": 12,
+      "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
+    },
+    {
+      "event_id": 17114718,
+      "match": "BUF Bills vs. CHI Bears",
+      "prop_selections": 0,
+      "players": 0,
+      "prop_markets": 0,
+      "main_selections": 6,
+      "raw_child_markets": 0,
+      "raw_named_child_markets": 0,
+      "raw_odds": 12,
+      "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
+    },
+    {
+      "event_id": 17114736,
+      "match": "GB Packers vs. MIA Dolphins",
       "prop_selections": 0,
       "players": 0,
       "prop_markets": 0,
@@ -184,8 +208,8 @@
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 1451,
-  "main_contracts": 182,
+  "props": 1446,
+  "main_contracts": 194,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

@@ -1,42 +1,42 @@
 {
-  "observed_at": "2026-12-15T07:11:10.222490+00:00",
+  "observed_at": "2026-12-15T14:58:07.309708+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 17114708,
       "match": "LA Chargers vs. SF 49ers",
-      "prop_selections": 1294,
+      "prop_selections": 1295,
       "players": 44,
-      "prop_markets": 441,
+      "prop_markets": 442,
       "main_selections": 102,
-      "raw_child_markets": 558,
-      "raw_named_child_markets": 538,
-      "raw_odds": 2545,
+      "raw_child_markets": 559,
+      "raw_named_child_markets": 539,
+      "raw_odds": 2283,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114711,
       "match": "PHI Eagles vs. SEA Seahawks",
-      "prop_selections": 341,
+      "prop_selections": 574,
       "players": 24,
-      "prop_markets": 177,
+      "prop_markets": 205,
       "main_selections": 102,
-      "raw_child_markets": 232,
-      "raw_named_child_markets": 232,
-      "raw_odds": 1029,
+      "raw_child_markets": 260,
+      "raw_named_child_markets": 260,
+      "raw_odds": 1258,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114718,
       "match": "BUF Bills vs. CHI Bears",
-      "prop_selections": 410,
+      "prop_selections": 771,
       "players": 27,
-      "prop_markets": 210,
+      "prop_markets": 253,
       "main_selections": 102,
-      "raw_child_markets": 276,
-      "raw_named_child_markets": 276,
-      "raw_odds": 1135,
+      "raw_child_markets": 319,
+      "raw_named_child_markets": 319,
+      "raw_odds": 1495,
       "props_status": "PARSED"
     },
     {
@@ -48,7 +48,7 @@
       "main_selections": 70,
       "raw_child_markets": 108,
       "raw_named_child_markets": 108,
-      "raw_odds": 645,
+      "raw_odds": 680,
       "props_status": "PARSED"
     },
     {
@@ -60,7 +60,7 @@
       "main_selections": 70,
       "raw_child_markets": 91,
       "raw_named_child_markets": 91,
-      "raw_odds": 609,
+      "raw_odds": 644,
       "props_status": "PARSED"
     },
     {
@@ -72,7 +72,7 @@
       "main_selections": 70,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 204,
+      "raw_odds": 268,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 70,
       "raw_child_markets": 89,
       "raw_named_child_markets": 89,
-      "raw_odds": 598,
+      "raw_odds": 644,
       "props_status": "PARSED"
     },
     {
@@ -96,7 +96,7 @@
       "main_selections": 70,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 212,
+      "raw_odds": 282,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -108,7 +108,7 @@
       "main_selections": 70,
       "raw_child_markets": 105,
       "raw_named_child_markets": 105,
-      "raw_odds": 628,
+      "raw_odds": 646,
       "props_status": "PARSED"
     },
     {
@@ -120,7 +120,7 @@
       "main_selections": 70,
       "raw_child_markets": 123,
       "raw_named_child_markets": 123,
-      "raw_odds": 671,
+      "raw_odds": 710,
       "props_status": "PARSED"
     },
     {
@@ -132,7 +132,7 @@
       "main_selections": 70,
       "raw_child_markets": 87,
       "raw_named_child_markets": 87,
-      "raw_odds": 558,
+      "raw_odds": 597,
       "props_status": "PARSED"
     },
     {
@@ -144,19 +144,19 @@
       "main_selections": 70,
       "raw_child_markets": 80,
       "raw_named_child_markets": 80,
-      "raw_odds": 553,
+      "raw_odds": 592,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114771,
       "match": "LA Rams vs. DAL Cowboys",
-      "prop_selections": 68,
-      "players": 7,
-      "prop_markets": 34,
+      "prop_selections": 88,
+      "players": 8,
+      "prop_markets": 44,
       "main_selections": 70,
-      "raw_child_markets": 48,
-      "raw_named_child_markets": 48,
-      "raw_odds": 475,
+      "raw_child_markets": 63,
+      "raw_named_child_markets": 63,
+      "raw_odds": 547,
       "props_status": "PARSED"
     },
     {
@@ -168,35 +168,35 @@
       "main_selections": 70,
       "raw_child_markets": 118,
       "raw_named_child_markets": 118,
-      "raw_odds": 661,
+      "raw_odds": 679,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114772,
       "match": "MIN Vikings vs. DET Lions",
-      "prop_selections": 166,
+      "prop_selections": 491,
       "players": 16,
-      "prop_markets": 83,
+      "prop_markets": 122,
       "main_selections": 70,
-      "raw_child_markets": 120,
-      "raw_named_child_markets": 120,
-      "raw_odds": 670,
+      "raw_child_markets": 159,
+      "raw_named_child_markets": 159,
+      "raw_odds": 1023,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114774,
       "match": "KC Chiefs vs. NE Patriots",
-      "prop_selections": 178,
-      "players": 18,
-      "prop_markets": 89,
+      "prop_selections": 529,
+      "players": 20,
+      "prop_markets": 133,
       "main_selections": 70,
-      "raw_child_markets": 128,
-      "raw_named_child_markets": 128,
-      "raw_odds": 682,
+      "raw_child_markets": 172,
+      "raw_named_child_markets": 172,
+      "raw_odds": 1068,
       "props_status": "PARSED"
     }
   ],
-  "props": 3581,
+  "props": 4872,
   "main_contracts": 1216,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

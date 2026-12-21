@@ -82,6 +82,42 @@ def context(games, injuries, now):
     ]
 
 
+def fresh_book(row, now):
+    """Both the exchange book and local observation must still be fresh."""
+    from polymarket_scanner import MAX_BOOK_AGE
+
+    try:
+        return (
+            row["league"] == "nfl"
+            and row["status"] == row["reference_status"] == "OK"
+            and all(
+                0 <= age(now, row[k]) * 60 <= MAX_BOOK_AGE.total_seconds()
+                for k in ("observed_at_utc", "book_at_utc")
+            )
+            and datetime.fromisoformat(row["kickoff_utc"]) > now
+        )
+    except (ValueError, KeyError, TypeError):
+        return False
+
+
+def pin_health(pin, metadata, now):
+    if (
+        not pin
+        or metadata.get("sport") != "nfl"
+        or metadata.get("active_selections") != len(pin)
+    ):
+        return None, False
+    try:
+        stamp = metadata["observed_at"]
+        minutes = age(now, stamp)
+        return minutes, 0 <= minutes <= 45 and all(
+            datetime.fromisoformat(r["observed_at"]) == datetime.fromisoformat(stamp)
+            for r in pin
+        )
+    except (ValueError, KeyError, TypeError):
+        return None, False
+
+
 def collect(root, poly, now, offline):
     src = root / "source"
     src.mkdir(parents=True, exist_ok=True)
@@ -118,6 +154,8 @@ def collect(root, poly, now, offline):
         hashes[name] = archive(root, name, raw)
         if name in GP and hashes[name] != manifest.get(name):
             raise ValueError("GP manifest " + name)
+        if name == "pinnacle_nfl_metadata.json":
+            data[name] = json.loads(raw)
         if name.endswith(".csv"):
             data[name] = read(raw)
     quotes = []
@@ -131,14 +169,7 @@ def collect(root, poly, now, offline):
             hashes["polymarket.csv"] = archive(
                 root, "polymarket.csv", buf.getvalue().encode()
             )
-    valid = [
-        r
-        for r in quotes
-        if r["status"] == "OK"
-        and r["reference_status"] == "OK"
-        and 0 <= age(now, r["observed_at_utc"]) <= 45
-        and datetime.fromisoformat(r["kickoff_utc"]) > now
-    ]
+    valid = [r for r in quotes if fresh_book(r, datetime.now(UTC))]
     if not valid:
         alerts.append("Polymarket · aucun carnet NFL frais et vérifié")
     return data, hashes, alerts, valid
@@ -183,10 +214,7 @@ def run(root, poly=None, offline=False):
     now = datetime.now(UTC)
     data, hashes, alerts, books = collect(root, poly, now, offline)
     pin = data["pinnacle_nfl_board.csv"]
-    pin_age = max(age(now, r["observed_at"]) for r in pin) if pin else None
-    ok = bool(pin) and all(0 <= age(now, r["observed_at"]) <= 45 for r in pin)
-    if not ok:
-        alerts.append("Pinnacle · indisponible ou > 45 min")
+
     games = [
         g
         for g in data["games.csv"]
@@ -204,8 +232,15 @@ def run(root, poly=None, offline=False):
     stats = players(
         [r for k, v in data.items() if k.startswith("player") for r in v], completed
     )
+    now = datetime.now(UTC)
+    pin_age, ok = pin_health(pin, data["pinnacle_nfl_metadata.json"], now)
+    if not ok:
+        alerts.append("Pinnacle · incohérent, indisponible ou > 45 min")
+    books = [r for r in books if fresh_book(r, now)]
+    if not books and not any("Polymarket" in a for a in alerts):
+        alerts.append("Polymarket · carnets expirés pendant le calcul")
     offers, counts = compare(*(data[k] for k in GP), games, preds, stats, now)
-    if not any(r["fresh"] for r in offers):
+    if not any(r["fresh"] and r["market_p"] is not None for r in offers):
         alerts.append("Golden Palace · aucune paire fraîche")
     ledger = root / "ledger.json"
     previous = root / "status.json"
@@ -214,6 +249,8 @@ def run(root, poly=None, offline=False):
     if previous.exists():
         prior = json.loads(previous.read_text())
         gap = age(now, prior["asof"])
+        if gap < 0:
+            raise ValueError("refusing to overwrite a newer report")
         if gap > 60:
             alerts.append("Intervalle > 60 min")
     allowed = benchmark_games(pin, data[GP[0]], games) if ok and not offline else set()
@@ -266,10 +303,22 @@ def run(root, poly=None, offline=False):
     dump(root / "markets.json", offers)
     if not offline:
         dump(ledger, live["ledger"])
-    dump(previous, report)
+        dump(previous, report)
+    else:
+        dump(root / "offline.json", report)
     dump(
         root / "runs" / (now.strftime("%Y%m%dT%H%M%S%f") + ".json"),
-        dict(asof=report["asof"], hashes=hashes, alerts=alerts, coverage=counts),
+        dict(
+            asof=report["asof"],
+            hashes=hashes,
+            alerts=alerts,
+            coverage=counts,
+            offline=offline,
+            books=len(books),
+            ledger_sha256=hashlib.sha256(ledger.read_bytes()).hexdigest()
+            if ledger.exists()
+            else None,
+        ),
     )
     (root / "index.html").write_text(page)
     print(counts, report["markets"], alerts)

@@ -49,6 +49,8 @@ def main():
     root = Path(".astra")
     path = root / "rescued.json"
     saved = json.loads(path.read_text()) if path.exists() else {}
+    failures = root / "rescue_failures.json"
+    retries = json.loads(failures.read_text()) if failures.exists() else {}
     items = []
     for page in range(1, 11):
         batch = json.loads(api(f"?per_page=100&page={page}"))["artifacts"]
@@ -56,7 +58,7 @@ def main():
         if len(batch) < 100:
             break
     attempts = 0
-    for a in reversed(items):
+    for a in sorted(reversed(items), key=lambda item: retries.get(str(item["id"]), 0)):
         run = a.get("workflow_run") or {}
         key = str(a["id"])
         if (
@@ -72,6 +74,7 @@ def main():
         attempts += 1
         try:
             saved[key] = extract(root, a, api("/" + key + "/zip"))
+            retries.pop(key, None)
         except (
             subprocess.SubprocessError,
             KeyError,
@@ -79,10 +82,12 @@ def main():
             zipfile.BadZipFile,
             csv.Error,
         ):
+            retries[key] = retries.get(key, 0) + 1
             print("::warning::Artifact unavailable or invalid", key)
         if attempts >= 10:
             break
     dump(path, saved)
+    dump(failures, retries)
     print("Verified artifact count", len(saved))
 
 

@@ -1,5 +1,7 @@
 # NFL Desk Snapshots · ASTRA V1
 
+**[Recherche quantitative V2](research/README.md)** · [Comparaisons et incertitude](reports/v2/README.md) · [Protocole](research/PROTOCOL.md)
+
 [Rapport chiffré](reports/backtest.md) · [Audit et limites](reports/audit.md) · [Dashboard HTML à télécharger](reports/astra-nfl.html)
 
 Le rapport versionné est une capture datée. Pour le consulter sur téléphone, télécharger le fichier HTML brut et l’ouvrir dans un navigateur avec JavaScript. Le fichier est autonome. Aucun compte de trading, ordre, dépôt, service payant ou secret applicatif. Les 500 € et chaque unité de 10 € sont virtuels.

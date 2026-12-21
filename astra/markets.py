@@ -35,6 +35,10 @@ def age(now, stamp):
     return (now - t).total_seconds() / 60
 
 
+def fresh_gp(now, stamp):
+    return 0 <= age(now, stamp) <= 5
+
+
 def normalize(r):
     kind = r.get("market_type") or TYPES[r["market_type_id"]]
     if kind not in MARKETS + tuple(TYPES.values()):
@@ -73,10 +77,15 @@ def compare(main, props, games, preds, stats, now):
             events[r["event_id"], r["match"], r["source_observed_at"]] = g
     groups = defaultdict(list)
     counts = Counter()
+    identifiers = Counter(r["odd_id"] for r in main + props)
     for r in main + props:
         counts["raw"] += 1
         try:
-            if r["odd_status"] != "0":
+            if (
+                r["odd_status"] != "0"
+                or not r["odd_id"]
+                or identifiers[r["odd_id"]] != 1
+            ):
                 raise ValueError()
             g = events[r["event_id"], r["match"], r["source_observed_at"]]
             gid = g["game_id"]
@@ -130,7 +139,7 @@ def compare(main, props, games, preds, stats, now):
                     fair=1 / model,
                     ev=model * price - 1,
                     stamp=stamp,
-                    fresh=0 <= age(now, stamp) <= 45,
+                    fresh=fresh_gp(now, stamp),
                 )
             )
     counts["paired"] = len(offers) - counts["single"]

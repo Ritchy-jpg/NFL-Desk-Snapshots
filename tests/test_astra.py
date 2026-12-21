@@ -11,7 +11,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from astra.backfill import extract
-from astra.markets import age, normalize, paper
+from astra.markets import age, fresh_gp, normalize, paper
 from astra.models import audit, backtest, market
 from astra.pipeline import archive, benchmark_games
 from astra.view import render
@@ -56,6 +56,13 @@ def quote(n=1):
 
 
 class AstraTests(unittest.TestCase):
+    def test_gp_is_stricter_than_benchmark(self):
+        self.assertTrue(fresh_gp(NOW, (NOW - timedelta(minutes=5)).isoformat()))
+        self.assertFalse(
+            fresh_gp(NOW, (NOW - timedelta(minutes=5, seconds=1)).isoformat())
+        )
+        self.assertFalse(fresh_gp(NOW, (NOW + timedelta(seconds=1)).isoformat()))
+
     def test_time_cutoff(self):
         self.assertEqual(45, age(NOW, (NOW - timedelta(minutes=45)).isoformat()))
         self.assertGreater(

@@ -27,17 +27,26 @@ CLOB = "https://clob.polymarket.com"
 HEADERS = {"User-Agent": "NFLDeskPublicProbe/1.1", "Accept": "application/json"}
 
 
-def fetch(base, path, params):
-    url = base + path + "?" + urllib.parse.urlencode(params)
+def public_json(request, timeout):
+    """Retry transient failures only for the public discovery/book reads."""
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=20) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
-            if error.code not in (429, 503) or attempt == 2:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
-            time.sleep(min(float(error.headers.get("Retry-After", "2")), 15))
+            delay = number((error.headers or {}).get("Retry-After"))
+            time.sleep(min(max(delay, 1), 15) if delay is not None else 2 ** attempt)
+        except (TimeoutError, ConnectionError, urllib.error.URLError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def fetch(base, path, params):
+    url = base + path + "?" + urllib.parse.urlencode(params)
+    return public_json(urllib.request.Request(url, headers=HEADERS), 20)
 
 
 def arr(value):
@@ -140,8 +149,7 @@ def fetch_books(tokens):
     request = urllib.request.Request(CLOB + "/books", headers={**HEADERS, "Content-Type": "application/json"},
                                      data=json.dumps([{"token_id": token} for token in tokens]).encode())
     try:
-        with urllib.request.urlopen(request, timeout=25) as response:
-            books = json.load(response)
+        books = public_json(request, 25)
         if not isinstance(books, list):
             raise ValueError("Réponse CLOB sans liste de carnets")
         observed = utcnow().isoformat()
@@ -303,6 +311,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--days", type=int, choices=range(1, 15), default=7)
+    parser.add_argument("--nfl-only", action="store_true")
     args = parser.parse_args()
     now = utcnow()
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -310,6 +319,8 @@ def main():
     series = {entry["sport"]: entry["series"] for entry in sports if entry.get("series")}
     rows, diagnostics = [], {}
     for league, sport in LEAGUES.items():
+        if args.nfl_only and league != "nfl":
+            continue
         events, catalog = [], []
         try:
             events = discover(league, series[sport], now, args.days)

@@ -5,6 +5,8 @@ on:
     - cron: '17,47 * * * *'
   pull_request:
     paths:
+      - 'astra/**'
+      - 'tests/test_astra.py'
       - 'polymarket_scanner.py'
       - 'polymarket_gp_ncaa.py'
       - 'tests/test_polymarket_gp_ncaa.py'
@@ -14,6 +16,8 @@ on:
     branches: [main]
     paths:
       - 'output/gp_main_ncaa_latest.csv'
+      - 'astra/**'
+      - 'tests/test_astra.py'
       - 'polymarket_scanner.py'
       - 'polymarket_gp_ncaa.py'
       - 'tests/test_polymarket_gp_ncaa.py'
@@ -36,7 +40,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Validate discovery and quote calculations
-        run: python -m unittest discover -s tests -p 'test_polymarket*.py' -v
+        run: python -m unittest discover -s tests -v
       - name: Collect public Polymarket books
         run: python polymarket_scanner.py --output-dir polymarket-output
       - name: Compare the published Golden Palace NCAA export
@@ -67,3 +71,12 @@ jobs:
           path: polymarket-output/
           if-no-files-found: warn
           retention-days: 90
+  astra:
+    needs: scan
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    permissions:
+      contents: write
+      actions: read
+    uses: ./.github/workflows/astra.yml
+    with:
+      reuse_books: true

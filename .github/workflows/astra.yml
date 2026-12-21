@@ -1,0 +1,63 @@
+name: ASTRA NFL
+on:
+  workflow_call:
+    inputs:
+      reuse_books:
+        required: true
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - output/gp_nfl_manifest.json
+      - output/pinnacle_nfl_metadata.json
+concurrency:
+  group: astra-nfl-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests
+      - uses: actions/download-artifact@v6
+        if: inputs.reuse_books
+        continue-on-error: true
+        with:
+          name: polymarket-pregame-${{ github.run_id }}-${{ github.run_attempt }}
+          path: quotes
+      - name: Additional NFL read on new GP data
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: python polymarket_scanner.py --nfl-only --output-dir quotes
+      - run: bash astra/persist.sh restore
+      - run: python -m astra.backfill
+        if: inputs.reuse_books
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python -m astra.pipeline --poly quotes/polymarket_quotes.csv
+      - id: replay
+        run: python -m astra.props && python -m astra.report
+        continue-on-error: true
+      - run: bash astra/persist.sh publish
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: astra-nfl
+          path: |
+            .astra/index.html
+            .astra/status.json
+            .astra/backtest.md
+          include-hidden-files: true
+          retention-days: 7
+      - name: Surface replay failures after preserving current data
+        if: steps.replay.outcome == 'failure'
+        run: exit 1

@@ -138,7 +138,7 @@ def team_columns(data, kind):
     return x, variants
 
 
-def fit_teams(kind):
+def fit_teams(kind, export=None):
     d = team_data(kind)
     x, variants = team_columns(d, kind)
     panels = []
@@ -171,6 +171,8 @@ def fit_teams(kind):
             platt = LogisticRegression(C=1).fit(
                 logits(calibrate), calibrate.delta.gt(0)
             )
+            if export is not None and year == 2026:
+                export(name, cols, learner, platt)
             out["p_" + name] = clip(platt.predict_proba(logits(test))[:, 1])
         out["p_hybrid"] = hybrid(out.p_market, out.p_ridge)
         panels.append(out)
@@ -189,7 +191,7 @@ def residual_probability(actual, estimated, pred, line):
     ) / (len(residuals) + 2)
 
 
-def fit_players(kind, f, q):
+def fit_players(kind, f, q, export=None):
     # Only observations with prior opportunities enter the cohort.
     use = USAGE[kind]
     cohort = f.loc[f[use + "_8"].gt(0) & f[kind + "_opp"].notna()].copy()
@@ -239,6 +241,8 @@ def fit_players(kind, f, q):
             field = kind + ("_8" if name == "mean" else "_opp")
             estimate = cal[field]
             pred = test[field]
+        if export is not None:
+            export(name, cols, learner if name in ("ridge", "trees") else None, np.sort(np.asarray(cal[kind]) - np.asarray(estimate)))
         out["p_" + name] = clip(
             residual_probability(cal[kind], estimate, pred, test.line)
         )

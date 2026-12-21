@@ -5,6 +5,7 @@ on:
     - cron: '17,47 * * * *'
   pull_request:
     paths:
+      - '.github/workflows/astra.yml'
       - 'astra/**'
       - 'tests/test_astra.py'
       - 'polymarket_scanner.py'
@@ -16,6 +17,7 @@ on:
     branches: [main]
     paths:
       - 'output/gp_main_ncaa_latest.csv'
+      - '.github/workflows/astra.yml'
       - 'astra/**'
       - 'tests/test_astra.py'
       - 'polymarket_scanner.py'
@@ -71,6 +73,31 @@ jobs:
           path: polymarket-output/
           if-no-files-found: warn
           retention-days: 90
+      - name: Validate ASTRA against public inputs without publishing history
+        if: github.event_name == 'pull_request'
+        run: |
+          python -m astra.pipeline --poly polymarket-output/polymarket_quotes.csv
+          python -m astra.props
+          python -m astra.report
+          python - <<'PYTHON'
+          import json
+          from pathlib import Path
+          status = json.loads(Path('.astra/status.json').read_text())
+          assert status['scores']['all moneyline']['model']['n'] > 0
+          assert status['players'] and status['coverage']['raw'] > 0
+          assert status['paper']['exposure'] <= 50
+          assert Path('.astra/index.html').stat().st_size > 0
+          PYTHON
+      - name: Attach the read-only dashboard
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v6
+        with:
+          name: astra-nfl-review
+          path: |
+            .astra/index.html
+            .astra/backtest.md
+          include-hidden-files: true
+          retention-days: 7
   astra:
     needs: scan
     if: always() && !cancelled() && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')

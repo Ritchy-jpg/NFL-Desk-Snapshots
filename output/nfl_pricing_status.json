@@ -1,8 +1,5 @@
 {
-  "status": "READY",
-  "checked_at": "2026-12-21T12:42:39.302639+00:00",
-  "benchmark_observed_at": "2026-12-21T12:42:36+00:00",
-  "candidates": 1,
-  "candidate_scope": "GP_PIN_PRICE_SCREEN_ONLY",
-  "note": "This price-filtered list is not the exhaustive football candidate board."
+  "status": "UNAVAILABLE",
+  "checked_at": "2026-12-21T19:37:02.305863+00:00",
+  "reason": "Benchmark stale: 414.4 minutes (limit 45)"
 }

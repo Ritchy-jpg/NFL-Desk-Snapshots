@@ -7,6 +7,8 @@ on:
     paths:
       - '.github/workflows/astra.yml'
       - 'astra/**'
+      - 'live/**'
+      - 'tests/test_live.py'
       - 'tests/test_astra.py'
       - 'tests/test_astra_history.py'
       - 'polymarket_scanner.py'
@@ -20,6 +22,8 @@ on:
       - 'output/gp_main_ncaa_latest.csv'
       - '.github/workflows/astra.yml'
       - 'astra/**'
+      - 'live/**'
+      - 'tests/test_live.py'
       - 'tests/test_astra.py'
       - 'tests/test_astra_history.py'
       - 'polymarket_scanner.py'
@@ -75,6 +79,20 @@ jobs:
           path: polymarket-output/
           if-no-files-found: warn
           retention-days: 90
+      - name: Validate LIVE in an isolated journal
+        if: github.event_name == 'pull_request' && !cancelled()
+        run: |
+          python -m live --poly polymarket-output/polymarket_quotes.csv
+          python -m live --verify
+          test -s .astra/live/site/index.html
+      - name: Attach prospective desk for review
+        if: github.event_name == 'pull_request' && !cancelled()
+        uses: actions/upload-artifact@v6
+        with:
+          name: astra-live-review
+          path: .astra/live/site/index.html
+          if-no-files-found: error
+          retention-days: 7
       - name: Validate ASTRA against public inputs without publishing history
         if: github.event_name == 'pull_request'
         run: |
@@ -106,6 +124,8 @@ jobs:
     permissions:
       contents: write
       actions: read
+      pages: write
+      id-token: write
     uses: ./.github/workflows/astra.yml
     with:
       reuse_books: true

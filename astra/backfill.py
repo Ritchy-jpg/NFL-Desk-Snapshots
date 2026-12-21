@@ -45,8 +45,7 @@ def api(endpoint):
     )
 
 
-def main():
-    root = Path(".astra")
+def main(root=Path(".astra")):
     path = root / "rescued.json"
     saved = json.loads(path.read_text()) if path.exists() else {}
     failures = root / "rescue_failures.json"

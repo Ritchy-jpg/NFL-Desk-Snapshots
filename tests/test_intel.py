@@ -6,6 +6,8 @@ import tempfile
 import unittest
 from datetime import timedelta
 from pathlib import Path
+from unittest.mock import patch
+from urllib.error import HTTPError
 
 from test_live import FIRST, GID, START, step
 
@@ -145,3 +147,23 @@ class IntelTests(unittest.TestCase):
             state["starts"]["2026_17_ARI_LA"] = (START + timedelta(days=6)).isoformat()
             _, r, _ = build(state, {"at": T}, {}, cache, cache["records"], {}, START)
             self.assertFalse(r["games"][0]["items"])
+
+    def test_entertainment_excluded_even_if_previously_cached(self):
+        title = "Giants story hits the big screen in new film"
+        self.assertIsNone(classify(title, False))
+        [record] = feed(XML, URL, FIRST)
+        self.assertFalse(merge([dict(record, title=title)], [], FIRST))
+        self.assertEqual(
+            classify("Giants film study on pass protection", False)[0], "opinion"
+        )
+
+    @patch("intel.collect.build_opener")
+    def test_empty_robots_and_empty_feed_are_distinct(self, opener):
+        response = opener.return_value.open.return_value.__enter__.return_value
+        response.status = 204
+        self.assertEqual(read(site("ARI") + "/robots.txt"), b"")
+        with self.assertRaises(HTTPError):
+            read(URL)
+        response.status = 403
+        with self.assertRaises(HTTPError):
+            read(site("ARI") + "/robots.txt")

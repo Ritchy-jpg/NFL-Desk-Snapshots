@@ -1,0 +1,47 @@
+name: ASTRA public verification
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/astra-validation.yml'
+      - 'intel/**'
+      - 'early/**'
+      - 'live/dashboard.html'
+      - 'tests/check_pages.py'
+permissions:
+  contents: read
+jobs:
+  deployed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            intel
+            tests
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m pip install playwright==1.56.0
+      - name: Check published intelligence and early tabs at phone width
+        run: python tests/check_pages.py
+  publishers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: intel
+      - name: Validate dated feed access with the production parser
+        run: |
+          python3 - <<'PY'
+          from intel.catalog import FEEDS
+          from intel.collect import gather
+          _, checks = gather([], {})
+          for key in FEEDS:
+              state = checks[key]
+              print(f"::notice title=INTEL::{key} {state['status']} ({state['count']})")
+          PY

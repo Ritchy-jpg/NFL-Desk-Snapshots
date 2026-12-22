@@ -4,6 +4,7 @@ import csv
 import gzip
 import io
 import re
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
@@ -34,8 +35,12 @@ def read(url):
         raise ValueError("unapproved endpoint")
     req = Request(url, headers={"User-Agent": AGENT})
     with build_opener(NoRedirect()).open(req, timeout=4) as res:
+        # A successful 204 has no representation. Only an empty robots file
+        # can be meaningful without a body. Never treat it as a valid feed.
+        if res.status == 204 and u.path == "/robots.txt":
+            return b""
         if res.status != 200:
-            raise ValueError("unavailable")
+            raise HTTPError(url, res.status, "unavailable", None, None)
         raw = res.read(1500001)
     if len(raw) > 1500000:
         raise ValueError("too large")
@@ -204,6 +209,20 @@ def gather(teams, cache, load=read, clock=now, depth_load=None):
             status = "robots"
         except (OSError, TimeoutError):
             status = "offline"
+        except ET.ParseError:
+            status = "malformed XML"
+        except UnicodeError:
+            status = "invalid encoding"
+        except ValueError as exc:
+            reasons = {
+                "too large",
+                "unavailable",
+                "robots unavailable",
+                "not a feed",
+                "unsafe XML",
+                "unapproved endpoint",
+            }
+            status = str(exc) if str(exc) in reasons else "invalid data"
         except Exception:
             status = "invalid"
         return key, found, dict(at=clock().isoformat(), status=status, count=len(found))

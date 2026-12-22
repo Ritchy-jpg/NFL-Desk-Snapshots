@@ -4,6 +4,7 @@ import csv
 import gzip
 import io
 import re
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
@@ -204,6 +205,20 @@ def gather(teams, cache, load=read, clock=now, depth_load=None):
             status = "robots"
         except (OSError, TimeoutError):
             status = "offline"
+        except ET.ParseError:
+            status = "malformed XML"
+        except UnicodeError:
+            status = "invalid encoding"
+        except ValueError as exc:
+            reasons = {
+                "too large",
+                "unavailable",
+                "robots unavailable",
+                "not a feed",
+                "unsafe XML",
+                "unapproved endpoint",
+            }
+            status = str(exc) if str(exc) in reasons else "invalid data"
         except Exception:
             status = "invalid"
         return key, found, dict(at=clock().isoformat(), status=status, count=len(found))

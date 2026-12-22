@@ -145,3 +145,12 @@ class IntelTests(unittest.TestCase):
             state["starts"]["2026_17_ARI_LA"] = (START + timedelta(days=6)).isoformat()
             _, r, _ = build(state, {"at": T}, {}, cache, cache["records"], {}, START)
             self.assertFalse(r["games"][0]["items"])
+
+    def test_entertainment_excluded_even_if_previously_cached(self):
+        title = "Giants story hits the big screen in new film"
+        self.assertIsNone(classify(title, False))
+        [record] = feed(XML, URL, FIRST)
+        self.assertFalse(merge([dict(record, title=title)], [], FIRST))
+        self.assertEqual(
+            classify("Giants film study on pass protection", False)[0], "opinion"
+        )

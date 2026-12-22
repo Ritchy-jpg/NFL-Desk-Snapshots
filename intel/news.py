@@ -23,7 +23,7 @@ TOPICS = {
 OPINION = r"\b(opinion|analysis|film study|predictions?|picks?|what if|keys to|preview|should|grades?|takeaways?|mailbag|rankings?|why|breakdown|scouting report)\b|\?"
 TENTATIVE = r"\b(report(?:edly|s)?|sources?|could|may|might|likely|expected|probable|unlikely|rumou?rs?|hopes?|plans?|set to|potential|appears?|projected|possibly|suggests?)\b"
 OFFICIAL = r"\b(ruled out|inactives|injury report|transactions?|signs?|signed|waived?|waives|released?|releases|activates?|activated|placed|elevates?|announce[sd]?|roster moves|press conference|transcript|media availability)\b"
-EXCLUDE = r"\b(fantasy|mock draft|NCAA|college football|MLS|NBA|NHL|MLB|WNBA|betting|sportsbook|casino|odds|ticket sale|giveaway|sweepstakes|promo code|sponsored)\b"
+EXCLUDE = r"\b(big screen|movie|documentary|biopic|box office|feature film|fantasy|mock draft|NCAA|college football|MLS|NBA|NHL|MLB|WNBA|betting|sportsbook|casino|odds|ticket sale|giveaway|sweepstakes|promo code|sponsored)\b"
 
 
 def utc(value):
@@ -293,6 +293,7 @@ def merge(previous, new, now):
         r["id"]: r
         for r in previous
         if timedelta(0) <= now - utc(r["published"] or r["seen"]) <= timedelta(days=7)
+        and not (r["kind"] == "editorial" and re.search(EXCLUDE, r["title"], re.I))
     }
     for r in new:
         if r and utc(r["seen"]) <= now:

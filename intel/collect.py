@@ -35,8 +35,12 @@ def read(url):
         raise ValueError("unapproved endpoint")
     req = Request(url, headers={"User-Agent": AGENT})
     with build_opener(NoRedirect()).open(req, timeout=4) as res:
+        # A successful 204 has no representation. Only an empty robots file
+        # can be meaningful without a body. Never treat it as a valid feed.
+        if res.status == 204 and u.path == "/robots.txt":
+            return b""
         if res.status != 200:
-            raise ValueError("unavailable")
+            raise HTTPError(url, res.status, "unavailable", None, None)
         raw = res.read(1500001)
     if len(raw) > 1500000:
         raise ValueError("too large")

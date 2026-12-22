@@ -68,6 +68,7 @@ def render(root, s, d, rows, rejected):
         markets=[metrics(s, k) for k in KINDS],
         alerts=d["alerts"],
         history=history,
+        timeline=s.get("timeline", []),
         rows=[compact(r) for r in rows],
         books=books,
         raw_books=d["raw_books"],
@@ -79,6 +80,27 @@ def render(root, s, d, rows, rejected):
         calendar=len(d["games"]),
         raw=sum(map(len, d["gp"].values())),
     )
+    # Minimal interface for the companion's private notifier. Never export
+    # credentials, recipient identifiers, selection text or free-form messages.
+    paper = [r for r in history if r["action"] == "PAPER"]
+    summary = dict(
+        schema=1,
+        model=s["model"],
+        head=s["head"],
+        sequence=s["sequence"],
+        at=s["last"],
+        bank=payload["balance"][0],
+        reserved=payload["balance"][1],
+        decisions=len(history),
+        positions=len(paper),
+        settled=sum(r["outcome"] is not None for r in paper),
+        fresh=payload["fresh"],
+        books=len(books),
+        alerts=len(d["alerts"]),
+        roi=payload["metrics"]["roi"],
+        clv=payload["metrics"]["clv"],
+    )
+    (root / "live-status.json").write_bytes(encode(summary))
     site = root / "site"
     site.mkdir(exist_ok=True)
     (site / "index.html").write_text(
@@ -102,16 +124,19 @@ def run(root, poly=None, provider=Path("output")):
             d["sources"][name].update(
                 oldest=min(timestamps).isoformat(), latest=max(timestamps).isoformat()
             )
-            if (
-                min(timestamps) < at.replace(microsecond=0)
-                and (at - min(timestamps)).total_seconds() > 300
-            ):
+            if max(timestamps) > at:
+                d["alerts"].append("GP · horodatage futur · " + name)
+            if (at - min(timestamps)).total_seconds() > 300:
                 d["alerts"].append(
                     "GP · export partiellement ou entièrement périmé · " + name
                 )
         except (ValueError, TypeError, KeyError):
             d["alerts"].append("GP · horodatage incomplet")
     rows, rejected = cycle(s, d, model, at)
+    # Do not backdate an inference that stalled across kickoff.
+    completed = now()
+    if any(stamp(r["start"]) <= completed for r in rows):
+        raise ValueError("processing exceeded pregame deadline")
     append(root, old, s, d, rows, rejected)
     data = render(root, s, d, rows, rejected)
     print(
@@ -123,6 +148,9 @@ def run(root, poly=None, provider=Path("output")):
         "primary",
         data["balance"],
         "EUR paper",
+        len(d["books"]),
+        "eligible NFL books out of",
+        d["raw_books"],
     )
     for issue in d["alerts"]:
         print("::warning::" + issue)

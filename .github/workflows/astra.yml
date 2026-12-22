@@ -21,6 +21,9 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      desk_sha: ${{ steps.bundle.outputs.desk_sha }}
+      site_ready: ${{ steps.site.outcome }}
     permissions:
       contents: write
       actions: read
@@ -72,8 +75,23 @@ jobs:
           name: astra-live
           path: .astra/live/site/index.html
           retention-days: 7
+      - name: Validate the public bundle
+        id: bundle
+        run: |
+          test "$(find .astra/live/site -mindepth 1 | wc -l)" = 1
+          test -s .astra/live/site/index.html
+          echo "desk_sha=$(sha256sum .astra/live/site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          test ! -L .astra/live/site/index.html
+          python - <<'PY'
+          import json, pathlib
+          root = pathlib.Path(".astra/live")
+          status = json.loads((root / "live-status.json").read_text())
+          assert status["head"] in (root / "site/index.html").read_text()
+          assert status["head"] == json.loads((root / "checkpoint.json").read_text())["head"]
+          PY
       - uses: actions/upload-pages-artifact@v3
-        if: vars.ASTRA_PAGES == 'true'
+        id: site
+        if: vars.ASTRA_PAGES != 'false'
         with:
           path: .astra/live/site
       - name: Signal rescue failures after publication
@@ -81,14 +99,27 @@ jobs:
         run: exit 1
   pages:
     needs: archive
-    if: github.ref == 'refs/heads/main' && vars.ASTRA_PAGES == 'true'
+    if: "!cancelled() && github.ref == 'refs/heads/main' && needs.archive.outputs.site_ready == 'success'"
     runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
+    timeout-minutes: 8
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/deploy-pages@v4
         id: deploy
+      - name: Verify the deployed mobile desk
+        env:
+          URL: ${{ steps.deploy.outputs.page_url }}
+          EXPECTED: ${{ needs.archive.outputs.desk_sha }}
+        run: |
+          for attempt in {1..8}; do
+            if curl --proto '=https' --max-time 12 --fail --silent "$URL?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/desk.html" && echo "$EXPECTED  $RUNNER_TEMP/desk.html" | sha256sum -c --status; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1

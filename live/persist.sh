@@ -33,7 +33,7 @@ case "$1" in
   cd "$GIT_WORK_TREE"
   parents=()
   if test -f parent; then parents=(-p "$(cat parent)"); fi
-  git add -- checkpoint.json
+  git add -- checkpoint.json live-status.json
   for f in rescued.json rescue_failures.json; do if test -f "$f"; then git add -- "$f"; fi; done
   find history -type f -name '*.gz' -print0 | xargs -0 -r git add --
   if test -f parent; then

@@ -101,6 +101,7 @@ def step(root, t):
     d = feed(t)
     rows, counts = cycle(s, d, MODEL, t)
     append(root, before, s, d, rows, counts)
+    render(root, s, d, rows, counts)
     return s
 
 
@@ -225,6 +226,17 @@ class Prospective(unittest.TestCase):
         self.assertEqual(self.s["suspended"], [GID])
         self.assertFalse(self.s["settled"])
 
+    def test_flex_before_first_decision(self):
+        early = START - timedelta(days=3)
+        cycle(self.s, feed(early), MODEL, early)
+        d = feed()
+        d["games"][GID].update(gametime="14:00")
+        for r in d["gp"][GP[0]]:
+            r["start_date"] = (START + timedelta(hours=1)).isoformat()
+        cycle(self.s, d, MODEL, FIRST)
+        self.assertEqual(self.s["suspended"], [])
+        self.assertEqual(len(self.s["primary"]), 1)
+
     def test_risk_limits(self):
         rows = [
             dict(
@@ -301,7 +313,9 @@ class Prospective(unittest.TestCase):
                 )
             )
 
-        self.assertEqual(forecast(GAME, FIRST, read)["temperature"], 40)
+        self.assertEqual(
+            forecast(GAME, FIRST, lambda u: read(u).encode())["temperature"], 40
+        )
         point.update(forecastHourly="https://invalid.invalid/")
         with self.assertRaises(ValueError):
             forecast(GAME, FIRST, read)
@@ -357,3 +371,9 @@ class Prospective(unittest.TestCase):
                 "audit",
             )
             self.assertEqual(verify(base / "audit", DIGEST), 2)
+            doc = json.loads((base / "audit/live-status.json").read_text())
+            self.assertEqual(doc["sequence"], 2)
+            self.assertEqual(doc["positions"], 1)
+            self.assertEqual(doc["bank"], 500)
+            self.assertNotIn("player", doc)
+            self.assertEqual(doc["head"], s["head"])

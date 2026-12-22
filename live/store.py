@@ -4,10 +4,12 @@ import gzip
 import hashlib
 import json
 import re
+from collections import Counter
 
 from astra.pipeline import archive
 
 from .engine import initial
+from .sources import stamp
 
 
 def encode(value):
@@ -57,7 +59,23 @@ def append(root, before, s, d, rows, rejected):
         raise ValueError("journal sequence")
     # Preserve every evaluation time in its event. Identical sets share the same blob.
     observations = [{k: v for k, v in r.items() if k != "at"} for r in rows]
+    for row in rows:
+        if row["at"] != s["last"] or not stamp(row["source"]) <= stamp(
+            s["last"]
+        ) < stamp(row["start"]):
+            raise ValueError("projection time")
+    if changes["primary"] != {r["key"]: r for r in rows if r.get("primary")}:
+        raise ValueError("missing primary evidence")
+    obs = archive(root, "observations", encode(observations))
+    summary = dict(
+        at=s["last"],
+        n=len(rows),
+        reasons=dict(Counter(r["reason"] for r in rows)),
+        digest=obs,
+    )
+    s["timeline"] = [summary] + before.get("timeline", [])[:23]
     event = dict(
+        summary=summary,
         model=s["model"],
         sequence=s["sequence"],
         prev=before["head"],
@@ -68,7 +86,7 @@ def append(root, before, s, d, rows, rejected):
         changes=changes,
         starts=s["starts"],
         suspended=s["suspended"],
-        observations=archive(root, "observations", encode(observations)),
+        observations=obs,
         context=archive(root, "context", encode(d["context"])),
         index=sha(dict(s, head=None)),
     )
@@ -85,21 +103,38 @@ def verify(root, digest):
     s = restore(root, digest)
     head = s["head"]
     remaining = s["sequence"]
+    if remaining < 1:
+        raise ValueError("empty journal")
+    verified = set()
     replay = initial(digest)
     trail = []
     while remaining:
         e = content(root, "events", head)
         if e["sequence"] != remaining or e["model"] != digest:
             raise ValueError("chain break")
-        content(root, "observations", e["observations"])
+        rows = content(root, "observations", e["observations"])
+        if any(
+            not stamp(r["source"]) <= stamp(e["at"]) < stamp(r["start"]) for r in rows
+        ):
+            raise ValueError("timestamp violation")
+        if e["changes"]["primary"] != {
+            r["key"]: dict(r, at=e["at"]) for r in rows if r.get("primary")
+        }:
+            raise ValueError("missing primary evidence")
         content(root, "context", e["context"])
         for name, source in e["sources"].items():
-            if name in ("books", "pinnacle") or name.startswith("gp_"):
+            if name in (
+                "books",
+                "pinnacle",
+                "pinnacle_nfl_metadata.json",
+            ) or name.startswith("gp_"):
                 folder = {
                     "books": "books.json",
                     "pinnacle": "pinnacle_nfl_board.csv",
                 }.get(name, name)
-                if "/" in folder:
+                if (folder, source["sha256"]) in verified:
+                    continue
+                if "/" in folder or not re.fullmatch("[a-f0-9]{64}", source["sha256"]):
                     raise ValueError("bad source")
                 blob = gzip.decompress(
                     (
@@ -108,6 +143,7 @@ def verify(root, digest):
                 )
                 if hashlib.sha256(blob).hexdigest() != source["sha256"]:
                     raise ValueError("source corruption")
+                verified.add((folder, source["sha256"]))
         remaining -= 1
         trail.append(e)
         head = e["prev"]
@@ -119,6 +155,8 @@ def verify(root, digest):
                 if group != "closes" and key in replay[group]:
                     raise ValueError("duplicate entry")
                 replay[group][key] = entry
+        if "summary" in e:
+            replay["timeline"] = [e["summary"]] + replay.get("timeline", [])[:23]
         replay.update(
             last=e["at"],
             sequence=e["sequence"],

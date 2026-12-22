@@ -1,4 +1,28 @@
-# NFL Desk Snapshots · ASTRA V1
+# ASTRA NFL V3 LIVE
+
+Laboratoire prospectif NFL pour les semaines 16 à 18 de 2026. **Paper trading uniquement.** Capital initial de 500 € virtuels, unités de 10 €. Aucun avantage robuste démontré. Les modèles et le [protocole](live/POLICY.md) ont été figés avant la semaine 16. Le moteur de production ne comporte aucune étape d’entraînement.
+
+## Mise en service unique
+
+Après validation des PR, choisir **GitHub Actions** comme source dans [Settings → Pages](https://github.com/Ritchy-jpg/NFL-Desk-Snapshots/settings/pages). La prochaine exécution sur main publie le [tableau mobile](https://ritchy-jpg.github.io/NFL-Desk-Snapshots/) puis contrôle les octets reçus contre l’empreinte du fichier. Seul le fichier autonome index.html est déployé. Une PR produit une capture de contrôle dans l’artefact `astra-live-review`. La variable facultative `ASTRA_PAGES=false` suspend la publication. La collecte et la conservation des données restent indépendantes de Pages.
+
+Les nouvelles publications GP et Pinnacle sur main déclenchent un cycle. Le scanner existant est également programmé aux minutes 17 et 47. Les retards réels de GitHub Actions sont mesurés. Au-delà de 45 minutes le dashboard signale le retard. Le contrôle horaire du dépôt compagnon surveille la dernière écriture et gère le bulletin privé. Aucun transfert manuel.
+
+## Vérification de V3
+
+Sous Python 3.11 avec les fuseaux IANA, un seul processus d’écriture par répertoire. Les fichiers d’une PR et les essais locaux restent hors du portefeuille de production.
+
+```bash
+python -m unittest discover -s tests
+python -m live --root .astra/verification
+python -m live --root .astra/verification --verify
+```
+
+Le fichier `.astra/verification/site/index.html` permet une lecture locale. L’option `--poly chemin/polymarket_quotes.csv` accepte les carnets du scanner. Le contrôle complet s’applique aussi à un clone intégral de la branche de données `astra-live` en utilisant son chemin comme `--root`. Cette branche indépendante conserve les observations, les PASS, les changements de contexte, les preuves de règlement et les prix archivés. Les objets identiques partagent une empreinte SHA-256. Le dernier index est contrôlé à chaque reprise. Un échec de restauration bloque le cycle. Aucun push forcé. Le journal Git reste sous le contrôle des administrateurs du dépôt.
+
+Les [sources de contexte](live/sources.py) proviennent de nflverse, de [NFL.com](https://www.nfl.com/inactives/) et du [National Weather Service](https://www.weather.gov/documentation/services-web-api). Une confirmation NFL exige le statut INA et une mention concordante pour la semaine. Les variations de rôle comparent la dernière apparition aux trois précédentes. Les prévisions horaires disponibles dans les 72 heures visent la zone du stade à domicile, hors dôme et terrain neutre. [Coordonnées de référence](https://github.com/harrybonsu/GeoJSON-NFL-Stadiums/blob/e36064d911a9d602d0c7d43fa9d104c6cdd7f571/static/data/stadiums.geojson) approximatives, notamment à Buffalo. Les lacunes sont affichées. Le CLV repose sur les prix GP ultérieurs disponibles et le coût de 0,10 € est un scénario de stress. Les frais et la profondeur Polymarket sont mesurés séparément.
+
+## Archives de recherche V1 et V2
 
 **[Recherche quantitative V2](research/README.md)** · [Comparaisons et incertitude](reports/v2/README.md) · [Protocole](research/PROTOCOL.md)
 
@@ -6,7 +30,7 @@
 
 Le rapport versionné est une capture datée. Pour le consulter sur téléphone, télécharger le fichier HTML brut et l’ouvrir dans un navigateur avec JavaScript. Le fichier est autonome. Aucun compte de trading, ordre, dépôt, service payant ou secret applicatif. Les 500 € et chaque unité de 10 € sont virtuels.
 
-## Installation et exécution
+## Rejeu historique V1
 
 Depuis la racine du dépôt sous Linux, utiliser Python 3.11 avec la base de fuseaux IANA. Aucune dépendance pip pour ASTRA. Utiliser une seule instance d’écriture par répertoire.
 
@@ -28,15 +52,7 @@ python -m astra.store
 
 Le mode `python -m astra.pipeline --offline` utilise le cache nflverse de .astra/source et les exports du dépôt, sans écrire le registre de positions. La date de contrôle reste celle du lancement. Un fichier de cotations peut être fourni avec `--poly chemin/polymarket_quotes.csv`. Les fichiers .astra/index.html, status.json, markets.json, ledger.json, backtest.json, prop_results.json, prop_scores.json et backtest.md donnent les résultats. Le HTML ne fait aucune requête externe.
 
-## Automatisation après revue
-
-Le workflow historique reste compatible avec ses autres consommateurs. Seules les lignes NFL entrent dans ASTRA. Les scans planifiés à 17 et 47 minutes réutilisent leurs observations. Une publication du manifeste GP NFL ou des métadonnées Pinnacle NFL sur main déclenche aussi une lecture NFL indépendante. Un intervalle entre rapports supérieur à 60 minutes apparaît dans le suivi. Aucune garantie de cadence avec GitHub Actions.
-
-Les jobs de production sont réservés à main. Sur une PR, les tests et la collecte historique du scanner restent en lecture seule. La tâche d’archive utilise le jeton éphémère GitHub, avec lecture des artefacts et écriture sur la branche de données astra-data. Les règles du dépôt doivent autoriser cette branche. Elle contient uniquement les observations publiques destinées à ASTRA, le journal virtuel et les rapports. Aucun push forcé. Une concurrence d’écriture non résolue échoue. La tâche ne modifie pas main.
-
-Après activation, le dernier tableau est dans l’artefact astra-nfl et dans index.html sur astra-data. GitHub Pages n’est pas activé par ce code. La rétention de l’artefact n’affecte pas les fichiers de la branche. Prévoir une sauvegarde indépendante du dépôt et contrôler sa croissance. Le script persist.sh est réservé à un runner propre, sans ancien répertoire .astra.
-
-## Agents déterministes et contrats
+## Agents et contrats historiques V1
 
 | Fonction | Implantation et sortie |
 |---|---|

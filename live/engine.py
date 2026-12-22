@@ -78,6 +78,10 @@ def offers(d, m, at, state):
             club = pid = ""
             if player:
                 club = r["short_name"].split("(")[-1].rstrip(")")
+                if r["short_name"] != f"{player} ({club})" or not r[
+                    "selection"
+                ].startswith(r["short_name"] + " "):
+                    raise ValueError()
                 if club not in (games[gid]["home_team"], games[gid]["away_team"]):
                     raise ValueError()
                 pid = m["names"][club + "|" + player.casefold()]
@@ -261,6 +265,8 @@ def settle(s, d, at):
                     if r["market"] == "touchdowns"
                     else [r["market"]]
                 )
+                if not all(float(row[k]).is_integer() for k in fields):
+                    continue
                 evidence.update({k: int(float(row[k])) for k in fields})
                 delta = sum(evidence[k] for k in fields) - r["line"]
             else:
@@ -288,10 +294,23 @@ def cycle(s, d, m, at):
     for gid, g in d["games"].items():
         start = kickoff(g).isoformat()
         if s["starts"].setdefault(gid, start) != start and gid not in s["suspended"]:
-            s["suspended"].append(gid)
+            # Flex scheduling can change an untraded fixture before the first
+            # primary observation. Never reopen an elapsed or committed game.
+            if stamp(s["starts"][gid]) <= at or any(
+                r["gid"] == gid for r in s["primary"].values()
+            ):
+                s["suspended"].append(gid)
+            else:
+                s["starts"][gid] = start
     if s["suspended"]:
         d["alerts"].append("Horaire modifié · suspension " + ", ".join(s["suspended"]))
     settle(s, d, at)
+    overdue = sum(
+        key not in s["settled"] and at - stamp(r["start"]) >= timedelta(days=1)
+        for key, r in s["primary"].items()
+    )
+    if overdue:
+        d["alerts"].append(f"Règlements en attente de preuve · {overdue}")
     rows, rejected = offers(d, m, at, s)
     decide(s, rows, d["context"], at)
     if s["last"] and at - stamp(s["last"]) > timedelta(minutes=45):

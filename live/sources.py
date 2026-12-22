@@ -9,6 +9,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
 from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from statistics import mean
 from urllib.request import Request, urlopen
@@ -71,7 +72,8 @@ def forecast(game, at, load=fetch):
         target,
     ):
         raise ValueError("NWS forecast URL")
-    f = json.loads(load(target))["properties"]
+    raw = load(target)
+    f = json.loads(raw)["properties"]
     updated = stamp(f["updateTime"])
     if not timedelta(0) <= at - updated <= timedelta(hours=12):
         raise ValueError("forecast age")
@@ -81,6 +83,8 @@ def forecast(game, at, load=fetch):
     return dict(
         url=target,
         issued=updated.isoformat(),
+        sha256=hashlib.sha256(raw).hexdigest(),
+        period=period["startTime"],
         temperature=period["temperature"],
         unit=period["temperatureUnit"],
         wind=period["windSpeed"],
@@ -159,18 +163,25 @@ def context(games, inputs, at, load=fetch):
         gid: g for gid, g in games.items() if at < kickoff(g) <= at + timedelta(days=7)
     }
     direct = {}
+    official_sources = {}
     for week in {
         g["week"] for g in near.values() if kickoff(g) - at <= timedelta(hours=2)
     }:
         try:
-            direct[week] = official_names(load(NFL), week)
-        except (OSError, ValueError):
+            raw = load(NFL)
+            direct[week] = official_names(raw, week)
+            official_sources[week] = dict(
+                url=NFL, sha256=hashlib.sha256(raw).hexdigest(), week=week
+            )
+        except (OSError, HTTPException, ValueError):
             direct[week] = set()
         if not direct[week]:
             errors.append("NFL.com · liste officielle non confirmée")
     for gid, g in near.items():
         week = g["week"]
         c = dict(injuries={}, ina={}, official={}, roles={}, teams=[], roof=g["roof"])
+        if week in official_sources:
+            c["official_source"] = official_sources[week]
         for club in [g["home_team"], g["away_team"]]:
             team_roster = roster[club, week]
             c["injuries"].update(injury[club, week])
@@ -230,7 +241,7 @@ def context(games, inputs, at, load=fetch):
             return
         try:
             result[gid]["weather"] = forecast(g, at, load)
-        except (KeyError, ValueError, TypeError, OSError, StopIteration):
+        except (KeyError, ValueError, TypeError, OSError, HTTPException, StopIteration):
             errors.append(f"Météo NWS · {gid} indisponible")
 
     with ThreadPoolExecutor(4) as pool:
@@ -243,11 +254,19 @@ def collect(root, model, poly=None, provider=Path("output"), load=fetch):
     data = {}
     alerts = []
 
+    schemas = {
+        "calendar": "game_id season week home_team away_team game_type gameday gametime home_score away_score roof location",
+        "stats": "team season season_type game_id player_id player_display_name position week targets carries attempts",
+        "roster": "team season game_type week gsis_id full_name status pfr_id",
+        "injury": "team season game_type week gsis_id report_status",
+        "snaps": "game_type game_id pfr_player_id offense_pct",
+    }
+
     def read(key):
         try:
             raw = load(URLS[key])
             rows = csv_rows(raw)
-            if not rows:
+            if not rows or not set(schemas[key].split()) <= rows[0].keys():
                 raise ValueError(key)
             return (
                 key,
@@ -258,7 +277,7 @@ def collect(root, model, poly=None, provider=Path("output"), load=fetch):
                     sha256=hashlib.sha256(raw).hexdigest(),
                 ),
             )
-        except (OSError, ValueError, csv.Error):
+        except (OSError, HTTPException, ValueError, csv.Error):
             return key, [], None
 
     with ThreadPoolExecutor(5) as pool:
@@ -268,19 +287,41 @@ def collect(root, model, poly=None, provider=Path("output"), load=fetch):
                 sources[key] = meta
             else:
                 alerts.append(f"nflverse · {key} indisponible")
-    games = {
-        r["game_id"]: r
-        for r in data.get("calendar", [])
-        if r["game_id"] in model["teams"] and r["gametime"] and r["game_type"] == "REG"
-    }
+    games = {}
+    seen = set()
+    for r in data.get("calendar", []):
+        gid = r["game_id"]
+        if gid not in model["teams"] or r["game_type"] != "REG":
+            continue
+        if gid in seen:
+            games.pop(gid, None)
+            continue
+        seen.add(gid)
+        if gid != "_".join(
+            str(r[k]) for k in ("season", "week", "away_team", "home_team")
+        ):
+            continue
+        try:
+            kickoff(r)
+        except (TypeError, ValueError):
+            continue
+        games[gid] = r
     if len(games) != 48:
         alerts.append(f"Calendrier incomplet · {len(games)}/48")
-    ctx, issues = context(games, data, now(), load)
+    try:
+        ctx, issues = context(games, data, now(), load)
+    except (ValueError, TypeError, KeyError, OverflowError):
+        ctx, issues = {}, ["Contexte NFL · format invalide"]
     alerts.extend(issues)
     quotes = []
     files = {}
     try:
-        manifest = json.loads((provider / "gp_nfl_manifest.json").read_text())["files"]
+        raw_manifest = (provider / "gp_nfl_manifest.json").read_bytes()
+        manifest = json.loads(raw_manifest)["files"]
+        sources["gp_nfl_manifest.json"] = dict(
+            sha256=archive(root, "gp_nfl_manifest.json", raw_manifest),
+            observed=now().isoformat(),
+        )
         for name in GP:
             raw = (provider / name).read_bytes()
             if hashlib.sha256(raw).hexdigest() != manifest[name]:
@@ -294,7 +335,12 @@ def collect(root, model, poly=None, provider=Path("output"), load=fetch):
         files = {}
     try:
         pin = (provider / "pinnacle_nfl_board.csv").read_bytes()
-        meta = json.loads((provider / "pinnacle_nfl_metadata.json").read_text())
+        raw_meta = (provider / "pinnacle_nfl_metadata.json").read_bytes()
+        meta = json.loads(raw_meta)
+        sources["pinnacle_nfl_metadata.json"] = dict(
+            sha256=archive(root, "pinnacle_nfl_metadata.json", raw_meta),
+            observed=now().isoformat(),
+        )
         minutes, good = pin_health(csv_rows(pin), meta, now())
         sources["pinnacle"] = dict(
             sha256=archive(root, "pinnacle_nfl_board.csv", pin),
@@ -303,10 +349,17 @@ def collect(root, model, poly=None, provider=Path("output"), load=fetch):
         )
         if not good:
             alerts.append("Pinnacle · hors délai ou incohérent")
-    except (OSError, ValueError, KeyError, csv.Error):
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, csv.Error):
         alerts.append("Pinnacle indisponible")
     if poly and poly.exists():
-        quotes = [q for q in csv_rows(poly.read_bytes()) if q.get("league") == "nfl"]
+        try:
+            quotes = [
+                q
+                for q in csv_rows(poly.read_bytes())
+                if q.get("league") == "nfl" and None not in q
+            ]
+        except (OSError, ValueError, csv.Error):
+            alerts.append("Polymarket · format invalide")
         if quotes:
             raw = json.dumps(quotes, sort_keys=True).encode()
             sources["books"] = dict(

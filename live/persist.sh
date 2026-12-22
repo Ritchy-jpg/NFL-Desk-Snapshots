@@ -20,9 +20,12 @@ case "$1" in
     head=$(python -c 'import json;print(json.load(open("checkpoint.json"))["head"])')
     [[ $head =~ ^[a-f0-9]{64}$ ]]
     git checkout-index "history/events/$head.gz"
-    for f in rescued.json rescue_failures.json intel-cache.json; do
+    for f in rescued.json rescue_failures.json intel-cache.json early-state.json; do
       if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then git checkout-index "$f"; fi
     done
+    if ! test -f early-state.json && test -n "$(git ls-files 'history/early/*' | head -1 || true)"; then
+      touch early-missing
+    fi
   else
     test "$?" -eq 2
     git read-tree --empty
@@ -34,7 +37,7 @@ case "$1" in
   parents=()
   if test -f parent; then parents=(-p "$(cat parent)"); fi
   git add -- checkpoint.json live-status.json
-  for f in intel-cache.json intel-brief.json; do if test -f "$f"; then git add -- "$f"; fi; done
+  for f in intel-cache.json intel-brief.json early-state.json early-brief.json; do if test -f "$f"; then git add -- "$f"; fi; done
   for f in rescued.json rescue_failures.json; do if test -f "$f"; then git add -- "$f"; fi; done
   find history -type f -name '*.gz' -print0 | xargs -0 -r git add --
   if test -f parent; then

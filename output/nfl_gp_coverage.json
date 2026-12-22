@@ -1,66 +1,66 @@
 {
-  "observed_at": "2026-12-22T15:04:16.782330+00:00",
+  "observed_at": "2026-12-22T16:24:55.386075+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 16523366,
       "match": "PHI Eagles vs. HOU Texans",
-      "prop_selections": 1119,
+      "prop_selections": 1132,
       "players": 34,
-      "prop_markets": 396,
+      "prop_markets": 395,
       "main_selections": 102,
-      "raw_child_markets": 502,
-      "raw_named_child_markets": 489,
-      "raw_odds": 2288,
+      "raw_child_markets": 500,
+      "raw_named_child_markets": 487,
+      "raw_odds": 2300,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516846,
       "match": "CHI Bears vs. GB Packers",
-      "prop_selections": 726,
-      "players": 27,
-      "prop_markets": 232,
+      "prop_selections": 754,
+      "players": 32,
+      "prop_markets": 248,
       "main_selections": 102,
-      "raw_child_markets": 319,
-      "raw_named_child_markets": 290,
-      "raw_odds": 2031,
+      "raw_child_markets": 340,
+      "raw_named_child_markets": 311,
+      "raw_odds": 2081,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516858,
       "match": "DEN Broncos vs. BUF Bills",
-      "prop_selections": 811,
+      "prop_selections": 812,
       "players": 28,
       "prop_markets": 266,
-      "main_selections": 100,
-      "raw_child_markets": 400,
+      "main_selections": 102,
+      "raw_child_markets": 399,
       "raw_named_child_markets": 336,
-      "raw_odds": 2096,
+      "raw_odds": 2102,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516853,
       "match": "SEA Seahawks vs. LA Rams",
-      "prop_selections": 580,
-      "players": 25,
-      "prop_markets": 203,
+      "prop_selections": 581,
+      "players": 26,
+      "prop_markets": 204,
       "main_selections": 102,
-      "raw_child_markets": 259,
-      "raw_named_child_markets": 256,
-      "raw_odds": 1569,
+      "raw_child_markets": 261,
+      "raw_named_child_markets": 258,
+      "raw_odds": 1572,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114785,
       "match": "IND Colts vs. CIN Bengals",
-      "prop_selections": 379,
-      "players": 24,
-      "prop_markets": 195,
+      "prop_selections": 366,
+      "players": 23,
+      "prop_markets": 188,
       "main_selections": 102,
-      "raw_child_markets": 258,
-      "raw_named_child_markets": 258,
-      "raw_odds": 1018,
+      "raw_child_markets": 250,
+      "raw_named_child_markets": 250,
+      "raw_odds": 1000,
       "props_status": "PARSED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 70,
       "raw_child_markets": 43,
       "raw_named_child_markets": 43,
-      "raw_odds": 462,
+      "raw_odds": 416,
       "props_status": "PARSED"
     },
     {
@@ -96,7 +96,7 @@
       "main_selections": 70,
       "raw_child_markets": 98,
       "raw_named_child_markets": 98,
-      "raw_odds": 607,
+      "raw_odds": 612,
       "props_status": "PARSED"
     },
     {
@@ -132,19 +132,19 @@
       "main_selections": 70,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 183,
+      "raw_odds": 245,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
       "event_id": 17114788,
       "match": "PIT Steelers vs. CAR Panthers",
-      "prop_selections": 455,
+      "prop_selections": 456,
       "players": 15,
       "prop_markets": 113,
       "main_selections": 70,
       "raw_child_markets": 172,
       "raw_named_child_markets": 148,
-      "raw_odds": 1338,
+      "raw_odds": 1340,
       "props_status": "PARSED"
     },
     {
@@ -168,7 +168,7 @@
       "main_selections": 70,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 183,
+      "raw_odds": 247,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -196,8 +196,8 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 5580,
-  "main_contracts": 1310,
+  "props": 5611,
+  "main_contracts": 1312,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

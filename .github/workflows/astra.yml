@@ -1,0 +1,125 @@
+name: ASTRA NFL LIVE
+on:
+  workflow_call:
+    inputs:
+      reuse_books:
+        required: true
+        type: boolean
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - output/gp_nfl_manifest.json
+      - output/pinnacle_nfl_metadata.json
+      - live/**
+permissions: {}
+concurrency:
+  group: astra-nfl-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      desk_sha: ${{ steps.bundle.outputs.desk_sha }}
+      site_ready: ${{ steps.site.outcome }}
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /astra/
+            /live/
+            /tests/
+            /*.py
+            /output/gp_nfl_manifest.json
+            /output/gp_main_nfl_latest.csv
+            /output/gp_native_nfl_latest.csv
+            /output/pinnacle_nfl_board.csv
+            /output/pinnacle_nfl_metadata.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests
+      - run: bash live/persist.sh restore
+      - uses: actions/download-artifact@v6
+        if: inputs.reuse_books
+        continue-on-error: true
+        with:
+          name: polymarket-pregame-${{ github.run_id }}-${{ github.run_attempt }}
+          path: quotes
+      - name: Additional NFL read on new GP data or missing artifact
+        if: "!inputs.reuse_books || hashFiles('quotes/polymarket_quotes.csv') == ''"
+        continue-on-error: true
+        run: timeout 70 python polymarket_scanner.py --nfl-only --output-dir quotes
+      - name: Frozen inference, settlement and prospective audit
+        run: python -m live --poly quotes/polymarket_quotes.csv
+      - name: Preserve expiring NFL snapshots separately from decisions
+        id: rescue
+        if: inputs.reuse_books
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: timeout 180 python -c "from pathlib import Path; from astra.backfill import main; main(Path('.astra/live'))"
+      - name: Append history to astra-live
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash live/persist.sh publish
+      - uses: actions/upload-artifact@v6
+        with:
+          name: astra-live
+          path: .astra/live/site/index.html
+          retention-days: 7
+      - name: Validate the public bundle
+        id: bundle
+        run: |
+          test "$(find .astra/live/site -mindepth 1 | wc -l)" = 1
+          test -s .astra/live/site/index.html
+          echo "desk_sha=$(sha256sum .astra/live/site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          test ! -L .astra/live/site/index.html
+          python - <<'PY'
+          import json, pathlib
+          root = pathlib.Path(".astra/live")
+          status = json.loads((root / "live-status.json").read_text())
+          assert status["head"] in (root / "site/index.html").read_text()
+          assert status["head"] == json.loads((root / "checkpoint.json").read_text())["head"]
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        id: site
+        if: vars.ASTRA_PAGES != 'false'
+        with:
+          path: .astra/live/site
+      - name: Signal rescue failures after publication
+        if: steps.rescue.outcome == 'failure'
+        run: exit 1
+  pages:
+    needs: archive
+    if: "!cancelled() && github.ref == 'refs/heads/main' && needs.archive.outputs.site_ready == 'success'"
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
+      - name: Verify the deployed mobile desk
+        env:
+          URL: ${{ steps.deploy.outputs.page_url }}
+          EXPECTED: ${{ needs.archive.outputs.desk_sha }}
+        run: |
+          for attempt in {1..8}; do
+            if curl --proto '=https' --max-time 12 --fail --silent "$URL?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/desk.html" && echo "$EXPECTED  $RUNNER_TEMP/desk.html" | sha256sum -c --status; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1

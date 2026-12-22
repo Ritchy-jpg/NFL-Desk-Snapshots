@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>ASTRA · NFL Desk</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:20px;background:#090f19;color:#e5edf8;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header,nav,.row,.tiles{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:22px;letter-spacing:3px}em{font-style:normal;color:#62e8c1}small,p{color:#a7b8d0}nav{margin:18px 0;gap:6px}button,input,select{border:1px solid #2a405a;color:inherit;background:#131f30;border-radius:10px;padding:11px;font:inherit;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{color:#08211e;background:#62e8c1}article,.tile{padding:16px;border:1px solid #26354d;border-radius:15px;background:#111b2b;margin:6px 0;overflow-wrap:anywhere}.tile{flex:1 1 125px}.tile b{display:block;font-size:23px}.warn{color:#ffcb84;border-left:3px solid;padding-left:12px;margin:12px 0}h2{font-size:19px;margin:24px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:10px}.row{justify-content:space-between}b{color:#fafcff}progress{accent-color:#62e8c1;width:90px}summary{cursor:pointer}input{flex:1;min-width:120px}footer{margin-top:24px;border-top:1px solid #26354d;padding-top:12px;color:#a7b8d0}
+</style>
+<header><h1><em>✦ ASTRA</em> NFL</h1><small>SIMULATION · 10 € / UNITÉ</small></header>
+<div id="stamp"></div><nav id="nav"></nav><main id="main"></main>
+<footer>Lecture seule · Aucun ordre · Résultats simulés, sans garantie de rendement. Les prix et alertes correspondent à la date du rapport.</footer>
+<script>
+const d=__DATA__, main=document.querySelector('main'),nav=document.querySelector('nav')
+const esc=x=>String(x??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const num=(n,k=2)=>n==null?'—':Number(n).toFixed(k), pct=n=>n==null?'—':num(n*100,1)+' %'
+const tile=(k,v)=>'<div class="tile"><small>'+esc(k)+'</small><b>'+esc(v)+'</b></div>'
+const row=(k,v)=>'<div class="row"><small>'+esc(k)+'</small><b>'+esc(v)+'</b></div>'
+const grid=a=>'<div class="grid">'+a.map(x=>'<article>'+x+'</article>').join('')+'</div>'
+const pages=['Suivi','Marchés','Modèles','Matchs','Carnets']
+document.querySelector('#stamp').textContent='Capture · '+new Date(d.asof).toLocaleString('fr-FR')
+function show(i){
+ nav.replaceChildren(...pages.map((name,j)=>{let b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',j===i);b.onclick=()=>show(j);return b}))
+ let s=d.simulation,l=d.paper
+ if(i===0)main.innerHTML='<h2>Portefeuille virtuel</h2><div class="tiles">'+tile('Solde',num(l.bank)+' €')+tile('Exposition',num(l.exposure)+' €')+tile('Positions cumulées',Object.keys(l.ledger).length)+'</div>'+grid(Object.values(l.ledger).map(b=>esc(b.game)+row('CLV indicatif',pct(b.clv))+row('Résultat €',num(b.profit))))+
+ '<h2>État à la collecte</h2>'+d.alerts.map(x=>'<div class="warn">'+esc(x)+'</div>').join('')+
+ '<article>'+row('Golden Palace · âge max principal',num(d.gp_age,0)+' min')+row('Pinnacle · âge max',num(d.pin_age,0)+' min')+row('Intervalle entre rapports (min)',num(d.gap,0))+row('Sélections GP appariées / brutes',d.coverage.paired+' / '+d.coverage.raw)+row('Carnets vérifiés',d.books)+'</article>'+
+ '<h2>Backtest · simulation indépendante</h2><div class="tiles">'+tile('ROI',pct(s.roi))+tile('Drawdown max',num(s.drawdown)+' €')+tile('Positions',s.n)+'</div><p>Moneyline domicile · 500 € initiaux · séries régulières depuis 2023. Prix historiques nflverse sans horodatage d’exécution.</p>'
+ if(i===1){
+ main.innerHTML='<h2>Golden Palace · instantané</h2><p>1 = domicile, 2 = visiteur. Handicap exprimé côté domicile. + / − = plus / moins. Une seule cote disponible donne un marché sans probabilité corrigée.</p><div class="row"><input aria-label="Recherche" placeholder="Joueur ou équipe"><select aria-label="Marché"><option value="">Tous</option>'+Object.keys(d.markets).map(m=>'<option>'+esc(m)+'</option>').join('')+'</select></div><div id="results"></div>'
+ let input=main.querySelector('input'),select=main.querySelector('select')
+ function filter(n=18){
+ let list=d.offers.filter(o=>(!select.value||o.market===select.value)&&(o.game+' '+o.player).toLowerCase().includes(input.value.toLowerCase()))
+ document.querySelector('#results').innerHTML='<p>'+list.length+' sélections</p>'+grid(list.slice(0,n).map(o=>'<em>'+esc(o.game)+'</em><br>'+esc(o.player)+' '+esc(o.market)+' '+esc(o.line)+' · '+esc(o.side)+row('Projection',num(o.projection))+row('Modèle / marché',pct(o.model)+' / '+pct(o.market_p))+row('OUR FAIR / cote GP',num(o.fair)+' / '+num(o.price))+row('EV théorique',pct(o.ev))+'<small>'+esc(o.stamp)+(o.fresh?'':' · périmé')+'</small>'))+(list.length>n?'<button>Voir plus</button>':'')
+ let more=main.querySelector('button');if(more)more.onclick=()=>filter(n+18)
+ }
+ input.oninput=select.onchange=()=>filter();filter()
+ }
+ if(i===2)main.innerHTML='<h2>Modèle / marché sans marge</h2><p>Plus bas = meilleur. Calibration par décile, prévision → fréquence observée.</p>'+grid(Object.entries(d.scores).map(([m,{model:a,market_p:b}])=>esc(m)+row('Observations',a.n)+row('Brier',num(a.brier,4)+' / '+num(b.brier,4))+row('Log Loss',num(a.log_loss,4)+' / '+num(b.log_loss,4))+'<details><summary>Calibration du modèle</summary>'+(a.calibration||[]).map(x=>row('n = '+x.n,pct(x.forecast)+' → '+pct(x.actual))).join('')+'</details>'))+'<h2>Joueurs · erreur absolue moyenne</h2>'+grid(Object.entries(d.players).map(([m,v])=>row(m,num(v.mae))+'n = '+v.n))
+ if(i===3)main.innerHTML='<h2>Changements de statut</h2>'+ (d.updates.map(esc).join('<br>')||'Aucune nouvelle mention vérifiable depuis le dernier relevé.')+'<h2>Sept prochains jours</h2><p>Statuts nflverse de la semaine, sans confirmation en temps réel. Prévision météo indisponible. Température et vent observés sur '+Object.keys(d.weather).length+' matchs terminés, exclus du modèle.</p>'+grid(d.context.map(g=>esc(g.game)+'<br>'+esc(g.start)+row('Toit',g.roof)+row('Repos domicile / visiteur',g.rest.join(' / '))+Object.entries(g.injuries).map(([t,v])=>'<p>'+esc(t)+' · '+esc(v?v.join(', ')||'aucun statut':'non couvert')+'</p>').join('')))
+ if(i===4)main.innerHTML='<h2>Polymarket · lecture seule</h2><p>Coût net par titre pour 10 pUSD, frais compris. Aucune conversion en euros.</p>'+(d.books?grid(d.depth.map(b=>esc(b.event)+' · '+esc(b.outcome)+row('Prix net',num(b.net_at_10_pusd,4))+row('Quantité au meilleur ask',num(b.ask_shares))+row('Titres pour 10 pUSD',num(b.shares_at_10_pusd))+esc(b.observed_at_utc))):'Aucun carnet validé.')
+}
+show(0)
+</script></html>

@@ -5,6 +5,12 @@ on:
     - cron: '17,47 * * * *'
   pull_request:
     paths:
+      - '.github/workflows/astra.yml'
+      - 'astra/**'
+      - 'live/**'
+      - 'tests/test_live.py'
+      - 'tests/test_astra.py'
+      - 'tests/test_astra_history.py'
       - 'polymarket_scanner.py'
       - 'polymarket_gp_ncaa.py'
       - 'tests/test_polymarket_gp_ncaa.py'
@@ -14,6 +20,12 @@ on:
     branches: [main]
     paths:
       - 'output/gp_main_ncaa_latest.csv'
+      - '.github/workflows/astra.yml'
+      - 'astra/**'
+      - 'live/**'
+      - 'tests/test_live.py'
+      - 'tests/test_astra.py'
+      - 'tests/test_astra_history.py'
       - 'polymarket_scanner.py'
       - 'polymarket_gp_ncaa.py'
       - 'tests/test_polymarket_gp_ncaa.py'
@@ -36,7 +48,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Validate discovery and quote calculations
-        run: python -m unittest discover -s tests -p 'test_polymarket*.py' -v
+        run: python -m unittest discover -s tests -v
       - name: Collect public Polymarket books
         run: python polymarket_scanner.py --output-dir polymarket-output
       - name: Compare the published Golden Palace NCAA export
@@ -67,3 +79,53 @@ jobs:
           path: polymarket-output/
           if-no-files-found: warn
           retention-days: 90
+      - name: Validate LIVE in an isolated journal
+        if: github.event_name == 'pull_request' && !cancelled()
+        run: |
+          python -m live --poly polymarket-output/polymarket_quotes.csv
+          python -m live --verify
+          test -s .astra/live/site/index.html
+      - name: Attach prospective desk for review
+        if: github.event_name == 'pull_request' && !cancelled()
+        uses: actions/upload-artifact@v6
+        with:
+          name: astra-live-review
+          path: .astra/live/site/index.html
+          if-no-files-found: error
+          retention-days: 7
+      - name: Validate ASTRA against public inputs without publishing history
+        if: github.event_name == 'pull_request'
+        run: |
+          python -m astra.pipeline --poly polymarket-output/polymarket_quotes.csv
+          python -m astra.props
+          python -m astra.report
+          python - <<'PYTHON'
+          import json
+          from pathlib import Path
+          status = json.loads(Path('.astra/status.json').read_text())
+          assert status['scores']['all moneyline']['model']['n'] > 0
+          assert status['players'] and status['coverage']['raw'] > 0
+          assert status['paper']['exposure'] <= 50
+          assert Path('.astra/index.html').stat().st_size > 0
+          PYTHON
+      - name: Attach the read-only dashboard
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v6
+        with:
+          name: astra-nfl-review
+          path: |
+            .astra/index.html
+            .astra/backtest.md
+          include-hidden-files: true
+          retention-days: 7
+  astra:
+    needs: scan
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    permissions:
+      contents: write
+      actions: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/astra.yml
+    with:
+      reuse_books: true

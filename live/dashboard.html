@@ -26,6 +26,10 @@ article,section,.tile{min-width:0;overflow-wrap:anywhere;border:1px solid var(--
 details{margin-top:12px}summary{cursor:pointer;color:#a8c9ef}footer{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}p+p{margin-top:6px}
 @media(max-width:850px){.cards,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
 @media(max-width:575px){main{padding:15px 13px 36px}.grid,.cards{grid-template-columns:1fr}.stats{gap:8px}.tile{padding:11px}nav{gap:16px}.tools input{flex-basis:100%}.tile small{font-size:11px}.row{gap:8px}.logo{font-size:18px}}
+a{color:#93caff;text-decoration:underline;text-underline-offset:3px}a:hover{color:var(--green)}
+.briefs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.story p,.directory p,.recap p{margin:7px 0}.story p{font-size:13px}.recap{background:#0b141f;border-left:3px solid #5997c0;padding:12px;margin:12px 0;font-size:13px}
+@media(max-width:720px){.briefs{grid-template-columns:1fr}}
 </style></head>
 <body><main>
 <header><div class="row"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><path fill="#57e8bf" d="M1 34 19 3h4l16 31h-9L21 15 10 34z"/><path fill="#80a7fb" d="M20 22 14 34h12z"/></svg><span class="logo">ASTRA</span><span class="pill">NFL / V3</span></div>
@@ -68,7 +72,7 @@ function overview(){
   return '<article><div class="between"><h3>'+labels[k.market]+'</h3>'+pill(rows.length+' lignes')+'</div><div class="bar"><i style="width:'+100*k.games/48+'%"></i></div><small>'+k.games+'/48 matchs avec décision primaire · '+k.positions+' positions</small></article>';
  }).join('');
  const a=d.alerts.map(x=>'<p>'+esc(x)+'</p>').join('');
- return '<div class="grid"><section><div class="between"><h2>Capital virtuel</h2>'+pill('EUR','good')+'</div>'+chart()+'</section><section><h2>Qualité des prévisions</h2>'+entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece))+entry('CLV · '+m.clv_n+' clôtures',pct(m.clv))+'</section></div><h2>Marchés prioritaires</h2><div class="cards bottom">'+priorities+'</div><section><div class="between"><h3>Alertes techniques · '+d.alerts.length+'</h3><button data-tab="5">Voir les agents</button></div>'+(a?'<div class="strip">'+a+'</div>':'')+'<small>La couverture et la fraîcheur se rapportent au relevé affiché. Une mesure sans observations reste vide.</small></section>';
+ return '<div class="grid"><section><div class="between"><h2>Capital virtuel</h2>'+pill('EUR','good')+'</div>'+chart()+'</section><section><h2>Qualité des prévisions</h2>'+entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece))+entry('CLV · '+m.clv_n+' clôtures',pct(m.clv))+'</section></div><div class="between bottom"><h2>Marchés prioritaires</h2><button data-tab="7">Intelligence</button></div><div class="cards bottom">'+priorities+'</div><section><div class="between"><h3>Alertes techniques · '+d.alerts.length+'</h3><button data-tab="5">Voir les agents</button></div>'+(a?'<div class="strip">'+a+'</div>':'')+'<small>La couverture et la fraîcheur se rapportent au relevé affiché. Une mesure sans observations reste vide.</small></section>';
 }
 function card(r){
  const isTeam=['moneyline','spread'].includes(r.market), side=isTeam?(r.positive?'Domicile':'Extérieur'):(r.positive?'Plus':'Moins');
@@ -102,8 +106,52 @@ function agents(){
 function books(){
  return '<p class="meta bottom">Polymarket · lecture seule. Profondeur au meilleur ask et coût moyen par part sur 10 pUSD, frais inclus. GP ne fournit pas de profondeur vérifiable.</p><div class="cards">'+(d.books.map(q=>'<article><h3>'+esc(q.question)+'</h3><p>'+esc(q.outcome)+'</p><div class="cells">'+cell('Ask',num(q.ask,3))+cell('Parts',num(q.ask_shares))+cell('Taux frais',pct(q.fee_rate))+cell('Coût net',num(q.net_at_10_pusd,4))+cell('Parts / 10',num(q.shares_at_10_pusd))+'</div><small>Carnet '+date(q.book_at_utc)+'<br>Lecture '+date(q.observed_at_utc)+'</small></article>').join('')||'<article>Aucun carnet NFL admissible au relevé.</article>')+'</div>';
 }
-const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets'];
+const intel=/*INTEL:START*/null/*INTEL:END*/;
+const topics={injury:'Blessure',roster:'Effectif',role:'Rôle',tactics:'Tactique',quote:'Déclaration'};
+const grades={confirmed:'Fait documenté',probable:'Information probable',opinion:'Opinion'};
+function link(url,label){
+ try{
+  const v=new URL(url);
+  if(v.protocol==='https:'&&!v.username&&!v.password)return '<a target="_blank" rel="noopener noreferrer" href="'+esc(v.href)+'">'+esc(label)+'</a>';
+ }catch{}
+ return esc(label);
+}
+function directory(g){
+ const accounts=Object.entries(intel.directory).map(([name,list])=>entry(esc(name),Object.entries(list).map(([n,h])=>link('https://x.com/'+h,n)).join(' · '))).join('');
+ const clubs=g?g.gid.split('_').slice(2):Object.keys(intel.clubs);
+ return '<details class="directory"><summary>Sources des clubs et annuaire X</summary><p class="meta">Consultation manuelle uniquement. Comptes suggérés à vérifier. Aucun message X collecté.</p>'+accounts+clubs.map(k=>{
+  const [name,site,team,reporter,user]=intel.clubs[k];
+  return entry(link('https://www.'+site+'.com/news/',name),link('https://x.com/'+team,'@'+team)+' · '+link('https://x.com/'+user,reporter));
+ }).join('')+'</details>';
+}
+function headline(r){
+ const tags=r.tags.map(k=>topics[k]).join(' · '), extra=(r.also||[]).map(x=>link(x.url,x.source)).concat((r.references||[]).map(url=>link(url,'Statistiques'))).join(' · ');
+ return '<div class="entry story"><div class="between">'+pill(grades[r.level],r.level==='confirmed'?'good':r.level==='probable'?'warn':'')+'<small>'+tags+'</small></div><p>'+esc(r.title)+'</p><p>'+link(r.url,r.source)+(r.author?' · '+esc(r.author):'')+(extra?' · '+extra:'')+'</p><small>'+(r.published?(r.kind==='depth'?'Tableau du ':'Publié le ')+date(r.published)+' · ':'')+'Observé le '+date(r.seen)+'</small></div>';
+}
+function intelligence(){
+ if(!intel || intel.head!==d.head)return '<section>Analyse contextuelle indisponible pour ce relevé. Les décisions restent consultables.</section>';
+ const checks=Object.entries(intel.checks);
+ return '<section><div class="between"><h2>INTELLIGENCE · NFL</h2>'+pill('HORS MODÈLE')+'</div><p class="meta">Revue du '+date(intel.at)+' · Sept prochains jours. Seule la publication d’une déclaration est attestée. Les variations d’utilisation et de rang ne garantissent pas la titularisation.</p><details><summary>État des sources · '+checks.filter(([,v])=>v.status==='ok').length+' / '+checks.length+' accessibles</summary>'+checks.map(([name,v])=>entry(esc(name)+' · '+date(v.at),v.status==='ok'?v.count+' éléments retenus':esc(v.status))).join('')+'<small>Les heures de publication absentes restent inconnues. Les signaux nflverse du registre sont affichés séparément des articles.</small></details></section><div class="tools"><select id="igame" aria-label="Rencontre"><option value="">Tous les matchs</option>'+intel.games.map(g=>'<option value="'+esc(g.gid)+'">'+game(g.gid)+'</option>').join('')+'</select><select id="ilevel" aria-label="Niveau de confirmation"><option value="">Tous les niveaux</option>'+Object.entries(grades).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select><select id="itopic" aria-label="Thème"><option value="">Tous les thèmes</option>'+Object.entries(topics).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select></div><div id="ibrief"></div>';
+}
+function intelControls(){
+ if(!$('igame'))return;
+ const initial=location.hash.slice(7);
+ if(location.hash.startsWith('#intel-')&&intel.games.some(g=>g.gid===initial))$('igame').value=initial;
+ function display(){
+  const chosen=$('igame').value,level=$('ilevel').value,topic=$('itopic').value;
+  const games=intel.games.filter(g=>!chosen||chosen===g.gid);
+  $('ibrief').innerHTML='<div class="grid briefs">'+(games.map(g=>{
+   const items=g.items.filter(r=>(!level||level===r.level)&&(!topic||r.tags.includes(topic)));
+   return '<article><div class="between"><h2>'+game(g.gid)+'</h2><small>'+date(g.start)+'</small></div><div class="cells">'+cell('Faits',g.counts.confirmed)+cell('Probables',g.counts.probable)+cell('Opinions',g.counts.opinion)+'</div><div class="recap"><strong>Résumé du match</strong>'+g.highlights.map(t=>'<p>'+esc(t)+'</p>').join('')+'<p class="meta">'+esc(g.warnings.join(' · '))+'</p></div>'+(items.length?items.slice(0,3).map(headline).join(''):'<p class="meta">Aucun élément pour cette sélection.</p>')+(items.length>3?'<details><summary>Voir les '+(items.length-3)+' autres éléments</summary>'+items.slice(3).map(headline).join('')+'</details>':'')+directory(g)+'</article>';
+  }).join('')||'<section>Aucune rencontre à venir dans cette fenêtre.</section>')+'</div>';
+ }
+ for(const key of ['igame','ilevel','itopic'])$(key).onchange=display;
+ display();
+}
+const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets','INTELLIGENCE'];
 $('nav').innerHTML=pages.map((name,i)=>'<button data-tab="'+i+'">'+name+'</button>').join('');
-function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books][i]()}
-document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn)show(Number(btn.dataset.tab))});show(0);
+function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books,intelligence][i]();if(i===7)intelControls()}
+document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn)show(Number(btn.dataset.tab))});
+function openRoute(){show(location.hash.startsWith('#intel')?7:0)}
+window.addEventListener('hashchange',openRoute);openRoute();
 </script></body></html>

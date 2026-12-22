@@ -12,6 +12,7 @@ on:
       - output/gp_nfl_manifest.json
       - output/pinnacle_nfl_metadata.json
       - live/**
+      - intel/**
 permissions: {}
 concurrency:
   group: astra-nfl-archive
@@ -35,6 +36,7 @@ jobs:
           sparse-checkout: |
             /astra/
             /live/
+            /intel/
             /tests/
             /*.py
             /output/gp_nfl_manifest.json
@@ -59,6 +61,10 @@ jobs:
         run: timeout 70 python polymarket_scanner.py --nfl-only --output-dir quotes
       - name: Frozen inference, settlement and prospective audit
         run: python -m live --poly quotes/polymarket_quotes.csv
+      - name: Append optional pregame intelligence after the V2 decision
+        continue-on-error: true
+        if: vars.ASTRA_INTEL != 'false'
+        run: timeout 55 python -m intel --online
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
         if: inputs.reuse_books

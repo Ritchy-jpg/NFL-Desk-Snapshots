@@ -1,54 +1,54 @@
 {
-  "observed_at": "2026-12-22T07:05:05.639634+00:00",
+  "observed_at": "2026-12-22T15:04:16.782330+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 16523366,
       "match": "PHI Eagles vs. HOU Texans",
-      "prop_selections": 998,
-      "players": 24,
-      "prop_markets": 334,
+      "prop_selections": 1119,
+      "players": 34,
+      "prop_markets": 396,
       "main_selections": 102,
-      "raw_child_markets": 424,
-      "raw_named_child_markets": 411,
-      "raw_odds": 2177,
+      "raw_child_markets": 502,
+      "raw_named_child_markets": 489,
+      "raw_odds": 2288,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516846,
       "match": "CHI Bears vs. GB Packers",
-      "prop_selections": 691,
-      "players": 28,
+      "prop_selections": 726,
+      "players": 27,
       "prop_markets": 232,
       "main_selections": 102,
-      "raw_child_markets": 320,
-      "raw_named_child_markets": 291,
-      "raw_odds": 1949,
+      "raw_child_markets": 319,
+      "raw_named_child_markets": 290,
+      "raw_odds": 2031,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516858,
       "match": "DEN Broncos vs. BUF Bills",
-      "prop_selections": 812,
+      "prop_selections": 811,
       "players": 28,
       "prop_markets": 266,
-      "main_selections": 102,
+      "main_selections": 100,
       "raw_child_markets": 400,
       "raw_named_child_markets": 336,
-      "raw_odds": 2101,
+      "raw_odds": 2096,
       "props_status": "PARSED"
     },
     {
       "event_id": 16516853,
       "match": "SEA Seahawks vs. LA Rams",
-      "prop_selections": 565,
-      "players": 27,
-      "prop_markets": 205,
+      "prop_selections": 580,
+      "players": 25,
+      "prop_markets": 203,
       "main_selections": 102,
-      "raw_child_markets": 263,
-      "raw_named_child_markets": 260,
-      "raw_odds": 1533,
+      "raw_child_markets": 259,
+      "raw_named_child_markets": 256,
+      "raw_odds": 1569,
       "props_status": "PARSED"
     },
     {
@@ -60,7 +60,7 @@
       "main_selections": 102,
       "raw_child_markets": 258,
       "raw_named_child_markets": 258,
-      "raw_odds": 1062,
+      "raw_odds": 1018,
       "props_status": "PARSED"
     },
     {
@@ -72,7 +72,7 @@
       "main_selections": 102,
       "raw_child_markets": 275,
       "raw_named_child_markets": 275,
-      "raw_odds": 1094,
+      "raw_odds": 1057,
       "props_status": "PARSED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 70,
       "raw_child_markets": 43,
       "raw_named_child_markets": 43,
-      "raw_odds": 459,
+      "raw_odds": 462,
       "props_status": "PARSED"
     },
     {
@@ -96,7 +96,7 @@
       "main_selections": 70,
       "raw_child_markets": 98,
       "raw_named_child_markets": 98,
-      "raw_odds": 648,
+      "raw_odds": 607,
       "props_status": "PARSED"
     },
     {
@@ -108,19 +108,19 @@
       "main_selections": 70,
       "raw_child_markets": 50,
       "raw_named_child_markets": 50,
-      "raw_odds": 484,
+      "raw_odds": 436,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114795,
       "match": "NO Saints vs. ARZ Cardinals",
-      "prop_selections": 178,
-      "players": 16,
-      "prop_markets": 89,
+      "prop_selections": 182,
+      "players": 17,
+      "prop_markets": 91,
       "main_selections": 70,
-      "raw_child_markets": 128,
-      "raw_named_child_markets": 128,
-      "raw_odds": 719,
+      "raw_child_markets": 130,
+      "raw_named_child_markets": 130,
+      "raw_odds": 681,
       "props_status": "PARSED"
     },
     {
@@ -138,13 +138,13 @@
     {
       "event_id": 17114788,
       "match": "PIT Steelers vs. CAR Panthers",
-      "prop_selections": 158,
-      "players": 14,
-      "prop_markets": 79,
+      "prop_selections": 455,
+      "players": 15,
+      "prop_markets": 113,
       "main_selections": 70,
-      "raw_child_markets": 114,
-      "raw_named_child_markets": 114,
-      "raw_odds": 689,
+      "raw_child_markets": 172,
+      "raw_named_child_markets": 148,
+      "raw_odds": 1338,
       "props_status": "PARSED"
     },
     {
@@ -156,7 +156,7 @@
       "main_selections": 70,
       "raw_child_markets": 95,
       "raw_named_child_markets": 95,
-      "raw_odds": 644,
+      "raw_odds": 601,
       "props_status": "PARSED"
     },
     {
@@ -168,7 +168,7 @@
       "main_selections": 70,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 181,
+      "raw_odds": 183,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -180,24 +180,24 @@
       "main_selections": 70,
       "raw_child_markets": 124,
       "raw_named_child_markets": 124,
-      "raw_odds": 715,
+      "raw_odds": 666,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115123,
       "match": "DET Lions vs. NY Giants",
-      "prop_selections": 0,
-      "players": 0,
-      "prop_markets": 0,
+      "prop_selections": 359,
+      "players": 11,
+      "prop_markets": 83,
       "main_selections": 70,
-      "raw_child_markets": 0,
-      "raw_named_child_markets": 0,
-      "raw_odds": 362,
-      "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
+      "raw_child_markets": 110,
+      "raw_named_child_markets": 106,
+      "raw_odds": 1130,
+      "props_status": "PARSED"
     }
   ],
-  "props": 4750,
-  "main_contracts": 1312,
+  "props": 5580,
+  "main_contracts": 1310,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

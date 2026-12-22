@@ -12,6 +12,8 @@ on:
       - output/gp_nfl_manifest.json
       - output/pinnacle_nfl_metadata.json
       - live/**
+      - intel/**
+      - early/**
 permissions: {}
 concurrency:
   group: astra-nfl-archive
@@ -35,6 +37,8 @@ jobs:
           sparse-checkout: |
             /astra/
             /live/
+            /intel/
+            /early/
             /tests/
             /*.py
             /output/gp_nfl_manifest.json
@@ -59,6 +63,16 @@ jobs:
         run: timeout 70 python polymarket_scanner.py --nfl-only --output-dir quotes
       - name: Frozen inference, settlement and prospective audit
         run: python -m live --poly quotes/polymarket_quotes.csv
+      - name: Record early prices and independent paper decisions
+        id: early
+        continue-on-error: true
+        if: vars.ASTRA_EARLY != 'false'
+        run: timeout 90 python -m early
+      - name: Append optional pregame intelligence after the V2 decision
+        continue-on-error: true
+        id: intel
+        if: vars.ASTRA_INTEL != 'false'
+        run: timeout 55 python -m intel --online
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
         if: inputs.reuse_books
@@ -94,6 +108,9 @@ jobs:
         if: vars.ASTRA_PAGES != 'false'
         with:
           path: .astra/live/site
+      - name: Surface optional collector failures after building the main bundle
+        if: steps.early.outcome == 'failure' || steps.intel.outcome == 'failure'
+        run: echo "::warning::Optional EARLY or INTEL update failed. Check source coverage."
       - name: Signal rescue failures after publication
         if: steps.rescue.outcome == 'failure'
         run: exit 1

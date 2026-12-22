@@ -2,6 +2,13 @@
 
 Laboratoire prospectif NFL pour les semaines 16 à 18 de 2026. **Paper trading uniquement.** Capital initial de 500 € virtuels, unités de 10 €. Aucun avantage robuste démontré. Les modèles et le [protocole](live/POLICY.md) ont été figés avant la semaine 16. Le moteur de production ne comporte aucune étape d’entraînement.
 
+## Deux modules indépendants en aval de LIVE
+
+- [INTELLIGENCE](intel/README.md) réunit les titres datés, déclarations, statuts et événements d’utilisation par rencontre. X reste un annuaire manuel.
+- [EARLY MARKET](early/POLICY.md) distingue les prix reçus trop tard, les premières paires fraîches, les veilles sans mise et les décisions antérieures à H−24. Chaque portefeuille part de 500 € virtuels. Les positions EARLY ne consomment aucune capacité CONFIRMED.
+
+Les modules s’exécutent à chaque cycle de LIVE après écriture du journal principal. Les variables de dépôt facultatives `ASTRA_EARLY=false` et `ASTRA_INTEL=false` permettent de les suspendre séparément. Les données manquantes restent absentes et la page détecte une analyse manquante ou d’une autre séquence. Le bulletin privé valide à nouveau l’empreinte et la date de chaque fichier. Aucun secret Telegram dans ce dépôt.
+
 ## Mise en service unique
 
 Après validation des PR, choisir **GitHub Actions** comme source dans [Settings → Pages](https://github.com/Ritchy-jpg/NFL-Desk-Snapshots/settings/pages). La prochaine exécution sur main publie le [tableau mobile](https://ritchy-jpg.github.io/NFL-Desk-Snapshots/) puis contrôle les octets reçus contre l’empreinte du fichier. Seul le fichier autonome index.html est déployé. Une PR produit une capture de contrôle dans l’artefact `astra-live-review`. La variable facultative `ASTRA_PAGES=false` suspend la publication. La collecte et la conservation des données restent indépendantes de Pages.
@@ -15,12 +22,21 @@ Sous Python 3.11 avec les fuseaux IANA, un seul processus d’écriture par rép
 ```bash
 python -m unittest discover -s tests
 python -m live --root .astra/verification
+python -m early --root .astra/verification
+python -m intel --root .astra/verification --online
 python -m live --root .astra/verification --verify
+python -m early --root .astra/verification --verify
 ```
 
 Le fichier `.astra/verification/site/index.html` permet une lecture locale. L’option `--poly chemin/polymarket_quotes.csv` accepte les carnets du scanner. Le contrôle complet s’applique aussi à un clone intégral de la branche de données `astra-live` en utilisant son chemin comme `--root`. Cette branche indépendante conserve les observations, les PASS, les changements de contexte, les preuves de règlement et les prix archivés. Les objets identiques partagent une empreinte SHA-256. Le dernier index est contrôlé à chaque reprise. Un échec de restauration bloque le cycle. Aucun push forcé. Le journal Git reste sous le contrôle des administrateurs du dépôt.
 
 Les [sources de contexte](live/sources.py) proviennent de nflverse, de [NFL.com](https://www.nfl.com/inactives/) et du [National Weather Service](https://www.weather.gov/documentation/services-web-api). Une confirmation NFL exige le statut INA et une mention concordante pour la semaine. Les variations de rôle comparent la dernière apparition aux trois précédentes. Les prévisions horaires disponibles dans les 72 heures visent la zone du stade à domicile, hors dôme et terrain neutre. [Coordonnées de référence](https://github.com/harrybonsu/GeoJSON-NFL-Stadiums/blob/e36064d911a9d602d0c7d43fa9d104c6cdd7f571/static/data/stadiums.geojson) approximatives, notamment à Buffalo. Les lacunes sont affichées. Le CLV repose sur les prix GP ultérieurs disponibles et le coût de 0,10 € est un scénario de stress. Les frais et la profondeur Polymarket sont mesurés séparément.
+
+## Origine et audit des prix EARLY
+
+Le premier passage reprend la chaîne LIVE existante depuis la branche de données. Le rattrapage des cycles antérieurs importe uniquement les observations. Sur une copie locale complète, `python -m early --root CHEMIN --history-only` traite aussi le dernier événement comme historique, sans notification ni position. Les événements sont ajoutés dans `history/early` sous forme de fichiers compressés liés par SHA-256. Chaque événement pointe vers toutes les lignes et projections LIVE, et conserve les changements de prix et de lignes représentatifs, les observations nécessaires aux règlements et l'empreinte du nouvel index `early-state.json`. Le premier prix connu, même périmé, est conservé séparément du premier prix frais. `--verify` rejoue les transitions hors ligne à partir des prix GP authentifiés par le manifeste et des coefficients gelés. Les valeurs dérivées archivées sont conservées après vérification numérique à 10⁻¹² près pour les différences d'addition flottante entre versions de Python. Les prix et contrats exigent une égalité exacte.
+
+La surveillance suit les exports GP et les cycles réellement exécutés. Une apparition entre deux collectes, un prix disparu avant lecture ou un match non reconnu par LIVE peuvent manquer. Le relevé n'est pas une preuve d'exécution ou de profondeur. Le premier prix observé par ASTRA ne prouve pas l'heure d'ouverture du marché. Les positions et alertes nécessitent une nouvelle observation admissible. Les échéances horaires de GitHub Actions sont indicatives. Les deux registres peuvent rester vides et leurs indicateurs non calculables.
 
 ## Archives de recherche V1 et V2
 

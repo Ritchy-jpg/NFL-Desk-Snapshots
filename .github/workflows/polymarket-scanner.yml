@@ -8,6 +8,10 @@ on:
       - '.github/workflows/astra.yml'
       - 'astra/**'
       - 'live/**'
+      - 'intel/**'
+      - 'early/**'
+      - 'tests/test_early.py'
+      - 'tests/test_intel.py'
       - 'tests/test_live.py'
       - 'tests/test_astra.py'
       - 'tests/test_astra_history.py'
@@ -23,6 +27,10 @@ on:
       - '.github/workflows/astra.yml'
       - 'astra/**'
       - 'live/**'
+      - 'intel/**'
+      - 'early/**'
+      - 'tests/test_early.py'
+      - 'tests/test_intel.py'
       - 'tests/test_live.py'
       - 'tests/test_astra.py'
       - 'tests/test_astra_history.py'
@@ -83,6 +91,12 @@ jobs:
         if: github.event_name == 'pull_request' && !cancelled()
         run: |
           python -m live --poly polymarket-output/polymarket_quotes.csv
+          python -m live --verify
+          sha256sum .astra/live/{checkpoint,live-status}.json > /tmp/ledger.sha
+          python -m early
+          python -m early --verify
+          timeout 55 python -m intel --online
+          sha256sum --check /tmp/ledger.sha
           python -m live --verify
           test -s .astra/live/site/index.html
       - name: Attach prospective desk for review

@@ -26,6 +26,10 @@ article,section,.tile{min-width:0;overflow-wrap:anywhere;border:1px solid var(--
 details{margin-top:12px}summary{cursor:pointer;color:#a8c9ef}footer{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}p+p{margin-top:6px}
 @media(max-width:850px){.cards,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
 @media(max-width:575px){main{padding:15px 13px 36px}.grid,.cards{grid-template-columns:1fr}.stats{gap:8px}.tile{padding:11px}nav{gap:16px}.tools input{flex-basis:100%}.tile small{font-size:11px}.row{gap:8px}.logo{font-size:18px}}
+a{color:#93caff;text-decoration:underline;text-underline-offset:3px}a:hover{color:var(--green)}
+.briefs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.story p,.directory p,.recap p{margin:7px 0}.story p{font-size:13px}.recap{background:#0b141f;border-left:3px solid #5997c0;padding:12px;margin:12px 0;font-size:13px}
+@media(max-width:720px){.briefs{grid-template-columns:1fr}}
 </style></head>
 <body><main>
 <header><div class="row"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><path fill="#57e8bf" d="M1 34 19 3h4l16 31h-9L21 15 10 34z"/><path fill="#80a7fb" d="M20 22 14 34h12z"/></svg><span class="logo">ASTRA</span><span class="pill">NFL / V3</span></div>
@@ -33,7 +37,7 @@ details{margin-top:12px}summary{cursor:pointer;color:#a8c9ef}footer{margin-top:2
 <div class="between"><h1>Laboratoire prospectif</h1><small>2026 &nbsp;·&nbsp; S16 – S18 &nbsp; / &nbsp; V2 figé</small></div>
 <div id="summary" class="stats"></div><nav id="nav" aria-label="Vues du laboratoire"></nav>
 <div id="view"></div>
-<footer>Capital indépendant de 500 € virtuels · Unité 10 € · Aucun ordre. Les backtests V1 et V2 sont exclus de ce registre. Aucun avantage statistique robuste démontré.<p id="provenance"></p></footer>
+<footer>500 € virtuels par portefeuille · Unité 10 € · Aucun ordre. Les backtests V1 et V2 sont exclus de ce registre. Aucun avantage statistique robuste démontré.<p id="provenance"></p></footer>
 </main><script>
 'use strict';
 const d=__PAYLOAD__;
@@ -43,7 +47,7 @@ const num=(x,n=2)=>x==null?'—':Number(x).toLocaleString('fr-FR',{minimumFracti
 const pct=x=>x==null?'—':num(100*x,1)+' %', eur=x=>num(x)+' €';
 const date=t=>new Date(t).toLocaleString('fr-FR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';
 const labels={receptions:'Réceptions',total:'Total du match',rushing_yards:'Yards au sol',moneyline:'Vainqueur',spread:'Handicap',passing_yards:'Yards à la passe',receiving_yards:'Yards reçus',carries:'Courses',touchdowns:'Touchdowns'};
-const reasons={STALE:'Prix périmé',NO_PAIR:'Paire absente ou incohérente',EARLY:'Avant H−24 h',LATE:'Après H−10 min',ALTERNATE:'Ligne secondaire',LOCKED:'Décision déjà fixée',CONTROL:'Marché témoin',UNAVAILABLE:'Indisponibilité',EDGE:'EV nette sous le seuil',GAME_LIMIT:'Limite du match',WEEK_LIMIT:'Limite hebdomadaire',CAPITAL:'Capital réservé',SIGNAL:'Seuil franchi'};
+const reasons={CONTEXT:'Contexte incomplet',STALE:'Prix périmé',NO_PAIR:'Paire absente ou incohérente',EARLY:'Avant H−24 h',LATE:'Après H−10 min',ALTERNATE:'Ligne secondaire',LOCKED:'Décision déjà fixée',CONTROL:'Marché témoin',UNAVAILABLE:'Indisponibilité',EDGE:'EV nette sous le seuil',GAME_LIMIT:'Limite du match',WEEK_LIMIT:'Limite hebdomadaire',CAPITAL:'Capital réservé',SIGNAL:'Seuil franchi'};
 const tile=(a,b,c,cls='')=>'<div class="tile"><small>'+a+'</small><b class="'+cls+'">'+b+'</b><small>'+c+'</small></div>';
 const cell=(a,b)=>'<div class="cell"><small>'+a+'</small><b>'+b+'</b></div>';
 const entry=(a,b)=>'<div class="between entry"><span>'+a+'</span><strong>'+b+'</strong></div>';
@@ -51,7 +55,7 @@ const pill=(v,c='')=>'<span class="pill '+c+'">'+v+'</span>';
 const game=key=>esc(key.split('_').slice(2).join(' @ '));
 const status=(a,ok)=>entry(a,pill(ok?'OBSERVÉ':'À VÉRIFIER',ok?'good':'warn'));
 const m=d.metrics;
-$('summary').innerHTML=tile('Bankroll virtuelle',eur(d.balance[0]),eur(d.balance[1])+' réservés','good')+tile('ROI net',pct(m.roi),'Drawdown '+pct(m.dd))+tile('Décisions primaires',m.decisions,m.positions+' positions · '+m.resolved+' réglées¹')+tile('Prix frais · matchs',d.fresh+' / 48',d.coverage+' avec projections');
+$('summary').innerHTML=tile('Capital CONFIRMED',eur(d.balance[0]),eur(d.balance[1])+' réservés','good')+tile('ROI net',pct(m.roi),'Drawdown '+pct(m.dd))+tile('Décisions primaires',m.decisions,m.positions+' positions · '+m.resolved+' réglées¹')+tile('Prix frais · matchs',d.fresh+' / 48',d.coverage+' avec projections');
 function tick(){const lag=Math.floor((Date.now()-Date.parse(d.at))/60000);$('clock').className=lag>45||lag<0?'warn':'meta';$('clock').textContent=(lag>45?'Retard · ':lag<0?'Horloge · ':'Relevé · ')+date(d.at)}
 tick();setInterval(tick,60000);
 if(location.protocol==='https:')setTimeout(()=>location.reload(),300000);
@@ -68,13 +72,13 @@ function overview(){
   return '<article><div class="between"><h3>'+labels[k.market]+'</h3>'+pill(rows.length+' lignes')+'</div><div class="bar"><i style="width:'+100*k.games/48+'%"></i></div><small>'+k.games+'/48 matchs avec décision primaire · '+k.positions+' positions</small></article>';
  }).join('');
  const a=d.alerts.map(x=>'<p>'+esc(x)+'</p>').join('');
- return '<div class="grid"><section><div class="between"><h2>Capital virtuel</h2>'+pill('EUR','good')+'</div>'+chart()+'</section><section><h2>Qualité des prévisions</h2>'+entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece))+entry('CLV · '+m.clv_n+' clôtures',pct(m.clv))+'</section></div><h2>Marchés prioritaires</h2><div class="cards bottom">'+priorities+'</div><section><div class="between"><h3>Alertes techniques · '+d.alerts.length+'</h3><button data-tab="5">Voir les agents</button></div>'+(a?'<div class="strip">'+a+'</div>':'')+'<small>La couverture et la fraîcheur se rapportent au relevé affiché. Une mesure sans observations reste vide.</small></section>';
+ return '<div class="grid"><section><div class="between"><h2>Capital virtuel</h2>'+pill('EUR','good')+'</div>'+chart()+'</section><section><h2>Qualité des prévisions</h2>'+entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece))+entry('CLV · '+m.clv_n+' clôtures',pct(m.clv))+'</section></div><div class="between bottom"><h2>Marchés prioritaires</h2><div class="row"><button data-tab="8">Early Market</button><button data-tab="7">Intelligence</button></div></div><div class="cards bottom">'+priorities+'</div><section><div class="between"><h3>Alertes techniques · '+d.alerts.length+'</h3><button data-tab="5">Voir les agents</button></div>'+(a?'<div class="strip">'+a+'</div>':'')+'<small>La couverture et la fraîcheur se rapportent au relevé affiché. Une mesure sans observations reste vide.</small></section>';
 }
 function card(r){
  const isTeam=['moneyline','spread'].includes(r.market), side=isTeam?(r.positive?'Domicile':'Extérieur'):(r.positive?'Plus':'Moins');
  const line=r.market==='moneyline'?'':(r.market==='spread'&&!r.positive?-r.line:r.line);
  const price=r.market_p==null?null:r.positive?r.market_p:1-r.market_p;
- return '<article><div class="between"><b>'+game(r.gid)+'</b>'+pill(esc(r.action),r.action==='PAPER'?'good':'')+'</div><small>'+date(r.start)+'</small><h3 style="margin-top:10px">'+esc(r.player||labels[r.market])+'</h3><div>'+(r.player?labels[r.market]+' · ':'')+side+' '+line+'</div><div class="cells">'+cell(price==null?'Ridge':'Hybride',pct(r.p))+cell('Marché',pct(price))+cell('OUR FAIR',num(r.our_fair))+cell('Prix GP',num(r.price,3))+cell('EV nette',pct(r.ev))+cell('CLV',pct(r.close?.clv))+'</div><div class="entry"><span class="'+(r.reason==='STALE'?'warn':'meta')+'">'+reasons[r.reason]+'</span><br><small>Prix '+date(r.source)+'<br>Décision '+date(r.at)+'</small></div>'+(r.outcome?entry('Règlement',r.outcome.y===null?'Remboursé':r.action==='PAPER'?eur(r.outcome.profit):'PASS · évalué'):'')+'</article>';
+ return '<article><div class="between"><b>'+game(r.gid)+'</b>'+pill(esc(r.badge||r.action),r.action==='PAPER'?'good':'')+'</div><small>'+date(r.start)+'</small><h3 style="margin-top:10px">'+esc(r.player||labels[r.market])+'</h3><div>'+(r.player?labels[r.market]+' · ':'')+side+' '+line+'</div><div class="cells">'+cell(price==null?'Ridge':'Hybride',pct(r.p))+cell('Marché',pct(price))+cell('OUR FAIR',num(r.our_fair))+cell('Prix GP',num(r.price,3))+cell('EV nette',pct(r.ev))+cell('CLV',pct(r.close?.clv))+'</div><div class="entry"><span class="'+(r.reason==='STALE'?'warn':'meta')+'">'+esc(r.caption||reasons[r.reason])+'</span><br><small>Prix '+date(r.source)+'<br>Décision '+date(r.at)+'</small></div>'+(r.outcome?entry('Règlement',r.outcome.y===null?'Remboursé':r.action==='PAPER'?eur(r.outcome.profit):'PASS · évalué'):'')+(r.disclosure?'<p class="meta">'+esc(r.disclosure)+'</p>':'')+'</article>';
 }
 function list(tab){
  const rows=tab===1?d.rows:tab===2?d.history.filter(x=>x.action==='PAPER'):d.history;
@@ -102,8 +106,91 @@ function agents(){
 function books(){
  return '<p class="meta bottom">Polymarket · lecture seule. Profondeur au meilleur ask et coût moyen par part sur 10 pUSD, frais inclus. GP ne fournit pas de profondeur vérifiable.</p><div class="cards">'+(d.books.map(q=>'<article><h3>'+esc(q.question)+'</h3><p>'+esc(q.outcome)+'</p><div class="cells">'+cell('Ask',num(q.ask,3))+cell('Parts',num(q.ask_shares))+cell('Taux frais',pct(q.fee_rate))+cell('Coût net',num(q.net_at_10_pusd,4))+cell('Parts / 10',num(q.shares_at_10_pusd))+'</div><small>Carnet '+date(q.book_at_utc)+'<br>Lecture '+date(q.observed_at_utc)+'</small></article>').join('')||'<article>Aucun carnet NFL admissible au relevé.</article>')+'</div>';
 }
-const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets'];
+const intel=/*INTEL:START*/null/*INTEL:END*/;
+const topics={injury:'Blessure',roster:'Effectif',role:'Rôle',tactics:'Tactique',quote:'Déclaration'};
+const grades={confirmed:'Fait documenté',probable:'Information probable',opinion:'Opinion'};
+function link(url,label){
+ try{
+  const v=new URL(url);
+  if(v.protocol==='https:'&&!v.username&&!v.password)return '<a target="_blank" rel="noopener noreferrer" href="'+esc(v.href)+'">'+esc(label)+'</a>';
+ }catch{}
+ return esc(label);
+}
+function directory(g){
+ const accounts=Object.entries(intel.directory).map(([name,list])=>entry(esc(name),Object.entries(list).map(([n,h])=>link('https://x.com/'+h,n)).join(' · '))).join('');
+ const clubs=g?g.gid.split('_').slice(2):Object.keys(intel.clubs);
+ return '<details class="directory"><summary>Sources des clubs et annuaire X</summary><p class="meta">Consultation manuelle uniquement. Comptes suggérés à vérifier. Aucun message X collecté.</p>'+accounts+clubs.map(k=>{
+  const [name,site,team,reporter,user]=intel.clubs[k];
+  return entry(link('https://www.'+site+'.com/news/',name),link('https://x.com/'+team,'@'+team)+' · '+link('https://x.com/'+user,reporter));
+ }).join('')+'</details>';
+}
+function headline(r){
+ const tags=r.tags.map(k=>topics[k]).join(' · '), extra=(r.also||[]).map(x=>link(x.url,x.source)).concat((r.references||[]).map(url=>link(url,'Statistiques'))).join(' · ');
+ return '<div class="entry story"><div class="between">'+pill(grades[r.level],r.level==='confirmed'?'good':r.level==='probable'?'warn':'')+'<small>'+tags+'</small></div><p>'+esc(r.title)+'</p><p>'+link(r.url,r.source)+(r.author?' · '+esc(r.author):'')+(extra?' · '+extra:'')+'</p><small>'+(r.published?(r.kind==='depth'?'Tableau du ':'Publié le ')+date(r.published)+' · ':'')+'Observé le '+date(r.seen)+'</small></div>';
+}
+function intelligence(){
+ if(!intel || intel.head!==d.head)return '<section>Analyse contextuelle indisponible pour ce relevé. Les décisions restent consultables.</section>';
+ const checks=Object.entries(intel.checks);
+ return '<section><div class="between"><h2>INTELLIGENCE · NFL</h2>'+pill('HORS MODÈLE')+'</div><p class="meta">Revue du '+date(intel.at)+' · Sept prochains jours. Seule la publication d’une déclaration est attestée. Les variations d’utilisation et de rang ne garantissent pas la titularisation.</p><details><summary>État des sources · '+checks.filter(([,v])=>v.status==='ok').length+' / '+checks.length+' accessibles</summary>'+checks.map(([name,v])=>entry(esc(name)+' · '+date(v.at),v.status==='ok'?v.count+' éléments retenus':esc(v.status))).join('')+'<small>Les heures de publication absentes restent inconnues. Les signaux nflverse du registre sont affichés séparément des articles.</small></details></section><div class="tools"><select id="igame" aria-label="Rencontre"><option value="">Tous les matchs</option>'+intel.games.map(g=>'<option value="'+esc(g.gid)+'">'+game(g.gid)+'</option>').join('')+'</select><select id="ilevel" aria-label="Niveau de confirmation"><option value="">Tous les niveaux</option>'+Object.entries(grades).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select><select id="itopic" aria-label="Thème"><option value="">Tous les thèmes</option>'+Object.entries(topics).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select></div><div id="ibrief"></div>';
+}
+function intelControls(){
+ if(!$('igame'))return;
+ const initial=location.hash.slice(7);
+ if(location.hash.startsWith('#intel-')&&intel.games.some(g=>g.gid===initial))$('igame').value=initial;
+ function display(){
+  const chosen=$('igame').value,level=$('ilevel').value,topic=$('itopic').value;
+  const games=intel.games.filter(g=>!chosen||chosen===g.gid);
+  $('ibrief').innerHTML='<div class="grid briefs">'+(games.map(g=>{
+   const items=g.items.filter(r=>(!level||level===r.level)&&(!topic||r.tags.includes(topic)));
+   return '<article><div class="between"><h2>'+game(g.gid)+'</h2><small>'+date(g.start)+'</small></div><div class="cells">'+cell('Faits',g.counts.confirmed)+cell('Probables',g.counts.probable)+cell('Opinions',g.counts.opinion)+'</div><div class="recap"><strong>Résumé du match</strong>'+g.highlights.map(t=>'<p>'+esc(t)+'</p>').join('')+'<p class="meta">'+esc(g.warnings.join(' · '))+'</p></div>'+(items.length?items.slice(0,3).map(headline).join(''):'<p class="meta">Aucun élément pour cette sélection.</p>')+(items.length>3?'<details><summary>Voir les '+(items.length-3)+' autres éléments</summary>'+items.slice(3).map(headline).join('')+'</details>':'')+directory(g)+'</article>';
+  }).join('')||'<section>Aucune rencontre à venir dans cette fenêtre.</section>')+'</div>';
+ }
+ for(const key of ['igame','ilevel','itopic'])$(key).onchange=display;
+ display();
+}
+const early=/*EARLY:START*/null/*EARLY:END*/;
+const riskText={weather:'Météo inconnue',roster:'Effectifs incomplets',role:'Utilisation inconnue',unknown:'Flux blessures absent',injury:'Statut médical à vérifier',availability:'Inactifs à confirmer',benchmark:'Pinnacle indisponible',price:'Prix variable',model:'Avantage incertain'};
+function comparison(name,book){
+ const line=x=>'<div class="cells">'+cell('Positions',x.positions)+cell('ROI · n='+x.graded,pct(x.roi))+cell('CLV · n='+x.clv_n,pct(x.clv))+'</div><p class="meta">Scores · n='+x.n+' · Brier '+num(x.brier,3)+' · Log Loss '+num(x.loss,3)+' · ECE '+pct(x.ece)+' · Drawdown '+pct(x.dd)+'</p>';
+ return '<article><div class="between">'+pill(name,name.startsWith('EARLY')?'warn':'good')+'<b class="numeric">'+eur(book.balance[0])+'</b></div><p class="meta">'+eur(book.balance[1])+' réservés · '+book.total.decisions+' décisions</p>'+line(book.total)+'<details><summary>Par délai avant le coup d’envoi</summary>'+book.bands.map(b=>'<div class="entry"><b>'+b.label+'</b>'+line(b)+'</div>').join('')+'</details></article>';
+}
+function earlyMarket(){
+ if(!early||early.head!==d.head)return '<section>EARLY indisponible sur ce cycle. Le portefeuille CONFIRMED reste indépendant.</section>';
+ const games=[...new Set(early.prices.map(r=>r.gid))].sort();
+ const n=early.rows.filter(r=>r.action==='WATCH').length;
+ return '<section><div class="between"><h2>EARLY MARKET</h2>'+pill('AVANT H−24 H','warn')+'</div><p>Deux portefeuilles virtuels distincts. Aucune mise pour les veilles.</p><p class="meta">'+(early.activated?'Suivi prospectif depuis le '+date(early.activated):'Historique des prix uniquement')+' · '+early.matched+' contrats communs à ligne identique. Les scores incluent les PASS. Les rendements concernent les positions réglées hors remboursements.</p></section><div class="grid">'+comparison('EARLY PAPER',early.early)+comparison('CONFIRMED PAPER',early.confirmed)+'</div><section>'+entry('Marchés suivis · déjà frais · avec paire',early.prices.length+' · '+early.fresh+' · '+early.pairs)+entry('Changements de ligne ou de prix',early.moves)+entry('EARLY WATCH enregistrés',n)+'<small>Les compteurs de prix sont cumulés depuis le premier relevé. Les prix périmés sont exclus des décisions. L’heure d’ouverture réelle est inconnue. Les prix affichés sont historiques.</small>'+(early.suspended.length?'<div class="strip">Suspension · '+early.suspended.map(game).join(', ')+'</div>':'')+'</section><div class="tools"><select id="emode" aria-label="Registre EARLY"><option value="">Tous les signaux</option><option value="WATCH">EARLY WATCH</option><option value="PAPER">EARLY PAPER</option><option value="PASS">PASS</option><option value="prices">Premiers prix et variations</option></select><select id="egame" aria-label="Rencontre"><option value="">Tous les matchs</option>'+games.map(g=>'<option value="'+esc(g)+'">'+game(g)+'</option>').join('')+'</select><select id="ekind" aria-label="Marché"><option value="">Tous les marchés</option>'+Object.entries(labels).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')+'</select><input id="esearch" placeholder="Joueur" aria-label="Joueur"></div><div id="ecount" class="meta bottom"></div><div class="cards" id="elist"></div><button id="enext">Afficher la suite</button>';
+}
+function earlyControls(){
+ if(!$('emode'))return;
+ const initial=location.hash.slice(7);
+ if(location.hash.startsWith('#early-')&&early.prices.some(r=>r.gid===initial))$('egame').value=initial;
+ if(!early.rows.length)$('emode').value='prices';
+ function quote(r){
+  const team=r.market==='moneyline'||r.market==='spread';
+  const describe=(title,q)=>'<div class="entry"><div class="between"><strong>'+title+'</strong><small>'+date(q.source)+'</small></div><p>'+ (r.market==='moneyline'?'':(team?'Handicap domicile ':'Ligne ')+esc(q.line)+' · ')+(team?'Domicile / extérieur':'Plus / moins')+'</p><b class="numeric">'+num(q.yes,4)+' / '+num(q.no,4)+'</b>'+(q.delayed?' '+pill('PÉRIMÉ À RÉCEPTION','warn'):q.market_p==null?' '+pill('NON ADMISSIBLE','warn'):'')+'</div>';
+  return '<article><div class="between"><b>'+game(r.gid)+'</b><small>'+labels[r.market]+'</small></div><p>'+esc(r.first.player)+'</p>'+describe('Premier relevé',r.first)+(r.paired&&r.first.source!==r.paired.source?describe('Première paire fraîche',r.paired):'')+(r.latest&&r.latest.source!==r.first.source&&r.latest.source!==r.paired?.source?describe('Dernier relevé frais',r.latest):'')+'</article>';
+ }
+ function signal(r){
+  const lead=(Date.parse(r.start)-Date.parse(r.at))/3600000;
+  const label=r.suspended?'SUSPENDU':r.action==='WATCH'?(r.locked?'Veille suivie d’une décision':'Veille sans mise'):reasons[r.reason];
+  const risk=r.risks.map(k=>riskText[k]).join(' · ');
+  return card({...r,badge:'EARLY '+r.action,caption:label+' · H−'+num(lead,1)+' h',disclosure:risk});
+ }
+ let limit=24;
+ function display(){
+  const mode=$('emode').value,g=$('egame').value,k=$('ekind').value,q=$('esearch').value.toLowerCase(),prices=mode==='prices';
+  const rows=(prices?early.prices:early.rows).filter(r=>(prices||!mode||r.action===mode)&&(!g||r.gid===g)&&(!k||r.market===k)&&(!q||(prices?r.first.player:r.player).toLowerCase().includes(q)));
+  $('ecount').textContent=rows.length+' résultats · '+(prices?'GP · marchés et joueurs':'Signaux figés au moment du relevé');
+  $('elist').innerHTML=rows.slice(0,limit).map(prices?quote:signal).join('')||'<section>Aucune observation pour cette sélection.</section>';
+  $('enext').hidden=rows.length<=limit;
+ }
+ for(const id of ['emode','egame','ekind','esearch'])$(id).oninput=()=>{limit=24;display()};
+ $('enext').onclick=()=>{limit+=24;display()};display();
+}
+const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets','INTELLIGENCE','EARLY MARKET'];
 $('nav').innerHTML=pages.map((name,i)=>'<button data-tab="'+i+'">'+name+'</button>').join('');
-function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books][i]()}
-document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn)show(Number(btn.dataset.tab))});show(0);
+function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books,intelligence,earlyMarket][i]();$('summary').hidden=i>=7;$('summary').style.display=i>=7?'none':'';if(i===7)intelControls();if(i===8)earlyControls();document.querySelector('nav button.active').scrollIntoView({block:'nearest',inline:'nearest'})}
+document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn){const i=Number(btn.dataset.tab);history.replaceState(null,'',i===8?'#early':i===7?'#intel':location.pathname+location.search);show(i)}});
+function openRoute(){show(location.hash.startsWith('#intel')?7:location.hash.startsWith('#early')?8:0)}
+window.addEventListener('hashchange',openRoute);openRoute();
 </script></body></html>

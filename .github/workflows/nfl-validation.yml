@@ -27,6 +27,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.github/workflows/
             /astra/
             /live/
             /operations/

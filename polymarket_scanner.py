@@ -36,8 +36,11 @@ def public_json(request, timeout):
         except urllib.error.HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
-            delay = number((error.headers or {}).get("Retry-After"))
-            time.sleep(min(max(delay, 1), 15) if delay is not None else 2 ** attempt)
+            retry = (error.headers or {}).get("Retry-After")
+            delay = number(retry)
+            if retry is not None and (delay is None or delay > 15):
+                raise
+            time.sleep(max(delay, 1) if delay is not None else 2 ** attempt)
         except (TimeoutError, ConnectionError, urllib.error.URLError):
             if attempt == 2:
                 raise
@@ -309,6 +312,25 @@ def report(rows, diagnostics, now):
     return "\n".join(lines)
 
 
+def non_quoted(events, catalog, observed):
+    """Retain provider evidence. Missing books do not imply a closed contract."""
+    active = {(e["slug"], str(m["id"])) for e, m, _, _ in catalog}
+    for event in events:
+        for market in event.get("markets") or []:
+            if not market.get("id") or (event["slug"], str(market["id"])) in active:
+                continue
+            if market.get("closed") is True:
+                state = "CLOSED"
+            elif market.get("active") is False or market.get("acceptingOrders") is False:
+                state = "UNAVAILABLE"
+            else:
+                state = "NOT_COLLECTED"
+            yield dict(league="nfl", event=event["slug"], match=event["title"],
+                       kickoff_utc=event["startTime"], status=state, market_id=market["id"],
+                       market_type=market.get("sportsMarketType"), question=market.get("question"),
+                       provider_line=market.get("line"), observed_at_utc=observed)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
@@ -325,14 +347,8 @@ def main():
         try:
             events = discover(league, series[sport], now, args.days)
             captured = utcnow().isoformat()
-            for e in events:
-                for m in e.get("markets") or []:
-                    if m.get("closed") is True and m.get("id"):
-                        rows.append(dict(league="nfl",event=e["slug"],match=e["title"],
-                            kickoff_utc=e["startTime"],status="CLOSED",market_id=m["id"],
-                            market_type=m.get("sportsMarketType"),question=m.get("question"),
-                            provider_line=m.get("line"),observed_at_utc=captured))
             catalog = list(contracts(events))
+            rows.extend(non_quoted(events, catalog, captured))
             books, errors = read_books(catalog)
             league_rows = list(analyze(league, catalog, books))
         except (OSError, ValueError, KeyError) as error:

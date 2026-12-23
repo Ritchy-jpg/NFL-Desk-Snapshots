@@ -32,6 +32,8 @@ def status(row, at):
     state = row["status_at_capture"]
     if state in ("NOT_COLLECTED", "CLOSED", "ABSENT"):
         return state
+    if state == "INVALID":
+        return state
     if row.get("kickoff") and at >= stamp(row["kickoff"]):
         return "ENDED_PREGAME"
     if not row.get("observed_at") or stamp(row["observed_at"]) > at:
@@ -61,7 +63,11 @@ def gp_rows(entries, at):
         reason = "OPEN"
         try:
             k, value, positive = normalize(r)
-            if k != kind:
+            if (
+                k != kind
+                or "prolong"
+                not in (r.get("market_name") or r.get("market") or "").lower()
+            ):
                 raise ValueError()
             side = (
                 ("home" if positive else "away")
@@ -100,6 +106,7 @@ def gp_rows(entries, at):
             kickoff=start,
             player=player,
             market=kind or r.get("market"),
+            provider_market=r.get("market") or r.get("market_name"),
             market_id=r.get("child_market_id") or r.get("market_id"),
             selection_id=r["odd_id"],
             line=line,
@@ -122,7 +129,7 @@ def poly_rows(entries, at):
         label = r.get("question") or ""
         player = None
         match = re.fullmatch(
-            r"(.{2,70}): (?:Passing|Rushing|Receiving|Receptions|Anytime|[0-9]+\+ Touchdowns|Interceptions|Completions).*",
+            r"(.{2,70}): (?:Passing|Rushing|Receiving|Receptions|Longest Reception|Anytime|[0-9]+\+ Touchdowns|Interceptions|Completions).*",
             label,
         )
         if match and " vs. " not in match[1]:
@@ -134,8 +141,8 @@ def poly_rows(entries, at):
         ts = r.get("observed_at_utc") or None
         book = r.get("book_at_utc") or None
         expires = None
-        if r.get("status") == "CLOSED":
-            state = "CLOSED"
+        if r.get("status") in ("CLOSED", "UNAVAILABLE"):
+            state = r["status"]
         elif not ts or not book:
             state = "NOT_COLLECTED"
         else:
@@ -155,7 +162,9 @@ def poly_rows(entries, at):
             market_id=r.get("market_id"),
             selection_id=r.get("asset_id") or None,
             line=number(r.get("provider_line")),
-            line_basis="provider",
+            line_basis="provider (see selection)"
+            if "spread" in (r.get("market_type") or "")
+            else "provider",
             side=r.get("outcome") or None,
             selection=label,
             observed_at=ts,
@@ -199,7 +208,10 @@ def export(root, folder, timing):
     at = stamp(event["at"])
     gp, books = evidence(root, event)
     diag = folder / "diagnostics.json"
-    poly_meta = json.loads(diag.read_bytes())["leagues"]["nfl"] if diag.exists() else {}
+    try:
+        poly_meta = json.loads(diag.read_bytes())["leagues"]["nfl"]
+    except (OSError, ValueError, TypeError, KeyError):
+        poly_meta = {}
     records = {"gp": gp_rows(gp, at), "poly": poly_rows(books, at)}
     dest = root / "markets"
     dest.mkdir(exist_ok=True)
@@ -298,6 +310,11 @@ def lookup(index, source, event, market, at, read):
     checked = meta.get("checked_at")
     age = (at - stamp(checked)).total_seconds() if checked else -1
     missing = "NOT_COLLECTED"
-    if meta["coverage"] == "COMPLETE" and age >= 0 and at >= stamp(index["as_of"]):
+    if (
+        event in meta["matches"]
+        and meta["coverage"] == "COMPLETE"
+        and age >= 0
+        and at >= stamp(index["as_of"])
+    ):
         missing = "ABSENT" if age <= index["limits"][source] else "STALE"
     return [dict(source=source, match_id=event, market=market, status=missing)]

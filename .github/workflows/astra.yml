@@ -55,7 +55,16 @@ jobs:
         id: cycle
         env:
           CRON_PATTERN: ${{ github.event.schedule }}
-        run: python -m operations.cycle
+        run: |
+          python -m operations.cycle
+          if test -f .astra/live/market-index.json; then
+            python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          i = json.loads(pathlib.Path(".astra/live/market-index.json").read_bytes())
+          if i["sequence"] % 4 == 0:
+              print("rescue=true")
+          PY
+          fi
       - name: Record early prices and independent paper decisions
         id: early
         continue-on-error: true
@@ -68,7 +77,7 @@ jobs:
         run: timeout 55 python -m intel --online
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.rescue == 'true'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

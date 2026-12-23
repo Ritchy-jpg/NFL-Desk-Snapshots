@@ -13,7 +13,9 @@ Les modules s’exécutent à chaque cycle de LIVE après écriture du journal p
 
 Après validation des PR, choisir **GitHub Actions** comme source dans [Settings → Pages](https://github.com/Ritchy-jpg/NFL-Desk-Snapshots/settings/pages). La prochaine exécution sur main publie le [tableau mobile](https://ritchy-jpg.github.io/NFL-Desk-Snapshots/) puis contrôle les octets reçus contre l’empreinte du fichier. Seul le fichier autonome index.html est déployé. Une PR produit une capture de contrôle dans l’artefact `astra-live-review`. La variable facultative `ASTRA_PAGES=false` suspend la publication. La collecte et la conservation des données restent indépendantes de Pages.
 
-Les nouvelles publications GP et Pinnacle sur main déclenchent un cycle. Le scanner existant est également programmé aux minutes 17 et 47. Les retards réels de GitHub Actions sont mesurés. Au-delà de 45 minutes le dashboard signale le retard. Le contrôle horaire du dépôt compagnon surveille la dernière écriture et gère le bulletin privé. Aucun transfert manuel.
+Les publications du manifeste GP sur main déclenchent une capture Polymarket NFL et un traitement LIVE sur le même runner. Un contrôle de secours aux minutes 19 et 49 UTC évite les cycles redondants si un relevé a moins de 20 minutes. GitHub peut retarder ou omettre des déclenchements. Au-delà de 45 minutes le dashboard signale le retard. Le contrôle horaire du dépôt compagnon surveille la dernière écriture et gère le bulletin privé.
+
+**[Incident, contrôles et lecture des marchés NFL](reports/stabilisation.md)** · Après déploiement, ouvrir [l’index des prix](https://raw.githubusercontent.com/Ritchy-jpg/NFL-Desk-Snapshots/astra-live/market-index.json) ou lancer `python -m operations.read`. L'âge du dernier cycle et les dates limites de chaque prix sont distincts.
 
 ## Vérification de V3
 

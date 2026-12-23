@@ -47,6 +47,8 @@ jobs:
             /output/gp_native_nfl_latest.csv
             /output/pinnacle_nfl_board.csv
             /output/pinnacle_nfl_metadata.json
+      - name: Check frozen V2 and prospective rules before processing
+        run: sha256sum --check operations/frozen.sha256
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'

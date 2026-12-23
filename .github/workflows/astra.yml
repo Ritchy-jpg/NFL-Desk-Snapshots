@@ -2,8 +2,7 @@ name: ASTRA NFL LIVE
 on:
   # Best effort in UTC. No second scheduled scanner or dependent runner.
   schedule:
-    - cron: '13,43 * * * *'
-    - cron: '28,58 16-23 * * 0,4,6'
+    - cron: '19,49 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -42,6 +41,7 @@ jobs:
             /early/
             /tests/
             /*.py
+            /output/nfl_gp_coverage.json
             /output/gp_nfl_manifest.json
             /output/gp_main_nfl_latest.csv
             /output/gp_native_nfl_latest.csv
@@ -52,23 +52,19 @@ jobs:
           python-version: '3.11'
       - run: bash live/persist.sh restore
       - name: Capture current NFL prices and run frozen inference immediately
+        id: cycle
         env:
           CRON_PATTERN: ${{ github.event.schedule }}
-        run: |
-          if test "$GITHUB_EVENT_NAME" = push; then
-            python -m operations.cycle --push
-          else
-            python -m operations.cycle
-          fi
+        run: python -m operations.cycle
       - name: Record early prices and independent paper decisions
         id: early
         continue-on-error: true
-        if: vars.ASTRA_EARLY != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_EARLY != 'false'
         run: timeout 90 python -m early
       - name: Append optional pregame intelligence after the V2 decision
         continue-on-error: true
         id: intel
-        if: vars.ASTRA_INTEL != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_INTEL != 'false'
         run: timeout 55 python -m intel --online
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
@@ -78,17 +74,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: timeout 60 python -c "from pathlib import Path; from astra.backfill import main; main(Path('.astra/live'))"
       - name: Check linked NFL exports before publication
+        if: steps.cycle.outputs.duplicate != 'true'
         run: python -m operations.verify
       - name: Append history to astra-live
+        if: steps.cycle.outputs.duplicate != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash live/persist.sh publish
       - uses: actions/upload-artifact@v6
+        if: steps.cycle.outputs.duplicate != 'true'
         with:
           name: astra-live
           path: .astra/live/site/index.html
           retention-days: 1
       - name: Validate the public bundle
+        if: steps.cycle.outputs.duplicate != 'true'
         id: bundle
         run: |
           test "$(find .astra/live/site -mindepth 1 | wc -l)" = 1
@@ -104,12 +104,21 @@ jobs:
           PY
       - uses: actions/upload-pages-artifact@v3
         id: site
-        if: vars.ASTRA_PAGES != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_PAGES != 'false'
         with:
           path: .astra/live/site
       - name: Surface optional collector failures after building the main bundle
         if: steps.early.outcome == 'failure' || steps.intel.outcome == 'failure'
         run: echo "::warning::Optional EARLY or INTEL update failed. Check source coverage."
+      - name: Report an unusable GP push or missing Polymarket books after safeguarding evidence
+        if: steps.cycle.outputs.duplicate != 'true'
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          i = json.loads(pathlib.Path(".astra/live/market-index.json").read_bytes())
+          if not i["source"]["poly"]["fresh"] or (os.getenv("GITHUB_EVENT_NAME") == "push" and not i["source"]["gp"]["fresh"]):
+              raise SystemExit("Required fresh prices missing. See the archived coverage.")
+          PY
       - name: Signal rescue failures after publication
         if: steps.rescue.outcome == 'failure'
         run: exit 1

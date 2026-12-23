@@ -34,6 +34,10 @@ jobs:
             /early/
             /tests/
             /*.py
+            /output/nfl_gp_coverage.json
+            /output/gp_nfl_manifest.json
+            /output/gp_main_nfl_latest.csv
+            /output/gp_native_nfl_latest.csv
             /output/pinnacle_nfl_metadata.json
             /output/pinnacle_nfl_board.csv
       - uses: actions/setup-python@v6
@@ -52,6 +56,15 @@ jobs:
             python -m live --verify
             python -m early --verify
             python -m operations.verify --sequence "$n"
+            python - <<'PY'
+          import json, pathlib
+          i = json.loads(pathlib.Path(".astra/live/market-index.json").read_bytes())
+          assert i["source"]["poly"]["fresh"] > 0
+          assert i["timing"]["gp"]["status"] == "ok" and i["source"]["gp"]["matches"]
+          if not i["source"]["gp"]["fresh"]:
+              assert i["source"]["gp"]["counts"].get("STALE",0) > 0
+              print("::notice::GP archived prices rejected as stale. No live GP assertion on this PR.")
+          PY
             if test "$n" = 1; then sleep 30; fi
           done
       - name: Attach isolated read-only review

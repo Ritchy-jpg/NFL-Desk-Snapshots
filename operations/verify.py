@@ -7,9 +7,11 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from early.journal import restore_early
+from live.engine import account
 from live.inference import frozen
 from live.sources import stamp
-from live.store import restore
+from live.store import encode, restore
 
 from .markets import LIMITS, status
 
@@ -73,9 +75,50 @@ def check(root, sequence=None):
     return index
 
 
+def wallet(book):
+    bank, reserved = account(book)
+    rows = [r for r in book["primary"].values() if r["action"] == "PAPER"]
+    for row in rows:
+        at = stamp(row["at"])
+        if not (
+            0 <= (at - stamp(row["source"])).total_seconds() <= 300
+            and at < stamp(row["start"])
+        ):
+            raise ValueError("unverified entry time")
+    if not 0 <= reserved <= bank:
+        raise ValueError("invalid exposure")
+    return dict(
+        bank=bank, reserved=reserved, positions=len(rows), settled=len(book["settled"])
+    )
+
+
+def finalize(root, sequence=None):
+    index = check(root, sequence)
+    digest = frozen()[1]
+    state = restore(root, digest)
+    live = json.loads((root / "live-status.json").read_bytes())
+    confirmed = wallet(state)
+    if live["head"] != index["head"] or any(live[k] != v for k, v in confirmed.items()):
+        raise ValueError("confirmed wallet mismatch")
+    early = (
+        restore_early(root, digest) if (root / "early-state.json").is_file() else None
+    )
+    separate = None
+    if early and early["live"] == index["head"]:
+        separate = wallet(early)
+        if sequence and early["sequence"] != sequence:
+            raise ValueError("missing EARLY observations")
+    elif sequence:
+        raise ValueError("missing EARLY journal")
+    index["paper"] = dict(confirmed=confirmed, early=separate)
+    if index.get("gap_seconds", 0) and index["gap_seconds"] > 2700:
+        print("::warning::More than 45 minutes between LIVE decisions.")
+    (root / "market-index.json").write_bytes(encode(index))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path(".astra/live"))
     parser.add_argument("--sequence", type=int)
     args = parser.parse_args()
-    check(args.root, args.sequence)
+    finalize(args.root, args.sequence)

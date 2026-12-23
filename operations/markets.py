@@ -155,6 +155,7 @@ def poly_rows(entries, at):
             market_id=r.get("market_id"),
             selection_id=r.get("asset_id") or None,
             line=number(r.get("provider_line")),
+            line_basis="provider",
             side=r.get("outcome") or None,
             selection=label,
             observed_at=ts,
@@ -197,12 +198,6 @@ def export(root, folder, timing):
     event = content(root, "events", s["head"])
     at = stamp(event["at"])
     gp, books = evidence(root, event)
-    manifest = folder / "gp_nfl_manifest.json"
-    gp_meta = (
-        json.loads(manifest.read_bytes()).get("coverage", {})
-        if manifest.exists() and "gp_nfl_manifest.json" in event["sources"]
-        else {}
-    )
     diag = folder / "diagnostics.json"
     poly_meta = json.loads(diag.read_bytes())["leagues"]["nfl"] if diag.exists() else {}
     records = {"gp": gp_rows(gp, at), "poly": poly_rows(books, at)}
@@ -214,6 +209,9 @@ def export(root, folder, timing):
         head=s["head"],
         sequence=s["sequence"],
         as_of=s["last"],
+        gap_seconds=(at - stamp(s["timeline"][1]["at"])).total_seconds()
+        if len(s["timeline"]) > 1
+        else None,
         timing=timing,
         limits=LIMITS,
         reference="poly",
@@ -229,7 +227,7 @@ def export(root, folder, timing):
             events[key].append(row)
             counts[row["status_at_capture"]] += 1
         complete = (
-            gp_meta.get("complete") is True
+            timing["gp"].get("complete") is True
             if source == "gp"
             else bool(poly_meta and not poly_meta.get("errors"))
         )
@@ -242,7 +240,11 @@ def export(root, folder, timing):
             else "NOT_COLLECTED"
         )
         meta = dict(
-            coverage=coverage, fresh=counts["OPEN"], counts=dict(counts), matches={}
+            coverage=coverage,
+            fresh=counts["OPEN"],
+            counts=dict(counts),
+            matches={},
+            checked_at=timing[source].get("oldest" if source == "gp" else "started"),
         )
         for key, values in sorted(events.items()):
             # Split large games so GitHub's contents API can return the JSON inline.
@@ -276,21 +278,26 @@ def lookup(index, source, event, market, at, read):
     meta = index["source"][source]
     rows = []
     for page in meta["matches"].get(event, {}).get("pages", []):
+        if not re.fullmatch(r"markets/[a-z0-9-]+\.json", page["path"]):
+            raise ValueError("unexpected page")
         raw = read(page["path"])
         if hashlib.sha256(raw).hexdigest() != page["sha256"]:
             raise ValueError("changed page, reload index")
         doc = json.loads(raw)
-        if doc["head"] != index["head"]:
+        if doc["head"] != index["head"] or any(
+            r["source"] != source or r["match_id"] != event for r in doc["rows"]
+        ):
             raise ValueError("mixed cycles")
         rows.extend(
             dict(r, status=status(r, at))
             for r in doc["rows"]
-            if market in (r["market"], r["market_id"])
+            if market in (r["market"], r["market_id"], "*")
         )
     if rows:
         return rows
-    age = (at - stamp(index["as_of"])).total_seconds()
+    checked = meta.get("checked_at")
+    age = (at - stamp(checked)).total_seconds() if checked else -1
     missing = "NOT_COLLECTED"
-    if meta["coverage"] == "COMPLETE" and age >= 0:
+    if meta["coverage"] == "COMPLETE" and age >= 0 and at >= stamp(index["as_of"]):
         missing = "ABSENT" if age <= index["limits"][source] else "STALE"
     return [dict(source=source, match_id=event, market=market, status=missing)]

@@ -37,6 +37,10 @@ case "$1" in
   parents=()
   if test -f parent; then parents=(-p "$(cat parent)"); fi
   git add -- checkpoint.json live-status.json
+  if test -f market-index.json; then
+    git add -- market-index.json
+    if test -d markets; then find markets -type f -name '*.json' -print0 | xargs -0 -r git add --; fi
+  fi
   for f in intel-cache.json intel-brief.json early-state.json early-brief.json; do if test -f "$f"; then git add -- "$f"; fi; done
   for f in rescued.json rescue_failures.json; do if test -f "$f"; then git add -- "$f"; fi; done
   find history -type f -name '*.gz' -print0 | xargs -0 -r git add --

@@ -1,4 +1,4 @@
-"""Archive public pregame Polymarket books for NFL and NCAA."""
+"""Archive public pregame Polymarket books for NFL only."""
 import argparse
 import csv
 import json
@@ -14,8 +14,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-LEAGUES = {"nfl": "nfl", "ncaa": "cfb"}
-GAME_SLUG = re.compile(r"(?:nfl|cfb)-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2}")
+LEAGUES = {"nfl": "nfl"}
+GAME_SLUG = re.compile(r"nfl-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2}")
 PARIS = ZoneInfo("Europe/Paris")
 MAX_BOOK_AGE = timedelta(minutes=2)
 MAX_PAIR_SKEW = timedelta(seconds=30)
@@ -36,8 +36,11 @@ def public_json(request, timeout):
         except urllib.error.HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
-            delay = number((error.headers or {}).get("Retry-After"))
-            time.sleep(min(max(delay, 1), 15) if delay is not None else 2 ** attempt)
+            retry = (error.headers or {}).get("Retry-After")
+            delay = number(retry)
+            if retry is not None and (delay is None or delay > 15):
+                raise
+            time.sleep(max(delay, 1) if delay is not None else 2 ** attempt)
         except (TimeoutError, ConnectionError, urllib.error.URLError):
             if attempt == 2:
                 raise
@@ -93,6 +96,8 @@ def fee_rate(market):
 
 
 def discover(league, series, now, days):
+    if league != "nfl":
+        raise ValueError("NFL only")
     params = {"series_id": series, "closed": "false", "limit": 50,
               "start_time_min": now.isoformat(),
               "start_time_max": (now + timedelta(days=days)).isoformat()}
@@ -286,7 +291,7 @@ def read_books(catalog):
 
 
 def report(rows, diagnostics, now):
-    lines = ["# Polymarket NFL et NCAA", "",
+    lines = ["# Polymarket NFL", "",
              f"{now.astimezone(PARIS):%d/%m/%Y %H:%M %Z} · Pré-match · Lecture seule", "",
              "Les coûts nets utilisent un budget de référence de 10 pUSD par issue.", ""]
     for league, counts in diagnostics.items():
@@ -307,6 +312,25 @@ def report(rows, diagnostics, now):
     return "\n".join(lines)
 
 
+def non_quoted(events, catalog, observed):
+    """Retain provider evidence. Missing books do not imply a closed contract."""
+    active = {(e["slug"], str(m["id"])) for e, m, _, _ in catalog}
+    for event in events:
+        for market in event.get("markets") or []:
+            if not market.get("id") or (event["slug"], str(market["id"])) in active:
+                continue
+            if market.get("closed") is True:
+                state = "CLOSED"
+            elif market.get("active") is False or market.get("acceptingOrders") is False:
+                state = "UNAVAILABLE"
+            else:
+                state = "NOT_COLLECTED"
+            yield dict(league="nfl", event=event["slug"], match=event["title"],
+                       kickoff_utc=event["startTime"], status=state, market_id=market["id"],
+                       market_type=market.get("sportsMarketType"), question=market.get("question"),
+                       provider_line=market.get("line"), observed_at_utc=observed)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
@@ -319,12 +343,12 @@ def main():
     series = {entry["sport"]: entry["series"] for entry in sports if entry.get("series")}
     rows, diagnostics = [], {}
     for league, sport in LEAGUES.items():
-        if args.nfl_only and league != "nfl":
-            continue
         events, catalog = [], []
         try:
             events = discover(league, series[sport], now, args.days)
+            captured = utcnow().isoformat()
             catalog = list(contracts(events))
+            rows.extend(non_quoted(events, catalog, captured))
             books, errors = read_books(catalog)
             league_rows = list(analyze(league, catalog, books))
         except (OSError, ValueError, KeyError) as error:
@@ -333,6 +357,7 @@ def main():
         if events and not statuses["OK"]:
             errors.append("Matchs détectés, sans coût net vérifié.")
         diagnostics[league] = {
+            "event_ids": [e["slug"] for e in events],
             "games": len(events), "markets": len(catalog),
             "games_with_quotes": len({r["event"] for r in league_rows if r["status"] == "OK"}),
             "quoted_outcomes": statuses["OK"],

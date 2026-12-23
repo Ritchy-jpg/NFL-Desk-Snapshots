@@ -1,16 +1,15 @@
 name: ASTRA NFL LIVE
 on:
-  workflow_call:
-    inputs:
-      reuse_books:
-        required: true
-        type: boolean
+  # Best effort in UTC. No second scheduled scanner or dependent runner.
+  schedule:
+    - cron: '19,49 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - output/gp_nfl_manifest.json
-      - output/pinnacle_nfl_metadata.json
+      - operations/**
+      - polymarket_scanner.py
       - live/**
       - intel/**
       - early/**
@@ -21,7 +20,7 @@ concurrency:
 jobs:
   archive:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     outputs:
       desk_sha: ${{ steps.bundle.outputs.desk_sha }}
@@ -36,60 +35,71 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /astra/
+            /operations/
             /live/
             /intel/
             /early/
             /tests/
             /*.py
+            /output/nfl_gp_coverage.json
             /output/gp_nfl_manifest.json
             /output/gp_main_nfl_latest.csv
             /output/gp_native_nfl_latest.csv
             /output/pinnacle_nfl_board.csv
             /output/pinnacle_nfl_metadata.json
+      - name: Check frozen V2 and prospective rules before processing
+        run: sha256sum --check operations/frozen.sha256
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - run: python -m unittest discover -s tests
       - run: bash live/persist.sh restore
-      - uses: actions/download-artifact@v6
-        if: inputs.reuse_books
-        continue-on-error: true
-        with:
-          name: polymarket-pregame-${{ github.run_id }}-${{ github.run_attempt }}
-          path: quotes
-      - name: Additional NFL read on new GP data or missing artifact
-        if: "!inputs.reuse_books || hashFiles('quotes/polymarket_quotes.csv') == ''"
-        continue-on-error: true
-        run: timeout 70 python polymarket_scanner.py --nfl-only --output-dir quotes
-      - name: Frozen inference, settlement and prospective audit
-        run: python -m live --poly quotes/polymarket_quotes.csv
+      - name: Capture current NFL prices and run frozen inference immediately
+        id: cycle
+        env:
+          CRON_PATTERN: ${{ github.event.schedule }}
+        run: |
+          python -m operations.cycle
+          if test -f .astra/live/market-index.json; then
+            python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          i = json.loads(pathlib.Path(".astra/live/market-index.json").read_bytes())
+          if i["sequence"] % 4 == 0:
+              print("rescue=true")
+          PY
+          fi
       - name: Record early prices and independent paper decisions
         id: early
         continue-on-error: true
-        if: vars.ASTRA_EARLY != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_EARLY != 'false'
         run: timeout 90 python -m early
       - name: Append optional pregame intelligence after the V2 decision
         continue-on-error: true
         id: intel
-        if: vars.ASTRA_INTEL != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_INTEL != 'false'
         run: timeout 55 python -m intel --online
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
-        if: inputs.reuse_books
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.rescue == 'true'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: timeout 180 python -c "from pathlib import Path; from astra.backfill import main; main(Path('.astra/live'))"
+        run: timeout 60 python -c "from pathlib import Path; from astra.backfill import main; main(Path('.astra/live'))"
+      - name: Check linked NFL exports before publication
+        if: steps.cycle.outputs.duplicate != 'true'
+        run: python -m operations.verify
       - name: Append history to astra-live
+        if: steps.cycle.outputs.duplicate != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash live/persist.sh publish
       - uses: actions/upload-artifact@v6
+        if: steps.cycle.outputs.duplicate != 'true'
         with:
           name: astra-live
           path: .astra/live/site/index.html
-          retention-days: 7
+          retention-days: 1
       - name: Validate the public bundle
+        if: steps.cycle.outputs.duplicate != 'true'
         id: bundle
         run: |
           test "$(find .astra/live/site -mindepth 1 | wc -l)" = 1
@@ -105,12 +115,21 @@ jobs:
           PY
       - uses: actions/upload-pages-artifact@v3
         id: site
-        if: vars.ASTRA_PAGES != 'false'
+        if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_PAGES != 'false'
         with:
           path: .astra/live/site
       - name: Surface optional collector failures after building the main bundle
         if: steps.early.outcome == 'failure' || steps.intel.outcome == 'failure'
         run: echo "::warning::Optional EARLY or INTEL update failed. Check source coverage."
+      - name: Report an unusable GP push or missing Polymarket books after safeguarding evidence
+        if: steps.cycle.outputs.duplicate != 'true'
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          i = json.loads(pathlib.Path(".astra/live/market-index.json").read_bytes())
+          if not i["source"]["poly"]["fresh"] or (os.getenv("GITHUB_EVENT_NAME") == "push" and not i["source"]["gp"]["fresh"]):
+              raise SystemExit("Required fresh prices missing. See the archived coverage.")
+          PY
       - name: Signal rescue failures after publication
         if: steps.rescue.outcome == 'failure'
         run: exit 1

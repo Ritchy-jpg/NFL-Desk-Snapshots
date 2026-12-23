@@ -1,0 +1,66 @@
+name: NFL collection validation
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/nfl-validation.yml'
+      - '.github/workflows/astra.yml'
+      - 'operations/**'
+      - 'astra/**'
+      - 'live/**'
+      - 'intel/**'
+      - 'early/**'
+      - 'tests/**'
+      - 'polymarket_scanner.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: nfl-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /astra/
+            /live/
+            /operations/
+            /intel/
+            /early/
+            /tests/
+            /*.py
+            /output/pinnacle_nfl_metadata.json
+            /output/pinnacle_nfl_board.csv
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests
+      - name: Exercise two independent captures in a disposable journal
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python -m operations.cycle
+            sha256sum .astra/live/{checkpoint,live-status}.json > "$RUNNER_TEMP/ledger.sha"
+            python -m early
+            python -m intel
+            sha256sum --check "$RUNNER_TEMP/ledger.sha"
+            python -m live --verify
+            python -m early --verify
+            python -m operations.verify --sequence "$n"
+            if test "$n" = 1; then sleep 30; fi
+          done
+      - name: Attach isolated read-only review
+        uses: actions/upload-artifact@v6
+        with:
+          name: astra-nfl-review
+          include-hidden-files: true
+          path: |
+            .astra/live/market-index.json
+            .astra/live/markets/*.json
+            .astra/live/site/index.html
+          retention-days: 2

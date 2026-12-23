@@ -56,7 +56,7 @@ const game=key=>esc(key.split('_').slice(2).join(' @ '));
 const status=(a,ok)=>entry(a,pill(ok?'OBSERVÉ':'À VÉRIFIER',ok?'good':'warn'));
 const m=d.metrics;
 $('summary').innerHTML=tile('Capital CONFIRMED',eur(d.balance[0]),eur(d.balance[1])+' réservés','good')+tile('ROI net',pct(m.roi),'Drawdown '+pct(m.dd))+tile('Décisions primaires',m.decisions,m.positions+' positions · '+m.resolved+' réglées¹')+tile('Prix frais · matchs',d.fresh+' / 48',d.coverage+' avec projections');
-function tick(){const lag=Math.floor((Date.now()-Date.parse(d.at))/60000);$('clock').className=lag>45||lag<0?'warn':'meta';$('clock').textContent=(lag>45?'Retard · ':lag<0?'Horloge · ':'Relevé · ')+date(d.at)}
+function tick(){const lag=(Date.now()-Date.parse(d.at))/60000;$('clock').className=lag>45||lag<0?'warn':'meta';$('clock').textContent=(lag>45?'Retard · ':lag<0?'Horloge · ':'Relevé · ')+date(d.at)}
 tick();setInterval(tick,60000);
 if(location.protocol==='https:')setTimeout(()=>location.reload(),300000);
 $('provenance').textContent='¹ Décisions réglées, PASS compris. Cycle '+d.sequence+' · SHA-256 journal '+d.head.slice(0,16)+' · modèle '+d.model.slice(0,16);

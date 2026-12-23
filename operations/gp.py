@@ -196,11 +196,13 @@ if __name__ == "__main__":
     try:
         meta = collect(root)
     except HTTPError as exc:
-        raise SystemExit(f"GP unavailable HTTP {exc.code}") from None
+        print(f"::warning::GP unavailable HTTP {exc.code}")
+        raise SystemExit(1) from None
     except Exception as exc:
-        raise SystemExit("GP unavailable " + type(exc).__name__) from None
+        print("::warning::GP unavailable " + type(exc).__name__)
+        raise SystemExit(1) from None
     print(
-        "GP",
+        "::notice::GP",
         len(meta["events"]),
         "events",
         len(meta["failed"]),

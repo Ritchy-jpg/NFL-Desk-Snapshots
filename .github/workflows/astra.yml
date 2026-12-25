@@ -39,6 +39,7 @@ jobs:
             /live/
             /intel/
             /early/
+            /review/
             /tests/
             /*.py
             /output/nfl_gp_coverage.json
@@ -77,6 +78,11 @@ jobs:
         id: intel
         if: steps.cycle.outputs.duplicate != 'true' && vars.ASTRA_INTEL != 'false'
         run: timeout 55 python -m intel --online
+      - name: Read-only postgame review and unsent Telegram drafts
+        id: review
+        if: steps.cycle.outputs.duplicate != 'true' && steps.early.outcome == 'success' && vars.ASTRA_REVIEW != 'false'
+        continue-on-error: true
+        run: timeout 150 python -m review
       - name: Preserve expiring NFL snapshots separately from decisions
         id: rescue
         if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.rescue == 'true'
@@ -119,8 +125,8 @@ jobs:
         with:
           path: .astra/live/site
       - name: Surface optional collector failures after building the main bundle
-        if: steps.early.outcome == 'failure' || steps.intel.outcome == 'failure'
-        run: echo "::warning::Optional EARLY or INTEL update failed. Check source coverage."
+        if: steps.early.outcome == 'failure' || steps.intel.outcome == 'failure' || steps.review.outcome == 'failure'
+        run: echo "::warning::Optional EARLY, REVIEW or INTEL update failed. Check source coverage."
       - name: Report an unusable GP push or missing Polymarket books after safeguarding evidence
         if: steps.cycle.outputs.duplicate != 'true'
         run: |

@@ -9,6 +9,7 @@ on:
       - 'live/**'
       - 'intel/**'
       - 'early/**'
+      - 'review/**'
       - 'tests/**'
       - 'polymarket_scanner.py'
   workflow_dispatch:
@@ -33,6 +34,7 @@ jobs:
             /operations/
             /intel/
             /early/
+            /review/
             /tests/
             /*.py
             /output/nfl_gp_coverage.json

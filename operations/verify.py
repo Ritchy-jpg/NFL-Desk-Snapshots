@@ -76,9 +76,14 @@ def check(root, sequence=None):
 
 
 def wallet(book):
+    # The scoring ledger includes PASS. live-status and both wallets count PAPER only.
+    settled = book["settled"]
+    paper = {k: r for k, r in book["primary"].items() if r["action"] == "PAPER"}
+    for key, result in settled.items():
+        if key not in book["primary"] or (key not in paper and result["profit"] != 0):
+            raise ValueError("unmatched settlement or non-paper profit")
     bank, reserved = account(book)
-    rows = [r for r in book["primary"].values() if r["action"] == "PAPER"]
-    for row in rows:
+    for row in paper.values():
         at = stamp(row["at"])
         if not (
             0 <= (at - stamp(row["source"])).total_seconds() <= 300
@@ -88,7 +93,10 @@ def wallet(book):
     if not 0 <= reserved <= bank:
         raise ValueError("invalid exposure")
     return dict(
-        bank=bank, reserved=reserved, positions=len(rows), settled=len(book["settled"])
+        bank=bank,
+        reserved=reserved,
+        positions=len(paper),
+        settled=len(paper.keys() & settled.keys()),
     )
 
 

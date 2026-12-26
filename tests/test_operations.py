@@ -10,7 +10,7 @@ from astra.pipeline import GP
 from operations.cycle import due, published_gp
 from operations.markets import LIMITS, gp_rows, poly_rows, status
 from operations.read import query
-from operations.verify import wallet
+from operations.verify import finalize, wallet
 from polymarket_scanner import LEAGUES, discover, non_quoted, public_json
 
 NOW = datetime(2026, 12, 23, tzinfo=timezone.utc)
@@ -185,6 +185,44 @@ class Operations(unittest.TestCase):
         row["start"] = t(0)
         with self.assertRaises(ValueError):
             wallet(early)
+
+    def test_only_settled_paper_positions_enter_both_wallet_counts(self):
+        row = dict(action="PAPER", at=t(0), source=t(-10), start=t(600))
+        passed = dict(row, action="PASS")
+        outcomes = {"pass": dict(profit=0, y=1)}
+        confirmed = dict(
+            head="tip",
+            primary={"pass": passed, "loss": row, "open": row, "push": row},
+            settled=dict(
+                outcomes, loss=dict(profit=-10.1, y=0), push=dict(profit=0, y=None)
+            ),
+        )
+        early = dict(live="tip", primary={"pass": passed}, settled=outcomes)
+        status = dict(head="tip", bank=489.9, reserved=10.1, positions=3, settled=2)
+        with (
+            TemporaryDirectory() as tmp,
+            patch("operations.verify.check", return_value={"head": "tip"}),
+            patch("operations.verify.restore", return_value=confirmed),
+            patch("operations.verify.restore_early", return_value=early),
+        ):
+            root = Path(tmp)
+            (root / "early-state.json").touch()
+            path = root / "live-status.json"
+            path.write_text(json.dumps(status))
+            finalize(root)
+            accounts = json.loads((root / "market-index.json").read_bytes())["paper"]
+            self.assertEqual(accounts["confirmed"]["settled"], 2)
+            self.assertEqual(accounts["early"]["settled"], 0)
+            self.assertEqual(accounts["early"]["bank"], 500)
+            for changed in (dict(settled=3), dict(bank=500), dict(head="other")):
+                path.write_text(json.dumps(dict(status, **changed)))
+                with self.assertRaisesRegex(ValueError, "confirmed wallet mismatch"):
+                    finalize(root)
+
+    def test_reject_orphan_and_paid_pass(self):
+        for primary in ({}, {"x": dict(action="PASS")}):
+            with self.assertRaises(ValueError):
+                wallet(dict(primary=primary, settled={"x": dict(profit=1)}))
 
     def test_provider_closure_requires_explicit_evidence(self):
         event = dict(

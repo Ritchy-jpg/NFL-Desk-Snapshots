@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T12:58:13.272179+00:00",
+  "generated_at": "2026-12-26T14:29:14.786247+00:00",
   "scope": "Byte integrity of GP collection exports; not website parity",
   "files": {
-    "gp_native_nfl_latest.csv": "51818d9205eed09c105bdf5bddf4f32d3400582bddae1fda546fd7458bf2f4f9",
-    "gp_main_nfl_latest.csv": "3f9d8f8d26b582faf1024a6297829f65fa1261401b5a7ac1d189a87230afc67b",
-    "gp_native_nfl_index.csv": "f8dbadea2e299cdb3bef50789690340811d2ff46a493e68affe4817464b32b6e",
-    "gp_nfl_selection_quality.csv": "fe79e604c2f519d4326d6893d3f56ae29f9cd2713bb91a3f587c167ca49f204b",
-    "gp_nfl_props_events/17114781.csv": "373ae6b15185dbcc3487816f4a10e50e8edefb359176848cc79d49b6d086d32d",
-    "gp_nfl_props_events/17114785.csv": "37f1eb1ba713d1b7346a0ecc79233fbc597af522b5dfe6034687e8b0b79e1056",
-    "gp_nfl_props_events/17114787.csv": "fb5eb694d9e8197efedf3313ea9dd78bd2ea4a22b155dc46f1df775bf87103af",
-    "gp_nfl_props_events/17114788.csv": "16950d3a894578d17ae4570b29b46da8d3dcc88d8fa247419d1450dd94c6760d",
-    "gp_nfl_props_events/17114794.csv": "4bbb6d544c4b63c051d7936abcc6343ea56a66644e292f634837dca5adc6a17f",
-    "gp_nfl_props_events/17114795.csv": "9fd34153103f242c0da24e2f643f6f89cc6b224eb5afc5391a821c82efb993af",
-    "gp_nfl_props_events/17114805.csv": "6c10e30f9db1d8ce33e061554ca16efd1e6d4162a89bfb5de0e43dec7705f2b2",
-    "gp_nfl_props_events/17114921.csv": "79123c8ef5900ebf58ca6565236bee55181a6308e2bea76510a54a511696a3a3",
-    "gp_nfl_props_events/17115000.csv": "90ae85c1c0dcb7188240de1ba021c3f3183b533485cbbaebe16e1a09b8bdbce7",
-    "gp_nfl_props_events/17115098.csv": "21acd146bfec583befb6c7a149043975993e495c5154fccddf382177530bc991",
-    "gp_nfl_props_events/17115123.csv": "b97c7cc4428c0c00395c971f8f9f4bfb5ca8cd9587de11544c04d6054cc2c453",
-    "gp_nfl_props_events/17176428.csv": "25951832449b5760d3f5729eb9ad827bb9242d1e5da5d8d18862b6bf9b70c94e"
+    "gp_native_nfl_latest.csv": "73a59c6398886199e0d24df96bb4c1161568c030283e428dda68c469e7554f0b",
+    "gp_main_nfl_latest.csv": "0b4eae14341f614078f2cdc9dffefaa12c550a2114a3a71caf51fa3328ad3f1d",
+    "gp_native_nfl_index.csv": "848a0aa30bd9695f0fc6d8944c418cb9dba225978eed62c7ec745eae311b88c2",
+    "gp_nfl_selection_quality.csv": "4cc661d43d245a1d098eeffa10ea0741b44a3a9ac9e637b8bc89a03027fb8875",
+    "gp_nfl_props_events/17114781.csv": "f27b884f7931159ee9903c6ab7bbbbadfc2fef42ba28403b1e82a4ead1bb8111",
+    "gp_nfl_props_events/17114785.csv": "a20cebc0e94cf2306bfb012cf21b2e37fb682ce98fb270fca93e4d1e0895297e",
+    "gp_nfl_props_events/17114787.csv": "79659332531690ddb8682b80cca25281a21677115783658eddcc981881a929eb",
+    "gp_nfl_props_events/17114788.csv": "3ac54e39dbc7ada644c5a3a4581d1a6e622fff1d7b693a257af713792fff39cf",
+    "gp_nfl_props_events/17114794.csv": "5f3f2392a8db11021018120c38a437a353b16a4f61d535f89612330d2590c3d4",
+    "gp_nfl_props_events/17114795.csv": "e642a28d64a783ca8b6ce818c2ffe4e42c89a70976b854ff1632911696f14f80",
+    "gp_nfl_props_events/17114805.csv": "6c484b9a28dd618ad1fb7fbc1ef29331908c889356e79997e4100879f9b941b9",
+    "gp_nfl_props_events/17114921.csv": "c29de29d5737791bbd46f6071ffbb62b15a2f0ffe79db2186c09738f8fd194f7",
+    "gp_nfl_props_events/17115000.csv": "7361cdcff09c8b2d9921b5423580e7ee1f7b2e9bf51dd01c84b8ea0ddf33abe8",
+    "gp_nfl_props_events/17115098.csv": "2c50fac660e9fa5196fd3d5099cef528e59c9b361009f30abb846b919f839e7a",
+    "gp_nfl_props_events/17115123.csv": "91280c91105d45b9a70d3ce0bc4d447dd04cc5404df3a99e4fe5f4039fd02b94",
+    "gp_nfl_props_events/17176428.csv": "dc8a066d216774c47052baeec97ffb1bbddeeea15880e631d39fe2d7c3cc8399"
   },
-  "coverage_sha256": "afbf9f3938a750abd3cd9f28243abd03c02b753b407bb068fa7cb9f8745f02cc"
+  "coverage_sha256": "d953cb896061a40fe958b962cbbe16661c395bca51fe7ec72af1fa105aaad332"
 }

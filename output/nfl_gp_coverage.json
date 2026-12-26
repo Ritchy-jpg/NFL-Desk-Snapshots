@@ -1,30 +1,30 @@
 {
-  "observed_at": "2026-12-26T12:57:26.800214+00:00",
+  "observed_at": "2026-12-26T14:28:25.820882+00:00",
   "expected_events": 26,
   "successful_events": 26,
   "events": [
     {
       "event_id": 17114785,
       "match": "IND Colts vs. CIN Bengals",
-      "prop_selections": 1793,
-      "players": 41,
-      "prop_markets": 564,
+      "prop_selections": 1932,
+      "players": 49,
+      "prop_markets": 604,
       "main_selections": 102,
-      "raw_child_markets": 753,
-      "raw_named_child_markets": 685,
-      "raw_odds": 3359,
+      "raw_child_markets": 795,
+      "raw_named_child_markets": 725,
+      "raw_odds": 3529,
       "props_status": "PARSED"
     },
     {
       "event_id": 17114787,
       "match": "MIN Vikings vs. WAS Commanders",
-      "prop_selections": 1598,
-      "players": 45,
-      "prop_markets": 543,
+      "prop_selections": 1685,
+      "players": 49,
+      "prop_markets": 564,
       "main_selections": 102,
-      "raw_child_markets": 702,
-      "raw_named_child_markets": 657,
-      "raw_odds": 3163,
+      "raw_child_markets": 731,
+      "raw_named_child_markets": 678,
+      "raw_odds": 3263,
       "props_status": "PARSED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 102,
       "raw_child_markets": 636,
       "raw_named_child_markets": 583,
-      "raw_odds": 2918,
+      "raw_odds": 2920,
       "props_status": "PARSED"
     },
     {
@@ -132,7 +132,7 @@
       "main_selections": 102,
       "raw_child_markets": 689,
       "raw_named_child_markets": 630,
-      "raw_odds": 3107,
+      "raw_odds": 3111,
       "props_status": "PARSED"
     },
     {
@@ -316,7 +316,7 @@
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 18272,
+  "props": 18498,
   "main_contracts": 1256,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

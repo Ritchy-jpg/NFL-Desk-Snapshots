@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-26T07:13:44.953537+00:00",
+  "observed_at": "2026-12-26T08:14:20.074617+00:00",
   "expected_events": 26,
   "successful_events": 26,
   "events": [
     {
       "event_id": 17114785,
       "match": "IND Colts vs. CIN Bengals",
-      "prop_selections": 1286,
+      "prop_selections": 1285,
       "players": 41,
       "prop_markets": 521,
       "main_selections": 102,
       "raw_child_markets": 642,
       "raw_named_child_markets": 642,
-      "raw_odds": 2234,
+      "raw_odds": 2230,
       "props_status": "PARSED"
     },
     {
@@ -316,7 +316,7 @@
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 14762,
+  "props": 14761,
   "main_contracts": 1254,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

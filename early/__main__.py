@@ -3,11 +3,14 @@
 import argparse
 from pathlib import Path
 
+from operations.settlement import early_loader
+
 from live.engine import account
+from live.inference import frozen
 from live.store import content, encode
 
 from .engine import summarize
-from .journal import update, verify
+from .journal import restore_early, update, verify
 
 FIELDS = (
     "gid",
@@ -123,7 +126,10 @@ if __name__ == "__main__":
     if args.verify:
         print("EARLY · replay verified", verify(args.root))
     else:
-        state, live = update(args.root, args.history_only)
+        before = restore_early(args.root, frozen()[1])
+        state, live = update(
+            args.root, args.history_only, load=early_loader(args.root, before)
+        )
         if not args.history_only:
             publish(args.root, state, live)
         print(

@@ -4,6 +4,8 @@ import argparse
 from copy import deepcopy
 from pathlib import Path
 
+from operations.settlement import restrict
+
 from astra.pipeline import GP, fresh_book
 
 from .engine import KINDS, account, cycle, metrics
@@ -116,6 +118,8 @@ def run(root, poly=None, provider=Path("output")):
     old = restore(root, digest)
     s = deepcopy(old)
     d = collect(root, model, poly, provider)
+    cutoff = now()
+    restrict(root, old, d, cutoff)
     at = now()
     d["books"] = [r for r in d["books"] if fresh_book(r, at)]
     for name in GP:

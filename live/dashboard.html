@@ -191,10 +191,86 @@ function earlyControls(){
  for(const id of ['emode','egame','ekind','esearch'])$(id).oninput=()=>{limit=24;display()};
  $('enext').onclick=()=>{limit+=24;display()};display();
 }
-const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets','INTELLIGENCE','EARLY MARKET'];
+const review=/*REVIEW:START*/{"status":"unavailable","head":null}/*REVIEW:END*/;
+function reviewPanel(){
+ if(!review || review.head!==d.head)return '<section>REVIEW indisponible sur ce cycle. Les registres prospectifs restent indépendants.</section>';
+ const options=review.games.map((g,i)=>'<option value="g'+i+'">'+game(g.gid)+' · S'+esc(g.gid.split('_')[1])+'</option>')
+   .concat(review.weeks.map((w,i)=>'<option value="w'+i+'">Synthèse · S'+esc(w.week)+'</option>'));
+ return '<section><div class="between"><h2>REVIEW · Après-match</h2>'+pill('V2 FIGÉ','good')+'</div><div class="tools">'+
+   (options.length?'<select id="rgame" aria-label="Rencontre ou semaine">'+options.join('')+'</select>':'En attente de résultats corroborés.')+
+   '<span class="meta">'+date(review.at)+' · '+Object.keys(review.pending).length+' en attente</span></div>'+
+   '<p class="meta">Analyse descriptive. Les mêmes contrats peuvent apparaître dans plusieurs groupes. Aucun rendement sur les PASS et WATCH.</p></section><div id="report"></div>';
+}
+const signed=x=>x==null?'—':(x>0?'+':'')+num(x,2);
+function scoreCard(v){
+ const title=v.cohort==='OBS'?'Relevés successifs':esc(v.cohort);
+ const price=v.price, line=v.line;
+ return '<article><div class="between"><h3>'+title+'</h3>'+pill(v.scored+' / '+v.n)+'</div><p class="meta">'+v.contracts+' contrats uniques · '+v.v2_n+' notés V2 hybride</p>'+
+ '<div class="cells">'+cell('Brier V2',num(v.brier,3))+cell('Log Loss',num(v.loss,3))+cell('Calibration',pct(v.ece))+'</div>'+
+ entry('Côté correct',pct(v.side_hit))+entry('V2 / Poly · '+v.pm_n+' paires',num(v.paired,3)+' / '+num(v.pm,3))+
+ entry('Brier GP sans marge',num(v.gp,3))+
+ (v.paper?entry('ROI registre · '+v.settled+'/'+v.paper,pct(v.roi))+entry('CLV officielle · couv. '+pct(v.closing_coverage),pct(v.official)):'')+
+ (v.disputed?'<p class="warn">'+v.disputed+' écart(s) avec le résultat révisé</p>':'')+
+ '<details><summary>Mouvements observés</summary><p class="meta">Favorables / défavorables / stables · hors clôture certifiée</p>'+
+ entry('Prix',price.up+' / '+price.down+' / '+price.flat)+entry('Ligne',line.up+' / '+line.down+' / '+line.flat)+'</details></article>';
+}
+function reviewSignal(s){
+ const m=s.movement;
+ const vol=s.decomposition;
+ const side=['spread','moneyline'].includes(s.market)?(s.positive?'Domicile':'Extérieur'):(s.positive?'Plus':'Moins');
+ const line=s.market==='moneyline'?'':num(!s.positive&&s.market==='spread'?-s.line:s.line,1);
+ return '<article><div class="between">'+pill(esc(s.cohort)+' · '+esc(s.decision))+
+   pill(s.correct==null?'NON NOTÉ':s.correct?'CÔTÉ CORRECT':'CÔTÉ INCORRECT',s.correct==null?'':s.correct?'good':'warn')+'</div>'+
+   '<h3 style="margin-top:12px">'+esc(s.player||'Match')+' · '+esc(labels[s.market])+'</h3><p>'+side+' '+line+' · GP '+num(s.price,4)+'</p><p class="meta">'+date(s.at)+' · '+s.intel_before+' infos INTEL disponibles</p>'+
+   '<div class="cells">'+cell('Proba V2',pct(s.p))+cell('EV nette',pct(s.ev))+cell('Réalisé',num(s.actual,0))+'</div>'+
+   (s.projection==null?'':entry('Projection · erreur signée',num(s.projection)+' · '+signed(s.point_error)))+
+   (s.usage?.carries>0?entry('Part des courses de l’équipe',pct(s.usage.carries)):'')+
+   (s.usage?.targets>0?entry('Part des cibles de l’équipe',pct(s.usage.targets)):'')+
+   (vol?entry('Volume prévu / réalisé',num(vol.forecast_volume)+' / '+vol.volume)+entry('Écart volume / efficacité',signed(vol.volume_component)+' / '+signed(vol.rate_component)+' yd'):'')+
+   entry('CLV officielle',pct(m.official))+entry('Derniers écarts ligne / prix',signed(m.last_line)+' / '+pct(m.last_price))+
+   '<p class="meta">Observation exploratoire · '+(m.line_source?date(m.line_source):'ligne indisponible')+' · '+(m.price_source?date(m.price_source):'prix non comparable')+'</p>'+
+   (m.official==null&&s.decision==='PAPER'?'<p class="warn">'+esc(({outside_window:'Dernier relevé hors fenêtre',other_line:'Ligne différente',no_later_quote:'Aucun relevé ultérieur',unverified_close:'Clôture non vérifiable'})[m.missing]||'Clôture absente')+'</p>':'')+
+   (s.conflict?'<p class="warn">Écart avec le registre historique</p>':'')+'</article>';
+}
+function reviewControls(){
+ if(!$('rgame'))return;
+ const choose=()=>{
+  const id=$('rgame').value, weekly=id[0]==='w';
+  const g=(weekly?review.weeks:review.games)[Number(id.slice(1))];
+  const title=weekly?'Semaine '+esc(g.week)+' · '+g.count+' / '+g.expected+' matchs':game(g.gid)+' · '+g.away+' – '+g.home;
+  const all=g.scores.filter(v=>v.by==='all');
+  const snapshots=all.find(v=>v.cohort==='OBS');
+  const ranges=(key,caption)=>'<section><h2>'+caption+'</h2>'+g.scores.filter(v=>v.by===key).map(v=>
+   '<details><summary>'+esc(v.cohort)+' · '+esc(labels[v.value]||(v.value==='negative'?'EV négative':v.value))+(key==='ev'&&v.value!=='negative'?' %':key==='horizon'?' h':'')+' · '+v.scored+'/'+v.n+'</summary>'+
+    scoreCard(v)+(key==='market'?entry('Biais / MAE / RMSE · Ridge',signed(v.bias)+' / '+num(v.mae)+' / '+num(v.rmse)):'')+'</details>').join('')+'</section>';
+  $('report').innerHTML='<section><div class="between"><h1>'+title+'</h1>'+pill(weekly?(g.count===g.expected?'SEMAINE TERMINÉE':'BILAN PARTIEL'):'SCORE VÉRIFIÉ')+'</div>'+
+   (g.early_suspended?'<p class="warn">Calendrier modifié · registre EARLY suspendu pour ce match.</p>':'')+
+   (g.warning?'<p class="warn">Dernière vérification incomplète. Résultat antérieur conservé.</p>':'')+
+   (weekly?'':'<p class="meta">'+date(g.reviewed)+' · participation vérifiée pour '+g.verified+' / '+g.players+' joueurs projetés</p>')+
+   '<p class="strip">Conditions GP non certifiées. Seules les écritures PAPER réglées alimentent le ROI. Une absence de données reste inconnue.</p></section>'+
+   '<div class="cards bottom">'+all.filter(v=>v!==snapshots).map(scoreCard).join('')+'</div>'+
+   (snapshots?'<section><h2>Couverture des relevés</h2>'+entry('Évaluables',snapshots.scored+' / '+snapshots.n)+
+     entry('Contrats distincts',snapshots.contracts)+entry('Périmés / sans paire',(g.quality.stale||0)+' / '+(g.quality.one_sided||0))+
+     '<p class="meta">Les relevés successifs ne sont pas des décisions indépendantes.</p></section>':'')+
+   (weekly?'':'<section><h2>Joueurs et signaux</h2><p class="meta">Tri par erreur absolue dans chaque unité. Filtrez par marché pour comparer des grandeurs homogènes.</p><div class="tools"><input type="search" id="rsearch" placeholder="Joueur" aria-label="Joueur"><select id="rmarket" aria-label="Marché"><option value="">Tous les marchés</option>'+Object.entries(labels).map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('')+'</select><select id="rdecision" aria-label="Décision"><option value="">Toutes les décisions</option>'+['PAPER','WATCH','PASS','CONTROL'].map(v=>'<option>'+v+'</option>').join('')+'</select></div><div class="cards" id="rsignals"></div></section>')+
+   '<div class="grid">'+ranges('market','Performance par marché')+'<div>'+ranges('ev','Opportunités · PASS et WATCH')+ranges('horizon','Délai avant le match')+'</div></div>'+
+   (weekly?'':'<section><h2>Chronologie INTEL · hors probabilités</h2>'+g.intel.map(i=>'<div class="entry"><p>'+esc(i.title)+'</p><small>'+date(i.available)+' · '+esc(i.source)+' · '+esc(i.level)+'</small></div>').join('')+'</section>');
+  if(weekly)return;
+  function filter(){
+   const q=$('rsearch').value.toLowerCase(),k=$('rmarket').value,a=$('rdecision').value;
+   const rows=g.signals.filter(s=>(!k||s.market===k)&&(!a||s.decision.includes(a))&&(s.player||'match').toLowerCase().includes(q));
+   rows.sort((a,b)=>a.market.localeCompare(b.market)||Math.abs(b.point_error)-Math.abs(a.point_error));
+   $('rsignals').innerHTML=rows.map(reviewSignal).join('')||'<p>Aucun signal correspondant.</p>';
+  }
+  for(const k of ['rsearch','rmarket','rdecision'])$(k).oninput=filter;
+  filter();
+ };
+ $('rgame').onchange=choose;choose();
+}
+const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets','INTELLIGENCE','EARLY MARKET','REVIEW'];
 $('nav').innerHTML=pages.map((name,i)=>'<button data-tab="'+i+'">'+name+'</button>').join('');
-function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books,intelligence,earlyMarket][i]();$('summary').hidden=i>=7;$('summary').style.display=i>=7?'none':'';if(i===7)intelControls();if(i===8)earlyControls();document.querySelector('nav button.active').scrollIntoView({block:'nearest',inline:'nearest'})}
-document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn){const i=Number(btn.dataset.tab);history.replaceState(null,'',i===8?'#early':i===7?'#intel':location.pathname+location.search);show(i)}});
-function openRoute(){show(location.hash.startsWith('#intel')?7:location.hash.startsWith('#early')?8:0)}
+function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books,intelligence,earlyMarket,reviewPanel][i]();$('summary').hidden=i>=7;$('summary').style.display=i>=7?'none':'';if(i===7)intelControls();if(i===8)earlyControls();if(i===9)reviewControls();document.querySelector('nav button.active').scrollIntoView({block:'nearest',inline:'nearest'})}
+document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn){const i=Number(btn.dataset.tab);history.replaceState(null,'',i===9?'#review':i===8?'#early':i===7?'#intel':location.pathname+location.search);show(i)}});
+function openRoute(){show(location.hash.startsWith('#review')?9:location.hash.startsWith('#intel')?7:location.hash.startsWith('#early')?8:0)}
 window.addEventListener('hashchange',openRoute);openRoute();
 </script></body></html>

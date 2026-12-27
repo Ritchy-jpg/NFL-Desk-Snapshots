@@ -3,19 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090f17"><meta name="robots" content="noindex">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>ASTRA · NFL Live</title>
+<title>ASTRA · NFL · Simulations</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#e4ecf8;background:#080e15;font:14px/1.48 system-ui,sans-serif;--muted:#99abc1;--green:#57e8bf;--line:#233246;--gold:#ffbf69;--mono:ui-monospace,Consolas,monospace}
-main{width:min(1190px,100%);margin:auto;padding:20px 24px 48px}header,.row,.between,nav,.stats,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.between,header{justify-content:space-between}header{margin-bottom:20px}.logo{font-weight:770;font-size:21px;letter-spacing:3px}
 svg{display:block;max-width:100%}.pill,button,select,input{font:inherit;color:inherit;background:#101b28;border:1px solid var(--line);border-radius:7px;padding:8px 12px}
 .pill{font:600 11px var(--mono);letter-spacing:.5px;padding:5px 8px;display:inline-block}small,label,.meta,footer{font-size:12px;color:var(--muted)}
 .good,.pill.good{color:var(--green)}.warn{color:var(--gold)}.pill.good{background:#0e2b2a;border-color:#1d4741}
-nav{flex-wrap:nowrap;overflow:auto;gap:20px;border-bottom:1px solid var(--line);margin:14px 0 20px;scrollbar-width:thin}
-button{cursor:pointer}nav button{padding:10px 0 12px;color:var(--muted);background:none;border:none;white-space:nowrap;border-bottom:2px solid transparent;border-radius:0;font-weight:600}
-nav button.active{color:var(--green);border-color:var(--green)}button:hover{color:white}input{min-width:0;flex:1}select{max-width:100%}
 h1,h2,h3,p{margin:0}h1{font-size:22px;letter-spacing:-.6px}h2{font-size:16px;margin:6px 0 12px}h3{font-size:14px}
-.grid,.stats,.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.grid,.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
 .grid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 article,section,.tile{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);background:#101925;border-radius:12px;padding:16px}
 .tile b{display:block;font:600 clamp(21px,2.4vw,31px)/1.5 var(--mono);letter-spacing:-1px}.stats{margin:15px 0}
@@ -24,20 +19,178 @@ article,section,.tile{min-width:0;overflow-wrap:anywhere;border:1px solid var(--
 .cells{display:grid;gap:9px;grid-template-columns:repeat(3,1fr);margin:14px 0 4px}.cell small{display:block}.cell b{font:600 15px var(--mono)}
 .bar{background:#203045;height:5px;border-radius:4px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:var(--green)}.chart{width:100%;height:130px;margin:12px 0}
 details{margin-top:12px}summary{cursor:pointer;color:#a8c9ef}footer{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}p+p{margin-top:6px}
-@media(max-width:850px){.cards,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
-@media(max-width:575px){main{padding:15px 13px 36px}.grid,.cards{grid-template-columns:1fr}.stats{gap:8px}.tile{padding:11px}nav{gap:16px}.tools input{flex-basis:100%}.tile small{font-size:11px}.row{gap:8px}.logo{font-size:18px}}
 a{color:#93caff;text-decoration:underline;text-underline-offset:3px}a:hover{color:var(--green)}
 .briefs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 .story p,.directory p,.recap p{margin:7px 0}.story p{font-size:13px}.recap{background:#0b141f;border-left:3px solid #5997c0;padding:12px;margin:12px 0;font-size:13px}
 @media(max-width:720px){.briefs{grid-template-columns:1fr}}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
+/* Shell and navigation */
+:root{color-scheme:dark;--blue:#79bcff;--loss:#ff8991;--panel:#111c2a;--early:#c3a7ff;--confirmed:#75d7ff}
+body{--muted:#a9bace;--line:#25354a;--green:#57e8bf;--gold:#ffb66c;background:#080f19;font-variant-numeric:tabular-nums}
+main{width:min(1160px,100%);margin:auto;padding:0 28px 42px}
+header,.row,.between,.tools,.brand,.tabs,.flag,.tag,.match,.walletName,.choice,.metaLine{display:flex;align-items:center;gap:10px}
+.row,.between,.tools{flex-wrap:wrap}
+.between,header,.metaLine{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.logo{font-size:21px;font-weight:840;letter-spacing:2.5px}
+.league{color:var(--muted);font-size:12px;letter-spacing:1px;font-weight:700;border-left:1px solid #485c74;padding-left:10px}
+.flag{gap:6px;color:var(--green);font-size:12px;font-weight:650}
+.tabs{gap:22px;height:100%}
+.tabs button{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;background:none;border:0;border-radius:0;color:var(--muted);height:100%;padding:0 6px}
+.tabs button.active,.tabs button:hover,.choice:hover{color:var(--green)}
+.tabs button.active:after{position:absolute;content:"";bottom:-1px;left:0;right:0;height:3px;background:var(--green);border-radius:8px}
+.ico{width:20px;height:20px;flex-shrink:0;stroke-width:1.75}
+.flag .ico,.walletName .ico,.metaLine .ico,.caret{width:16px;height:16px}
+h1{font-size:29px;font-weight:740;line-height:1.22;letter-spacing:-.9px}
+h2{font-size:18px;letter-spacing:-.35px}
+.heading{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.metaLine{font-size:13px;margin:0 0 16px;flex-wrap:wrap;gap:5px;color:var(--muted)}
+.metaLine span{display:inline-flex;align-items:center;gap:6px}
+.tag{width:fit-content;gap:6px;font-size:12px;font-weight:650;border-radius:7px;padding:4px 9px;background:#1a293c;color:var(--muted)}
+.tag::before{content:"";width:6px;height:6px;border-radius:100%;background:currentColor}
+.blue{color:var(--blue)}.loss{color:var(--loss)}.muted{color:var(--muted)}
+.tag.blue{background:#102e50}.tag.loss{background:#391e2c}.tag.good{background:#0b352f;color:var(--green)}.tag.warn{background:#392818;color:var(--gold)}
+button,select,input{min-height:44px;max-width:100%;font-size:14px}
+button,input,select{border-radius:10px}
+button{cursor:pointer;font-weight:600}
+input{min-width:0;flex:1}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+summary{min-height:40px;padding:8px 0}
+summary::marker{color:var(--green)}
+.tools{margin:14px 0}
+.tools input,.tools select{flex:1 1 152px;min-width:0}
+.entry>*{max-width:100%}
+section,article,.tile,.fold,.ticket,.choice{background:var(--panel);border-radius:15px}
+footer{overflow-wrap:anywhere;line-height:1.7}
+[hidden]{display:none!important}
+/* Independent balances */
+.pair,.tickets,.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.pair{align-items:stretch}
+.early{--accent:var(--early)}.confirmed{--accent:var(--confirmed)}
+.walletName{color:var(--accent);font-weight:750;font-size:12px;letter-spacing:1px;gap:6px}
+.wallet{padding:18px 20px;margin:0;position:relative;background:linear-gradient(112deg,#192339,#111b29 70%)}
+.wallet.confirmed{background:linear-gradient(112deg,#102b40,#111b29 70%)}
+.wallet b{font-weight:650}
+.figures{margin:10px 0 13px;display:flex;align-items:baseline;gap:8px}
+.figures b{font-size:29px;letter-spacing:-1px;line-height:1.05}
+.figures small,.ledger small{font-size:13px}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;padding-top:12px;border-top:1px solid #ffffff1a}
+.ledger div{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.ledger b{white-space:nowrap}
+.pnl{margin-top:7px}
+.pnl span{white-space:nowrap}
+.profit{font-weight:700}
+.subhead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:24px 0 12px}
+.subhead h2{margin:0}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.filters label{min-width:0;font-weight:550}.filters .pick{margin-top:5px}
+.pick{position:relative;min-width:0}
+.pick select{appearance:none;display:block;width:100%;background:#101b2a;color:#ecf3ff;padding:0 28px 0 13px;font-weight:550;text-overflow:ellipsis}
+.pick .caret{position:absolute;top:calc(50% - 8px);right:10px;pointer-events:none;color:var(--muted)}
+/* Position and watch cards */
+.ticket{padding:0;margin:0;overflow-wrap:anywhere;border:1px solid var(--line);min-width:0}
+.ticket summary,.fold>summary{list-style:none;padding:16px 18px;color:inherit}
+.ticket summary::-webkit-details-marker,.fold>summary::-webkit-details-marker{display:none}
+.ticket:hover,.fold:hover,.choice:hover{border-color:#445e7c}
+.match{font-size:13px;font-weight:700;gap:8px}
+.match time{font-weight:500;color:var(--muted);font-size:12px}
+.match b{font-weight:600;color:#8da2be}
+.helmets{display:flex;align-items:center;margin-right:2px}
+.helmets svg{width:31px;height:27px}
+.helmets svg+svg{transform:scaleX(-1);margin-left:-2px}
+.ticket .between{gap:6px}
+.ticket .walletName{font-size:11px;letter-spacing:.75px}
+.pickBody{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin:12px 0 14px}
+.pickBody strong{font-size:19px;letter-spacing:-.45px;font-weight:720;line-height:1.3}
+.selection{color:#c4d2e3;font-size:14px;margin-top:3px}
+.odds{text-align:right}
+.odds b{display:block;color:#f6f9ff;font-size:19px;letter-spacing:-.4px}
+.odds small{font-size:11px}
+.ticketFoot{border-top:1px solid var(--line);padding-top:11px;font-size:13px}
+.ticketFoot .row{gap:8px}
+.ticketFoot .caret,.fold .caret{color:var(--muted);transition:transform .15s}
+details[open]>summary .caret{transform:rotate(180deg)}
+.breakdown{border-top:1px solid var(--line);padding:4px 18px 16px}
+.breakdown .cells{margin-bottom:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.breakdown .cell b,.wallet .cell b{font:650 15px system-ui}
+.breakdown .entry{color:var(--muted);font-size:13px}
+.breakdown .entry strong{color:#e5edf8}
+.breakdown p{margin:9px 0}
+.subtle{font-size:13px;color:var(--muted)}
+.reason{color:var(--muted);margin:0 0 10px;font-size:13px}
+.empty{grid-column:1/-1;margin:0;text-align:center;padding:26px 12px;color:var(--muted)}
+.fold{margin:12px 0;border:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.fold>summary,.choice{font-weight:650;justify-content:space-between;font-size:15px}
+.fold>summary{display:flex;align-items:center;gap:6px}
+.inner{padding:0 15px 14px}
+.choice{padding:13px 15px;min-height:52px;text-align:left;width:100%}
+.choice .ico:first-child{color:var(--green)}
+.choices{gap:10px;margin:14px 0}
+.choices .choice span{flex:1}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--green);border:0;background:none;padding:0;margin-bottom:8px}
+.spark{display:block;width:100%;height:100px;margin:14px 0 5px}
+#moreSignals{width:100%;margin-top:14px}
+@media(max-width:930px){
+ .tabs{gap:8px}.tabs button{font-size:13px}
+ .tabs .ico{display:none}
+ .ledger{grid-template-columns:1fr}
+ .tickets{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+ main{padding:0 16px calc(88px + env(safe-area-inset-bottom))}
+ header{height:60px;margin-bottom:12px}
+ .logo{font-size:19px}.brand{gap:8px}.brand>svg{width:29px}
+ .tabs{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.06fr 1.14fr .94fr;gap:0;height:auto;padding-bottom:env(safe-area-inset-bottom);background:#0e1929;box-shadow:0 -8px 26px #050b154d;border-top:1px solid #2b3c53}
+ .tabs button{font-size:clamp(10px,2.8vw,12px);padding:10px 0 9px;min-height:64px;flex-direction:column;gap:5px;letter-spacing:-.15px}
+ .tabs .ico{display:block;width:22px;height:22px}
+ .tabs button.active:after{top:-1px;bottom:auto;left:22%;right:22%}
+ html{scroll-padding-bottom:88px}
+ h1{font-size:26px}.heading{margin-bottom:15px}.metaLine{font-size:12px;margin-bottom:17px}
+ .pair{gap:10px}.wallet{padding:14px}
+ .ledger div{font-size:13px}
+ .walletName{font-size:11px;letter-spacing:.65px}
+ .ledger small,.figures small{font-size:12px}
+ .ledger{gap:7px}.figures{margin:10px 0 11px;gap:6px}
+ .figures b{font-size:25px}
+ .pair.performance{grid-template-columns:1fr}
+ .filters{gap:7px;grid-template-columns:1.12fr .94fr 1.1fr}
+ .pick select{font-size:13px;padding:0 21px 0 10px}
+ .pick .caret{right:6px;width:14px}
+ .ticket summary{padding:14px}
+ .tickets{gap:12px}
+ .subhead{margin:16px 0 8px}
+ .choices{grid-template-columns:1fr}
+ .inner,.breakdown{padding:0 12px 12px}
+ .ticketFoot .row{gap:6px}
+ .tools{gap:8px}
+ .cards,.grid{grid-template-columns:1fr}
+ .tag{font-size:11px}
+}
+@media(max-width:395px){
+ main{padding-inline:12px}.wallet{padding:12px}.pair{gap:8px}
+ .match{gap:6px;font-size:12px}.match time{font-size:11px}
+ .helmets svg{width:26px;height:23px}
+ .ticket summary{padding:12px}
+ .walletName{letter-spacing:.3px;gap:4px}
+ .pick select{font-size:12px;padding-left:7px}
+}
+@media(max-width:355px){
+ main{padding-inline:9px}.ticket .walletName,.walletName{font-size:10px}
+ .pick select{font-size:11px;padding-left:6px;padding-right:17px}.pick .caret{width:12px;right:4px}
+ .ticketFoot .row,.ticketFoot{font-size:12px}
+ .ledger small{font-size:11px}.ledger div{gap:3px;font-size:12px}
+ .flag{font-size:11px}.match .helmets{display:none}
+ .wallet{padding:10px}.walletName .ico{width:13px}
+ .tabs button{font-size:9.5px}.metaLine{font-size:11px}
+}
 </style></head>
 <body><main>
-<header><div class="row"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><path fill="#57e8bf" d="M1 34 19 3h4l16 31h-9L21 15 10 34z"/><path fill="#80a7fb" d="M20 22 14 34h12z"/></svg><span class="logo">ASTRA</span><span class="pill">NFL / V3</span></div>
-<div class="row"><span class="pill good">PAPER UNIQUEMENT</span><span id="clock" class="meta"></span></div></header>
-<div class="between"><h1>Laboratoire prospectif</h1><small>2026 &nbsp;·&nbsp; S16 – S18 &nbsp; / &nbsp; V2 figé</small></div>
-<div id="summary" class="stats"></div><nav id="nav" aria-label="Vues du laboratoire"></nav>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><path fill="#57e8bf" d="M1 34 19 3h4l16 31h-9L21 15 10 34z"/><path fill="#80a7fb" d="M20 22 14 34h12z"/></svg><span class="logo">ASTRA</span><span class="league">NFL</span></div>
+<nav id="nav" class="tabs" aria-label="Navigation principale"></nav>
+<div class="flag" id="mode"></div></header>
+<div class="metaLine"><span id="clock"></span><span id="gpStatus"></span></div>
 <div id="view"></div>
-<footer>500 € virtuels par portefeuille · Unité 10 € · Aucun ordre. Les backtests V1 et V2 sont exclus de ce registre. Aucun avantage statistique robuste démontré.<p id="provenance"></p></footer>
+<footer>Heures de Paris · — Indisponible · 500 € virtuels par portefeuille · Unité 10 € · Aucun ordre. Les backtests V1 et V2 sont exclus de ce registre. Aucun avantage statistique robuste démontré.<p id="provenance"></p></footer>
 </main><script>
 'use strict';
 const d=__PAYLOAD__;
@@ -45,10 +198,10 @@ const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const num=(x,n=2)=>x==null?'—':Number(x).toLocaleString('fr-FR',{minimumFractionDigits:n,maximumFractionDigits:n});
 const pct=x=>x==null?'—':num(100*x,1)+' %', eur=x=>num(x)+' €';
-const date=t=>new Date(t).toLocaleString('fr-FR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';
+const paris=new Intl.DateTimeFormat('fr-FR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'});
+const date=t=>t!=null&&Number.isFinite(Date.parse(t))?paris.format(new Date(t)):'—';
 const labels={receptions:'Réceptions',total:'Total du match',rushing_yards:'Yards au sol',moneyline:'Vainqueur',spread:'Handicap',passing_yards:'Yards à la passe',receiving_yards:'Yards reçus',carries:'Courses',touchdowns:'Touchdowns'};
 const reasons={CONTEXT:'Contexte incomplet',STALE:'Prix périmé',NO_PAIR:'Paire absente ou incohérente',EARLY:'Avant H−24 h',LATE:'Après H−10 min',ALTERNATE:'Ligne secondaire',LOCKED:'Décision déjà fixée',CONTROL:'Marché témoin',UNAVAILABLE:'Indisponibilité',EDGE:'EV nette sous le seuil',GAME_LIMIT:'Limite du match',WEEK_LIMIT:'Limite hebdomadaire',CAPITAL:'Capital réservé',SIGNAL:'Seuil franchi'};
-const tile=(a,b,c,cls='')=>'<div class="tile"><small>'+a+'</small><b class="'+cls+'">'+b+'</b><small>'+c+'</small></div>';
 const cell=(a,b)=>'<div class="cell"><small>'+a+'</small><b>'+b+'</b></div>';
 const entry=(a,b)=>'<div class="between entry"><span>'+a+'</span><strong>'+b+'</strong></div>';
 const pill=(v,c='')=>'<span class="pill '+c+'">'+v+'</span>';
@@ -56,39 +209,16 @@ const game=key=>esc(key.split('_').slice(2).join(' @ '));
 const status=(a,ok)=>entry(a,pill(ok?'OBSERVÉ':'À VÉRIFIER',ok?'good':'warn'));
 const m=d.metrics;
 const early=/*EARLY:START*/null/*EARLY:END*/;
-const currentEarly=early?.head===d.head?early.early:null;
-$('summary').innerHTML=tile('Capital CONFIRMED',eur(d.balance[0]),m.positions+' positions · '+eur(d.balance[1])+' réservés','good')
- +tile('Capital EARLY',currentEarly?eur(currentEarly.balance[0]):'—',currentEarly?currentEarly.total.positions+' positions · '+eur(currentEarly.balance[1])+' réservés':'Relevé absent','warn')
- +tile('ROI net CONFIRMED',pct(m.roi),'Drawdown '+pct(m.dd)+' · '+m.resolved+' / '+m.decisions+' réglées¹')
- +tile('GP frais au relevé',d.fresh+' / 48',d.coverage+' matchs avec projections');
-function tick(){const lag=(Date.now()-Date.parse(d.at))/60000;$('clock').className=lag>45||lag<0?'warn':'meta';$('clock').textContent=(lag>45?'Retard · ':lag<0?'Horloge · ':'Relevé · ')+date(d.at)}
-tick();setInterval(tick,10000);
-if(location.protocol==='https:')setTimeout(()=>location.reload(),300000);
-$('provenance').textContent='¹ Décisions réglées, PASS compris. Cycle '+d.sequence+' · SHA-256 journal '+d.head.slice(0,16)+' · modèle '+d.model.slice(0,16);
-function chart(){
- const s=m.curve,lo=Math.min(...s)-1,hi=Math.max(...s)+1;
- const pts=s.map((v,i)=>[10+480*i/Math.max(1,s.length-1),108-96*(v-lo)/(hi-lo)]);
- const [x,y]=pts.at(-1);
- return '<svg class="chart" viewBox="0 0 500 120" preserveAspectRatio="none" role="img" aria-label="Bankroll à chaque règlement virtuel"><path d="M10 12H490M10 60H490M10 108H490" stroke="#29384e" stroke-dasharray="4 5"/><polyline fill="none" stroke="#57e8bf" stroke-width="2.5" points="'+pts.join(' ')+'"/><circle cx="'+x+'" cy="'+y+'" r="4" fill="#57e8bf"/></svg><div class="between meta"><span>Départ · 500 €</span><span>'+(s.length>1?s.length-1+' lots réglés':'Aucune position réglée')+'</span></div>';
-}
-function overview(){
- const priorities=d.markets.slice(0,3).map(k=>{
-  const rows=d.rows.filter(r=>r.market===k.market);
-  return '<article><div class="between"><h3>'+labels[k.market]+'</h3>'+pill(rows.length+' lignes')+'</div><div class="bar"><i style="width:'+100*k.games/48+'%"></i></div><small>'+k.games+'/48 matchs avec décision primaire · '+k.positions+' positions</small></article>';
- }).join('');
- const a=d.alerts.map(x=>'<p>'+esc(x)+'</p>').join('');
- return '<div class="grid"><section><div class="between"><h2>Capital virtuel</h2>'+pill('EUR','good')+'</div>'+chart()+'</section><section><h2>Qualité des prévisions</h2>'+entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece))+entry('CLV · '+m.clv_n+' clôtures',pct(m.clv))+'</section></div><div class="between bottom"><h2>Marchés prioritaires</h2><div class="row"><button data-tab="8">Early Market</button><button data-tab="7">Intelligence</button></div></div><div class="cards bottom">'+priorities+'</div><section><div class="between"><h3>Alertes techniques · '+d.alerts.length+'</h3><button data-tab="5">Voir les agents</button></div>'+(a?'<div class="strip">'+a+'</div>':'')+'<small>La couverture et la fraîcheur se rapportent au relevé affiché. Une mesure sans observations reste vide.</small></section>';
-}
 function card(r){
  const isTeam=['moneyline','spread'].includes(r.market), side=isTeam?(r.positive?'Domicile':'Extérieur'):(r.positive?'Plus':'Moins');
  const line=r.market==='moneyline'?'':(r.market==='spread'&&!r.positive?-r.line:r.line);
  const price=r.market_p==null?null:r.positive?r.market_p:1-r.market_p;
- return '<article><div class="between"><b>'+game(r.gid)+'</b>'+pill(esc(r.badge||r.action),r.action==='PAPER'?'good':'')+'</div><small>'+date(r.start)+'</small><h3 style="margin-top:10px">'+esc(r.player||labels[r.market])+'</h3><div>'+(r.player?labels[r.market]+' · ':'')+side+' '+line+'</div><div class="cells">'+cell(price==null?'Ridge':'Hybride',pct(r.p))+cell('Marché',pct(price))+cell('OUR FAIR',num(r.our_fair))+cell('Prix GP',num(r.price,3))+cell('EV nette',pct(r.ev))+cell('CLV',pct(r.close?.clv))+'</div><div class="entry"><span class="'+(r.reason==='STALE'?'warn':'meta')+'">'+esc(r.caption||reasons[r.reason])+'</span><br><small>Prix '+date(r.source)+'<br>Décision '+date(r.at)+'</small></div>'+(r.outcome?entry('Règlement',r.outcome.y===null?'Remboursé':r.action==='PAPER'?eur(r.outcome.profit):'PASS · évalué'):'')+(r.disclosure?'<p class="meta">'+esc(r.disclosure)+'</p>':'')+'</article>';
+ return '<article><div class="between"><b>'+game(r.gid)+'</b>'+pill(esc(r.badge||r.action),r.action==='PAPER'?'good':'')+'</div><small>'+date(r.start)+'</small><h3 style="margin-top:10px">'+esc(r.player||labels[r.market])+'</h3><div>'+(r.player?labels[r.market]+' · ':'')+side+' '+(line===''?'':lineText(line))+'</div><div class="cells">'+cell(price==null?'Ridge':'Hybride',pct(r.p))+cell('Marché',pct(price))+cell('OUR FAIR',num(r.our_fair))+cell('Prix GP',priceText(r.price))+cell('EV nette',pct(r.ev))+cell('CLV',pct(r.close?.clv))+'</div><div class="entry"><span class="'+(r.reason==='STALE'?'warn':'meta')+'">'+esc(r.caption||reasons[r.reason])+'</span><br><small>Prix '+date(r.source)+'<br>Décision '+date(r.at)+'</small></div>'+(r.outcome?entry('Règlement',r.outcome.y===null?'Remboursé':r.action==='PAPER'?eur(r.outcome.profit):'PASS · évalué'):'')+(r.disclosure?'<p class="meta">'+esc(r.disclosure)+'</p>':'')+'</article>';
 }
 function list(tab){
- const rows=tab===1?d.rows:tab===2?d.history.filter(x=>x.action==='PAPER'):d.history;
+ const rows=tab===1?d.rows:d.history;
  const sorted=[...rows];if(tab===1)sorted.sort((a,b)=>Object.keys(labels).indexOf(a.market)-Object.keys(labels).indexOf(b.market)||a.start.localeCompare(b.start));
- $('view').innerHTML='<div class="tools"><input type="search" aria-label="Recherche" placeholder="Joueur ou équipe"><select id="kind" aria-label="Marché"><option value="">Tous les marchés</option>'+Object.entries(labels).map(([v,k])=>'<option value="'+v+'">'+k+'</option>').join('')+'</select><select id="action" aria-label="Décision"><option value="">Toutes décisions</option><option>PASS</option><option>PAPER</option></select></div><p class="meta bottom">'+(tab===1?'Toutes les lignes du dernier relevé. EV après stress de 0,10 € par unité. Les lignes sans paire sont exploratoires.':tab===2?'Positions virtuelles ouvertes et réglées.':'Premières décisions admissibles figées, PASS compris. Les observations intermédiaires sont conservées dans le journal.')+'</p><p id="count" class="bottom"></p><div id="results" class="cards bottom"></div><button id="more">Afficher la suite</button>';
+ $('view').innerHTML='<div class="tools"><input type="search" aria-label="Recherche" placeholder="Joueur ou équipe"><select id="kind" aria-label="Marché"><option value="">Tous les marchés</option>'+Object.entries(labels).map(([v,k])=>'<option value="'+v+'">'+k+'</option>').join('')+'</select><select id="action" aria-label="Décision"><option value="">Toutes décisions</option><option>PASS</option><option>PAPER</option></select></div><p class="meta bottom">'+(tab===1?'Toutes les lignes du dernier relevé. EV après stress de 0,10 € par unité. Les lignes sans paire sont exploratoires.':'Premières décisions admissibles figées, PASS compris. Les observations intermédiaires sont conservées dans le journal.')+'</p><p id="count" class="bottom"></p><div id="results" class="cards bottom"></div><button id="more">Afficher la suite</button>';
  if(tab===3){
   $('view').insertAdjacentHTML('beforeend','<section><h2>Journal des relevés · 24 derniers cycles</h2><small>Les relevés successifs peuvent observer la même ligne. Seule la décision primaire entre dans les scores.</small>'+d.timeline.map(t=>'<details><summary>'+date(t.at)+' · '+(t.n-(t.reasons.SIGNAL||0))+' PASS · '+(t.reasons.SIGNAL||0)+' PAPER</summary>'+Object.entries(t.reasons).map(([v,n])=>entry(reasons[v],n)).join('')+'<small>SHA-256 · '+esc(t.digest)+'</small></details>').join('')+'</section>');
  }
@@ -109,7 +239,24 @@ function agents(){
  return '<div class="grid"><section><h2>Agents · données observées</h2>'+status('Calendrier NFL · '+d.calendar+'/48',d.calendar===48)+status('GP · '+d.raw+' sélections',d.fresh)+status('Pinnacle historique · '+num(src.pinnacle?.minutes,0)+' min',src.pinnacle?.fresh)+status('Carnets NFL · '+d.books.length+'/'+d.raw_books,d.books.length)+status('Statistiques NFL',src.stats)+status('Blessures · '+count('injuries'),count('injuries'))+status('Inactifs NFL confirmés · '+count('official'),count('official'))+status('Rôles · '+count('roles'),src.snaps&&count('roles'))+status('Météo · '+c.filter(x=>x.weather).length,c.some(x=>x.weather))+'</section><section><h2>Supervision</h2>'+entry('Inférence matchs · joueurs',d.rows.filter(r=>!r.player).length+' · '+d.rows.filter(r=>r.player).length)+entry('Risque · solde disponible',eur(d.balance[0]-d.balance[1]))+entry('Audit · échantillon',m.n)+entry('Journal · cycle',d.sequence)+entry('Sélections écartées',Object.values(d.rejected).reduce((a,b)=>a+b,0))+Object.entries(src).map(([k,v])=>'<div class="entry"><b>'+esc(k)+'</b><br><small>'+(v.latest||v.observed?date(v.latest||v.observed):'')+' · '+esc(v.sha256.slice(0,14))+'</small></div>').join('')+'</section></div><h2>Contexte avant match</h2><div class="cards">'+Object.entries(d.context).map(([id,x])=>'<article><h3>'+game(id)+'</h3><p class="meta">'+(x.weather?esc(x.weather.temperature+' °'+x.weather.unit+' · '+x.weather.wind+' · '+x.weather.text):'Prévision indisponible ou sans objet')+'</p>'+entry('Blessures signalées',Object.keys(x.injuries).length)+entry('Statut INA · nflverse',Object.keys(x.ina).length)+entry('Inactifs corroborés',Object.keys(x.official).length)+'<small>'+esc(Object.values(x.official).join(', '))+'</small><details><summary>Rôles et disponibilité</summary>'+Object.entries(x.roles).map(([pid,r])=>'<div class="entry">'+esc(r.name)+' · S'+esc(r.through)+' '+esc(x.injuries[pid]||'')+'<br><small>Δ cibles '+num(r.targets,1)+' · courses '+num(r.carries,1)+' · snaps '+num(r.snap_pp,1)+' pts</small></div>').join('')+'</details></article>').join('')+'</div>';
 }
 function books(){
- return '<p class="meta bottom">Polymarket · lecture seule. Profondeur au meilleur ask et coût moyen par part sur 10 pUSD, frais inclus. GP ne fournit pas de profondeur vérifiable.</p><div class="cards">'+(d.books.map(q=>'<article><h3>'+esc(q.question)+'</h3><p>'+esc(q.outcome)+'</p><div class="cells">'+cell('Ask',num(q.ask,3))+cell('Parts',num(q.ask_shares))+cell('Taux frais',pct(q.fee_rate))+cell('Coût net',num(q.net_at_10_pusd,4))+cell('Parts / 10',num(q.shares_at_10_pusd))+'</div><small>Carnet '+date(q.book_at_utc)+'<br>Lecture '+date(q.observed_at_utc)+'</small></article>').join('')||'<article>Aucun carnet NFL admissible au relevé.</article>')+'</div>';
+ return `<p class="meta bottom">Polymarket · lecture seule. Profondeur au meilleur ask et coût moyen par part sur 10 pUSD, frais inclus. GP ne fournit pas de profondeur vérifiable.</p>
+  <div class="cards bottom" id="books"></div><button id="nextBooks">Voir la suite</button>`;
+}
+function bookControls(){
+ let shown=0;
+ function more(){
+  const batch=d.books.slice(shown,shown+24);
+  $('books').insertAdjacentHTML('beforeend',batch.map(q=>`<article>
+   <h3>${esc(q.question)}</h3><p>${esc(q.outcome)}</p>
+   <div class="cells">${cell('Ask',num(q.ask,3))}${cell('Parts',num(q.ask_shares))}${cell('Taux frais',pct(q.fee_rate))}
+    ${cell('Coût net',num(q.net_at_10_pusd,4))}${cell('Parts / 10',num(q.shares_at_10_pusd))}</div>
+   <small>Carnet ${date(q.book_at_utc)}<br>Lecture ${date(q.observed_at_utc)}</small></article>`).join('')||empty('Aucun carnet NFL admissible au relevé.'));
+  shown+=batch.length;
+  $('nextBooks').hidden=shown>=d.books.length;
+  $('nextBooks').textContent=`Voir la suite · ${shown} / ${d.books.length}`;
+ }
+ $('nextBooks').onclick=more;
+ more();
 }
 const intel=/*INTEL:START*/null/*INTEL:END*/;
 const topics={injury:'Blessure',roster:'Effectif',role:'Rôle',tactics:'Tactique',quote:'Déclaration'};
@@ -171,7 +318,7 @@ function earlyControls(){
  if(!early.rows.length)$('emode').value='prices';
  function quote(r){
   const team=r.market==='moneyline'||r.market==='spread';
-  const describe=(title,q)=>'<div class="entry"><div class="between"><strong>'+title+'</strong><small>'+date(q.source)+'</small></div><p>'+ (r.market==='moneyline'?'':(team?'Handicap domicile ':'Ligne ')+esc(q.line)+' · ')+(team?'Domicile / extérieur':'Plus / moins')+'</p><b class="numeric">'+num(q.yes,4)+' / '+num(q.no,4)+'</b>'+(q.delayed?' '+pill('PÉRIMÉ À RÉCEPTION','warn'):q.market_p==null?' '+pill('NON ADMISSIBLE','warn'):'')+'</div>';
+  const describe=(title,q)=>'<div class="entry"><div class="between"><strong>'+title+'</strong><small>'+date(q.source)+'</small></div><p>'+ (r.market==='moneyline'?'':(team?'Handicap domicile ':'Ligne ')+lineText(q.line)+' · ')+(team?'Domicile / extérieur':'Plus / moins')+'</p><b class="numeric">'+num(q.yes,4)+' / '+num(q.no,4)+'</b>'+(q.delayed?' '+pill('PÉRIMÉ À RÉCEPTION','warn'):q.market_p==null?' '+pill('NON ADMISSIBLE','warn'):'')+'</div>';
   return '<article><div class="between"><b>'+game(r.gid)+'</b><small>'+labels[r.market]+'</small></div><p>'+esc(r.first.player)+'</p>'+describe('Premier relevé',r.first)+(r.paired&&r.first.source!==r.paired.source?describe('Première paire fraîche',r.paired):'')+(r.latest&&r.latest.source!==r.first.source&&r.latest.source!==r.paired?.source?describe('Dernier relevé frais',r.latest):'')+'</article>';
  }
  function signal(r){
@@ -267,10 +414,422 @@ function reviewControls(){
  };
  $('rgame').onchange=choose;choose();
 }
-const pages=['Desk','Projections','Positions','Journal','Performance','Agents','Carnets','INTELLIGENCE','EARLY MARKET','REVIEW'];
-$('nav').innerHTML=pages.map((name,i)=>'<button data-tab="'+i+'">'+name+'</button>').join('');
-function show(i){document.querySelectorAll('nav button').forEach((el,j)=>el.classList.toggle('active',i===j));if(i>=1&&i<=3)list(i);else $('view').innerHTML=[overview,null,null,null,performance,agents,books,intelligence,earlyMarket,reviewPanel][i]();$('summary').hidden=i>=7;$('summary').style.display=i>=7?'none':'';if(i===7)intelControls();if(i===8)earlyControls();if(i===9)reviewControls();document.querySelector('nav button.active').scrollIntoView({block:'nearest',inline:'nearest'})}
-document.addEventListener('click',e=>{const btn=e.target.closest('[data-tab]');if(btn){const i=Number(btn.dataset.tab);history.replaceState(null,'',i===9?'#review':i===8?'#early':i===7?'#intel':location.pathname+location.search);show(i)}});
-function openRoute(){show(location.hash.startsWith('#review')?9:location.hash.startsWith('#intel')?7:location.hash.startsWith('#early')?8:0)}
-window.addEventListener('hashchange',openRoute);openRoute();
+const icons={
+ tickets:'M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z M14 5v2m0 4v2m0 4v2',
+ watch:'M20 12a8 8 0 1 1-8-8M16 12a4 4 0 1 1-4-4M12 12 21 3m-4 0v4h4',
+ chart:'M4 20V12M10 20V8M16 20V4M22 20H2',
+ analysis:'M5 3h10l4 4v13H5z M14 3v5h5M9 12h6m-6 4h4',
+ clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',
+ shield:'M12 2 3 6v5q1 7 9 11 8-4 9-11V6z M8 12l3 3 5-6',
+ early:'M13 2 4 14h7l-1 8 10-13h-8z',
+ confirmed:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6',
+ down:'m6 9 6 6 6-6',right:'m9 6 6 6-6 6',back:'m10 5-7 7 7 7 M3 12h18',
+ intel:'M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0'
+};
+const icon=k=>`<svg class="ico ${k==='down'?'caret':''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[k]}"/></svg>`;
+const NA='—';
+const money=x=>x==null?NA:eur(x);
+const tone=x=>x==null?'muted':x>0?'good':x<0?'loss':'';
+const amount=x=>`<span class="${tone(x)} profit">${x>0?'+':''}${money(x)}</span>`;
+const tag=(text,color='')=>`<span class="tag ${color}">${esc(text)}</span>`;
+const walletName=book=>`<span class="walletName ${book.toLowerCase()}">${icon(book.toLowerCase())}${book} PAPER</span>`;
+const dayKey=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris'});
+const day=t=>t!=null&&Number.isFinite(Date.parse(t))?dayKey.format(new Date(t)):'';
+const today=()=>dayKey.format(new Date());
+const fmt=new Intl.NumberFormat('fr-FR',{maximumFractionDigits:12,minimumFractionDigits:2});
+const priceText=v=>Number.isFinite(v)?fmt.format(v):NA;
+const lineText=v=>Number.isFinite(v)?v.toLocaleString('fr-FR',{maximumFractionDigits:8}):NA;
+const fold=(label,content,open=false)=>`<details class="fold"${open?' open':''}><summary>${label}${icon('down')}</summary><div class="inner">${content}</div></details>`;
+const pick=(id,label,options,selected='')=>`<div class="pick"><select id="${id}" aria-label="${label}">${options.map(([value,name])=>`<option value="${esc(value)}"${value===selected?' selected':''}>${esc(name)}</option>`).join('')}</select>${icon('down')}</div>`;
+const empty=text=>`<section class="empty">${esc(text)}</section>`;
+const heading=(name,aside='')=>`<div class="heading"><h1>${name}</h1>${aside}</div>`;
+const linked=early?.head===d.head?early:null;
+const freshIntel=intel?.head===d.head?intel:null;
+const freshReview=review?.head===d.head?review:null;
+const wallets=[
+ {name:'EARLY',balance:linked?.early.balance,stats:linked?.early.total,records:linked?.rows},
+ {name:'CONFIRMED',balance:d.balance,stats:m,records:d.history}
+];
+// Only the two position ledgers can populate this list. Never append a quote or a REVIEW row.
+const decisions=wallets.flatMap(({name,records})=>(records||[]).map(row=>({...row,book:name})));
+const paper=decisions.filter(r=>r.action==='PAPER');
+const signals=decisions.filter(r=>r.action==='WATCH'||r.action==='PASS');
+const schedule=new Map();
+for(const r of [...d.rows,...decisions,...(freshIntel?.games||[])]){
+ if(r.start)schedule.set(r.gid,r.start);
+}
+for(const r of linked?.prices||[])if(!schedule.has(r.gid)&&r.first?.start)schedule.set(r.gid,r.first.start);
+const weekOf=gid=>gid.split('_').slice(0,2).join('_');
+function weekAt(dayOfPlay){
+ const ranges=new Map();
+ for(const [gid,start] of schedule){
+  const key=weekOf(gid),dt=day(start);
+  if(!dt)continue;
+  const [lo,hi]=ranges.get(key)||[dt,dt];
+  ranges.set(key,[lo<dt?lo:dt,hi>dt?hi:dt]);
+ }
+ const candidates=[...ranges].filter(([, [lo,hi]])=>lo<=dayOfPlay&&dayOfPlay<=hi);
+ return candidates.length===1?candidates[0][0]:null;
+}
+const currentWeek=weekAt(today());
+const weekLabel=currentWeek?'S'+currentWeek.split('_')[1]:'Semaine NFL';
+function tick(){
+ const age=(Date.now()-Date.parse(d.at))/60000;
+ const invalid=!Number.isFinite(age)||age<0;
+ const ageLabel=invalid?'Horloge à vérifier':age<1?'à l’instant':age<60?Math.floor(age)+' min':Math.floor(age/60)+' h '+Math.floor(age%60)+' min';
+ $('clock').className=invalid||age>45?'warn':'';
+ $('clock').innerHTML=icon('clock')+date(d.at)+' Paris · '+(age>45?'retard ':'')+ageLabel;
+}
+$('mode').innerHTML=icon('shield')+'Simulation seule';
+const noGP=!d.fresh||d.alerts.some(a=>a.includes('aucune ligne exploitable'));
+const staleGP=d.alerts.some(a=>a.includes('GP')&&a.includes('périmé'));
+$('gpStatus').textContent=noGP&&staleGP?'GP périmé':noGP?'GP indisponible':staleGP?'GP partiel':'Cycle '+d.sequence;
+$('gpStatus').className=noGP||staleGP?'warn':'';
+tick();setInterval(tick,10000);
+if(location.protocol==='https:')setTimeout(()=>location.reload(),300000);
+$('provenance').textContent='Cycle '+d.sequence+' · SHA-256 journal '+d.head.slice(0,16)+' · modèle '+d.model.slice(0,16);
+const teams={
+ ARI:'a72d4b',ATL:'b52b45',BAL:'6534ab',BUF:'1663bc',CAR:'008ac3',CHI:'344360',CIN:'fa6c26',CLE:'ee6b29',
+ DAL:'93a9bf',DEN:'f56c2e',DET:'1e89c5',GB:'f9bf39',HOU:'254164',IND:'ccd6e3',JAX:'168080',KC:'e13a47',
+ LA:'345bce',LAC:'339adb',LV:'a1b3c5',MIA:'12a49c',MIN:'7546ae',NE:'a6b8cf',NO:'c9b481',NYG:'3659a7',
+ NYJ:'168467',PHI:'138783',PIT:'393e4c',SEA:'375475',SF:'ceac7c',TB:'776567',TEN:'63a0de',WAS:'902e49'
+};
+function helmet(team){
+ const color=teams[team]||'536680';
+ return `<svg viewBox="0 0 44 38" aria-hidden="true" fill="none" stroke-linejoin="round">
+ <path d="M5 26C-3 10 9 2 19 2q17 0 19 18l-12 2-1 10-7 0-3-4z" fill="#${color}" stroke="#d7ecff" stroke-opacity=".5"/>
+ <path d="M5 23q10 3 20-6l12-1 1 4-12 2-1 9h-7l-3-4z" fill="#071325" opacity=".34"/>
+ <path d="M8 12q8-11 21-4" stroke="white" opacity=".42" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M25 25 41 24 39 35 27 33 21 26m12 0 1 8m-6-4 12-1" stroke="#afbed3" stroke-width="2"/>
+ <circle cx="21" cy="24" r="3" stroke="white" stroke-opacity=".68" stroke-width="1.5" fill="#142035"/></svg>`;
+}
+function matchup(r){
+ const [,wk,away,home]=r.gid.split('_');
+ return `<div class="match"><span class="helmets">${helmet(away)}${helmet(home)}</span><span>${esc(away)} <b>@</b> ${esc(home)}</span><time title="Coup d’envoi · S${esc(wk)} · Paris">${date(r.start)}</time></div>`;
+}
+function selection(r){
+ const team=['moneyline','spread'].includes(r.market);
+ const side=team?(r.positive?'Domicile':'Extérieur'):(r.positive?'Plus':'Moins');
+ const line=r.market==='spread'&&!r.positive&&r.line!=null?-r.line:r.line;
+ return `${esc(labels[r.market]||r.market)} · ${side} ${r.market==='moneyline'?'':lineText(line)}`;
+}
+// Index the displayed quotes without altering the source lists. No interpolation between lines.
+const priceKey=(r,player=r.player)=>JSON.stringify([r.gid,r.market,player,r.line,r.start]);
+const latestQuotes=new Map();
+function indexPrice(key,quote){
+ const entries=latestQuotes.get(key)||[];
+ entries.push(quote);
+ latestQuotes.set(key,entries);
+}
+for(const r of d.rows)indexPrice(priceKey(r),r);
+for(const record of linked?.prices||[]){
+ const q=record.latest;
+ if(q)indexPrice(priceKey({...record,...q}),q);
+}
+function lastQuote(r){
+ const at=Date.parse(r.source);
+ const choices=(latestQuotes.get(priceKey(r))||[]).filter(q=>
+  (!r.key||!q.key||q.key===r.key)&&Date.parse(q.source)>=at&&
+  (q.positive==null||q.positive===r.positive)
+ );
+ if(r.close?.source)choices.push(r.close);
+ if(!choices.length)return null;
+ const latest=choices.reduce((a,b)=>Date.parse(a.source)>Date.parse(b.source)?a:b);
+ const same=choices.filter(q=>q.source===latest.source);
+ const prices=new Set(same.map(q=>q.price??(r.positive?q.yes:q.no)));
+ if(prices.size!==1||!Number.isFinite([...prices][0]))return null;
+ return {value:[...prices][0],source:latest.source,stale:same.some(q=>q.reason==='STALE')};
+}
+function resultLabel(r){
+ if(!r.outcome)return tag(Date.parse(r.start)<=Date.parse(d.at)?'Non réglé':'En cours','blue');
+ if(r.outcome.y===null)return tag('Remboursé');
+ if(!Number.isFinite(r.outcome.profit))return tag('Réglé');
+ return r.outcome.profit>0?tag('Gagné','good'):r.outcome.profit<0?tag('Perdu','loss'):tag('Réglé');
+}
+function sportingResult(r){
+ const v=r.outcome?.evidence;
+ if(!v)return NA;
+ const score=v.away!=null&&v.home!=null?esc(v.away)+' – '+esc(v.home):'';
+ const stat=r.market==='touchdowns'?
+  [['rushing_tds','course'],['receiving_tds','réception'],['special_teams_tds','équipes spéciales']]
+   .filter(([k])=>v[k]!=null).map(([k,label])=>label+' '+esc(v[k])).join(', '):
+  v[r.market]==null?'':esc(labels[r.market])+' '+esc(v[r.market]);
+ return [stat,score].filter(Boolean).join(' · ')||NA;
+}
+function ticket(r){
+ const placed=r.action==='PAPER', watch=r.action==='WATCH', q=lastQuote(r);
+ const price=q?priceText(q.value):NA;
+ const observed=q||{value:r.price,source:r.source};
+ const later=q&&Date.parse(q.source)>Date.parse(r.source);
+ const risks=(r.risks||[]).map(k=>esc(riskText[k]||k)).join(' · ');
+ const details=placed?
+  entry('Entrée · Paris',date(r.at))+entry('Prix GP observé',date(r.source))+
+  entry('Dernière cote · même ligne',price)+
+  (q?entry(q.stale?'Relevé périmé':'Relevé historique',date(q.source)):'')+
+  entry('Cote de clôture',priceText(r.close?.price))+entry('CLV officielle',pct(r.close?.clv))+
+  entry('Résultat sportif',sportingResult(r))+entry('Règlement',date(r.outcome?.at))+
+  entry('Résultat net virtuel',amount(r.outcome?.profit)):
+  entry('Décision · Paris',date(r.at))+entry('Prix à la décision',priceText(r.price))+
+  entry('Collecte à la décision',date(r.source))+(r.buy_price!=null?entry('BUY PRICE',priceText(r.buy_price)):'');
+ const state=placed?resultLabel(r):tag(r.action,watch?'warn':'');
+ const caption=placed?walletName(r.book):`<span class="walletName ${r.book.toLowerCase()}">${r.book} · SANS MISE</span>`;
+ const subtitle=placed?`<span>Mise <b>10,00 €</b></span>`:`<span>${date(observed.source)}${q?.stale?' · périmé':''}</span>`;
+ return `<details class="ticket" data-gid="${esc(r.gid)}" data-book="${r.book}" data-action="${r.action}">
+  <summary>
+   <div class="between">${matchup(r)}${state}</div>
+   <div class="pickBody">
+    <div><strong>${r.player?esc(r.player):game(r.gid)}</strong><p class="selection">${selection(r)}</p></div>
+    <div class="odds"><small>${placed?'Entrée':later?'Dernière cote':'Au signal'}</small><b>${priceText(placed?r.price:observed.value)}</b></div>
+   </div>
+   ${placed?'':`<p class="reason">${esc(reasons[r.reason]||r.reason)}${r.locked?' · décision ultérieure enregistrée':''}</p>
+   <div class="between bottom">ASTRA ${pct(r.p)} · OUR FAIR ${num(r.our_fair)} <b class="${tone(r.ev)}">EV ${pct(r.ev)}</b></div>`}
+   <div class="between ticketFoot">${caption}<div class="row">${placed&&r.outcome?amount(r.outcome.profit):subtitle}${icon('down')}</div></div>
+  </summary>
+  <div class="breakdown">
+   <div class="cells">${cell('Proba ASTRA',pct(r.p))}${cell('OUR FAIR',num(r.our_fair))}${cell(placed?'EV à l’entrée':'EV du signal',pct(r.ev))}</div>
+   ${placed&&r.outcome?entry('Mise virtuelle','10,00 €'):''}${details}
+   ${r.suspended?'<p class="warn">Rencontre suspendue dans le registre EARLY</p>':''}
+   ${risks?`<p class="subtle">${risks}</p>`:''}
+   <button type="button" class="back" data-game="${esc(r.gid)}">Analyse du match ${icon('right')}</button>
+  </div>
+ </details>`;
+}
+// Group only posted amounts for presentation. No valuation of pending or unplayed signals.
+function posted(rows){
+ if(!rows.length||rows.some(r=>!Number.isFinite(r.outcome?.profit)))return null;
+ return rows.reduce((net,r)=>net+r.outcome.profit,0);
+}
+function counts(name){
+ const all=paper.filter(r=>r.book===name);
+ const done=all.filter(r=>r.outcome);
+ const wins=done.filter(r=>r.outcome.profit>0).length;
+ const losses=done.filter(r=>r.outcome.profit<0).length;
+ return {done,wins,losses,open:all.length-done.length};
+}
+function snapshot({name,balance,records}){
+ const head=walletName(name);
+ if(!records)return `<section class="wallet ${name.toLowerCase()}">${head}<p>Registre indisponible sur ce cycle.</p></section>`;
+ const {done,wins,losses,open}=counts(name);
+ const netDay=posted(done.filter(r=>day(r.outcome.at)===today()));
+ const netWeek=posted(done.filter(r=>weekOf(r.gid)===currentWeek));
+ return `<section class="wallet ${name.toLowerCase()}">${head}
+ <div class="figures"><b>${open}</b><span>en cours</span></div>
+ <div class="ledger">
+  <div><small>Exposition</small><b>${money(balance?.[1])}</b></div>
+  <div><small>Gagnés / perdus</small><b><span class="good">${wins}</span> / <span class="loss">${losses}</span></b></div>
+  <div><small>Net du jour</small>${amount(netDay)}</div>
+  <div><small>Net ${weekLabel}</small>${amount(netWeek)}</div>
+ </div></section>`;
+}
+function bets(){
+ const allOpen=paper.filter(x=>!x.outcome).length;
+ $('view').innerHTML=heading('Paris ASTRA',linked?tag(allOpen+' en cours','blue'):tag('EARLY indisponible'))+
+  `<div class="pair">${wallets.map(snapshot).join('')}</div>
+   <div class="subhead"><h2>Simulations</h2><small id="count" aria-live="polite"></small></div>
+   <div class="filters">
+    <label>Portefeuille${pick('book','Portefeuille',[['','Tous'],['EARLY','EARLY'],['CONFIRMED','CONFIRMED']])}</label>
+    <label>Statut${pick('state','Statut',[['','Tous'],['open','En cours'],['done','Terminés']])}</label>
+    <label>Coup d’envoi${pick('period','Période du coup d’envoi',[['','Historique'],['today','Aujourd’hui'],['week',currentWeek?'Week '+currentWeek.split('_')[1]:'Week NFL']])}</label>
+   </div>
+   <div id="positions" class="tickets"></div>
+   <p class="subtle pnl">Les simulations non réglées restent en cours. Dates des matchs à Paris. Net du jour selon les règlements, net de la semaine selon la Week NFL du match. Les filtres concernent uniquement les fiches.</p>`;
+ const sorted=[...paper].sort((a,b)=>Number(!!a.outcome)-Number(!!b.outcome)||
+  (a.outcome?Date.parse(b.outcome.at)-Date.parse(a.outcome.at):Date.parse(a.start)-Date.parse(b.start)));
+ function filter(){
+  const view=sorted.filter(r=>(!$('book').value||$('book').value===r.book)&&
+   (!$('state').value||($('state').value==='done')===!!r.outcome)&&
+   (!$('period').value||($('period').value==='today'?day(r.start)===today():weekOf(r.gid)===currentWeek)));
+  const warning=$('book').value==='EARLY'&&!linked?'Registre EARLY indisponible.':
+   $('period').value==='week'&&!currentWeek?'Week en cours indisponible pour ce relevé.':'';
+  $('count').textContent=warning?'Indisponible':view.length+' sur '+paper.length;
+  $('positions').innerHTML=view.map(ticket).join('')||empty(warning||'Aucune simulation pour cette sélection.');
+ }
+ for(const id of ['book','state','period'])$(id).onchange=filter;
+ filter();
+}
+function opportunities(){
+ $('view').innerHTML=heading('Opportunités',tag('Sans mise'))+
+  `<p class="subtle">Signaux archivés WATCH et PASS. La probabilité et l’EV restent celles de la décision. Les prix sont historiques.</p>
+   ${linked?'':'<p class="warn">Registre EARLY indisponible sur ce cycle.</p>'}
+   <div class="tools"><input type="search" id="findSignal" aria-label="Rechercher une opportunité" placeholder="Joueur ou équipe">
+   <select id="signalType" aria-label="Type de signal"><option value="">Tous les signaux</option><option>WATCH</option><option>PASS</option></select>
+   <select id="signalMarket" aria-label="Marché"><option value="">Tous les marchés</option>${Object.entries(labels).map(([v,n])=>`<option value="${v}">${n}</option>`).join('')}</select>
+   <select id="sort" aria-label="Trier par"><option value="kick">Coup d’envoi ↑</option><option value="game">Match A–Z</option><option value="ev">EV décroissante</option></select></div>
+   <p class="meta bottom" id="signalCount" aria-live="polite"></p><div id="signals" class="tickets"></div>
+   <button id="moreSignals">Voir la suite</button>`;
+ const order={
+  kick:(a,b)=>a.start.localeCompare(b.start)||a.gid.localeCompare(b.gid),
+  game:(a,b)=>game(a.gid).localeCompare(game(b.gid))||a.start.localeCompare(b.start),
+  ev:(a,b)=>(b.ev??-Infinity)-(a.ev??-Infinity)
+ };
+ let rows=[],shown=0;
+ function more(){
+  const batch=rows.slice(shown,shown+24);
+  $('signals').insertAdjacentHTML('beforeend',batch.map(ticket).join(''));
+  shown+=batch.length;
+  $('moreSignals').hidden=shown>=rows.length;
+  $('signalCount').textContent=shown+' sur '+rows.length+' signaux';
+ }
+ function apply(){
+  const q=$('findSignal').value.trim().toLowerCase();
+  rows=signals.filter(r=>(!$('signalType').value||$('signalType').value===r.action)&&
+   (!$('signalMarket').value||$('signalMarket').value===r.market)&&
+   (r.player+' '+r.gid+' '+r.book).toLowerCase().includes(q)).sort(order[$('sort').value]);
+  shown=0;
+  $('signals').innerHTML=rows.length?'':empty('Aucun signal pour ces filtres.');
+  more();
+ }
+ for(const id of ['signalType','signalMarket','findSignal','sort'])$(id).oninput=apply;
+ $('moreSignals').onclick=more;
+ apply();
+}
+function curve(stats,name){
+ const s=stats.curve;
+ if(!s?.length||!s.every(Number.isFinite))return empty('Courbe indisponible.');
+ const lo=Math.min(...s)-1,hi=Math.max(...s)+1;
+ const pts=s.map((v,i)=>[9+462*i/Math.max(1,s.length-1),94-84*(v-lo)/(hi-lo)]);
+ const [x,y]=pts.at(-1),delta=s.at(-1)-s[0];
+ const color=delta<0?'var(--loss)':delta>0?'var(--green)':'var(--accent)';
+ return `<svg class="spark" viewBox="0 0 480 105" role="img" aria-label="Capital ${name} après règlements, en euros. ${s.map(v=>num(v)).join(' puis ')}">
+   <path d="M9 10H471 M9 52H471 M9 94H471" stroke="#384c62" stroke-dasharray="4 6"/>
+   <polyline points="${pts.join(' ')}" fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round"/>
+   <circle cx="${x}" cy="${y}" r="5" fill="${color}"/>
+   ${s.length===1?'<text x="240" y="40" fill="#c6d6e8" font-size="18" text-anchor="middle">Aucun règlement</text>':''}
+  </svg><div class="between meta"><span>Départ · ${money(s[0])}</span><span>${s.length-1} ${s.length>2?'lots réglés':'lot réglé'}</span></div>`;
+}
+function walletDetail({name,balance,stats}){
+ const head=walletName(name);
+ if(!stats)return `<section class="wallet ${name.toLowerCase()}">${head}<p>Registre indisponible.</p></section>`;
+ const {done,wins,losses,open}=counts(name);
+ const graded=stats.graded??linked?.confirmed.total.graded??(wins+losses);
+ const rate=graded?`${wins} sur ${graded}`:NA;
+ const figure=(label,value)=>`<div><small>${label}</small><b>${value}</b></div>`;
+ return `<section class="wallet ${name.toLowerCase()}">${head}
+  <div class="figures"><b>${money(balance[0])}</b><small>Capital virtuel</small></div>
+  <div class="ledger">
+   ${figure('Exposition',money(balance[1]))}${figure('Résultat net',amount(posted(done)))}
+   ${figure('ROI net',`<span class="${tone(stats.roi)}">${pct(stats.roi)}</span>`)}
+   ${figure('CLV moyenne',`<span class="${tone(stats.clv)}">${pct(stats.clv)}</span>`)}
+   ${figure('Simulations',stats.positions)}${figure('En cours',open)}
+   ${figure('Réussite',rate)}${figure('Clôtures',stats.clv_n)}
+  </div>${curve(stats,name)}</section>`;
+}
+function portfolios(){
+ $('view').innerHTML=heading('Performances')+
+  `<div class="pair performance">${wallets.map(walletDetail).join('')}</div>
+  <p class="subtle pnl">Comptes virtuels indépendants. Réussite et ROI sur les simulations réglées hors remboursements. Un tiret indique une donnée indisponible.</p>`+
+  fold('Marchés CONFIRMED et calibration',performance())+
+  (linked?fold('Comparaison par délai avant le match',`<div class="pair">${comparison('EARLY PAPER',linked.early)}${comparison('CONFIRMED PAPER',linked.confirmed)}</div>`):'')+
+  fold('Qualité des prévisions CONFIRMED',entry('Brier · modèle / marché',num(m.brier,3)+' / '+num(m.reference.brier,3))+entry('Log Loss',num(m.loss,3))+entry('Calibration · ECE',pct(m.ece)))+
+  `<button class="choice" data-go="review">${icon('analysis')}REVIEW · Bilan après-match${icon('right')}</button>`;
+}
+const secondary={
+ intel:['Intelligence','intel',7],review:['REVIEW · Après-match','analysis',9],
+ early:['Registre EARLY','early',8],projections:['Projections','watch',1],
+ journal:['Journal CONFIRMED','tickets',3],agents:['Agents et alertes','confirmed',5],carnets:['Carnets Polymarket','chart',6]
+};
+const choice=(slug,title,symbol)=>`<button class="choice" data-go="${slug}">${icon(symbol)}<span>${title}</span>${icon('right')}</button>`;
+function analyses(gid){
+ const matches=[...schedule].sort((a,b)=>a[1].localeCompare(b[1]));
+ const next=matches.find(([,t])=>Date.parse(t)>=Date.parse(d.at))||matches.at(-1);
+ const selected=schedule.has(gid)?gid:next?.[0];
+ $('view').innerHTML=heading('Analyses')+
+  (matches.length?pick('fixture','Rencontre',matches.map(([id,t])=>[id,`${game(id)} · ${date(t)}`]),selected):'')+
+  '<div id="gameReport"></div><h2>Vues détaillées</h2><div class="choices">'+
+  Object.entries(secondary).map(([k,[title,symbol]])=>choice(k,title,symbol)).join('')+'</div>';
+ if(!$('fixture'))return;
+ function display(){
+  const id=$('fixture').value;
+  const rows=d.rows.filter(r=>r.gid===id);
+  const primary=decisions.filter(r=>r.gid===id);
+  const prices=(linked?.prices||[]).filter(r=>r.gid===id);
+  const info=freshIntel?.games.find(g=>g.gid===id);
+  const context=d.context[id];
+  const idx=freshReview?.games.findIndex(g=>g.gid===id)??-1;
+  const items=info?.items||[];
+  const line=(q,team)=>`<div class="entry">${date(q.source)} · ${lineText(q.line)}<br>${team?'Domicile / extérieur':'Plus / moins'} · ${priceText(q.yes)} / ${priceText(q.no)}${q.delayed?' · périmé':''}</div>`;
+  const history=prices.map(p=>{
+   const team=['spread','moneyline'].includes(p.market);
+   const times=[p.first,p.paired,p.latest].filter(Boolean);
+   return `<details><summary>${esc(p.first.player)} · ${esc(labels[p.market])}</summary>`+
+    times.filter((q,j)=>times.findIndex(v=>v.source===q.source)===j).map(q=>line(q,team)).join('')+'</details>';
+  }).join('');
+  const markets=Object.entries(labels).filter(([k])=>rows.some(r=>r.market===k));
+  const projectionGroups=markets.map(([k,label])=>{
+   const contracts=rows.filter(r=>r.market===k);
+   return fold(label+' · '+contracts.length,contracts.map(r=>`<div class="entry">
+    <strong>${esc(r.player)} ${selection(r)}</strong><br>
+    GP ${priceText(r.price)} · ASTRA ${pct(r.p)} · EV ${pct(r.ev)}<br>
+    <small>${esc(reasons[r.reason]||r.reason)} · ${date(r.source)}</small></div>`).join(''));
+  }).join('');
+  const wx=context?.weather;
+  $('gameReport').innerHTML=`<section class="bottom" style="margin-top:14px">
+   ${matchup({gid:id,start:schedule.get(id)})}
+   <p class="meta pnl">Semaine NFL ${esc(id.split('_')[1])} · ${rows.length} projections au relevé</p></section>`+
+   (idx>=0?choice('review-'+id,'Consulter la revue du match','analysis'):'')+
+   fold('Contexte et INTELLIGENCE',`<p>${wx?esc(wx.temperature+' °'+wx.unit+' · '+wx.wind+' · '+wx.text):'Météo indisponible ou sans objet'}</p>`+
+    (info?`<div class="recap">${info.highlights.map(t=>`<p>${esc(t)}</p>`).join('')}<p class="meta">${esc(info.warnings.join(' · '))}</p></div>`+
+     items.slice(0,2).map(headline).join('')+choice('intel-'+id,'Tous les articles et sources','intel'):'<p class="meta">Aucun bulletin disponible pour ce match.</p>'))+
+   fold('Marchés et projections · '+markets.length,projectionGroups||empty('Aucune projection pour ce match au dernier relevé.'))+
+   fold('Décisions et motifs · '+primary.length,primary.map(r=>`<div class="entry">
+    <div class="between"><b>${esc(r.player)||game(id)}</b>${tag(r.book+' · '+r.action,r.action==='WATCH'?'warn':r.action==='PAPER'?'blue':'')}</div>
+    ${selection(r)} · ${priceText(r.price)}<br>ASTRA ${pct(r.p)} · EV ${pct(r.ev)}<br>
+    <small>${date(r.at)} · ${esc(reasons[r.reason]||r.reason)}</small></div>`).join('')||empty('Aucune décision disponible.'))+
+   fold('Lignes et prix · '+prices.length,prices.length?
+    '<p class="meta">Premier relevé, première paire et dernier relevé frais lorsqu’ils sont distincts. Handicaps du domicile. Ces observations ne sont pas des clôtures.</p>'+history:empty('Historique indisponible.'));
+ }
+ $('fixture').onchange=()=>{
+  history.replaceState(null,'','#analyses-'+$('fixture').value);
+  display();
+ };
+ display();
+}
+const tabs=[
+ ['paris','Paris ASTRA','tickets',0],['opportunites','Opportunités','watch',10],
+ ['performances','Performances','chart',4],['analyses','Analyses','analysis',11]
+];
+function openRoute(){
+ const [slug,gid]=location.hash.slice(1).split('-');
+ const detail=Object.hasOwn(secondary,slug)?secondary[slug]:null;
+ const active=detail?'analyses':tabs.find(([name])=>name===slug)?.[0]||'paris';
+ for(const [name,,,id] of tabs){
+  const btn=$('nav').querySelector(`[data-go="${name}"]`);
+  const current=active===name;
+  btn.classList.toggle('active',current);
+  btn.dataset.tab=current&&detail?detail[2]:id;
+  if(current)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');
+ }
+ if(!detail){
+  ({paris:bets,opportunites:opportunities,performances:portfolios,analyses})[active](gid);
+ }else{
+  if(slug==='journal'||slug==='projections')list(detail[2]);
+  else $('view').innerHTML=({agents,early:earlyMarket,intel:intelligence,carnets:books,review:reviewPanel})[slug]();
+  $('view').insertAdjacentHTML('afterbegin',`<button class="back" data-go="${schedule.has(gid)?'analyses-'+esc(gid):'analyses'}">${icon('back')}Analyses</button>`+heading(detail[0]));
+  if(slug==='agents'){
+   const alerts=fold('Alertes techniques · '+d.alerts.length,d.alerts.map(x=>`<p>${esc(x)}</p>`).join('')||'Aucune alerte',true);
+   const coverage=entry('Matchs avec prix GP frais au relevé',d.fresh+' / 48')+entry('Matchs avec projections',d.coverage);
+   const priorities=d.markets.slice(0,3).map(k=>entry(esc(labels[k.market]),d.rows.filter(r=>r.market===k.market).length+' lignes · '+k.games+'/48 matchs · '+k.positions+' positions')).join('');
+   $('view').querySelector('.heading').insertAdjacentHTML('afterend',alerts+fold('Marchés prioritaires',coverage+priorities));
+  }
+  if(slug==='carnets')bookControls();
+  if(slug==='intel')intelControls();
+  if(slug==='early')earlyControls();
+  if(slug==='review'){
+   const idx=freshReview?.games.findIndex(g=>g.gid===gid)??-1;
+   if(idx>=0&&$('rgame'))$('rgame').value='g'+idx;
+   reviewControls();
+  }
+ }
+ window.scrollTo(0,0);
+}
+$('nav').innerHTML=tabs.map(([slug,name,k])=>`<button data-go="${slug}">${icon(k)}${name}</button>`).join('');
+document.addEventListener('click',event=>{
+ const btn=event.target.closest('button[data-go],button[data-game]');
+ if(!btn)return;
+ const target=btn.dataset.go||'analyses-'+btn.dataset.game;
+ if(location.hash==='#'+target)openRoute();
+ else location.hash=target;
+});
+window.addEventListener('hashchange',openRoute);
+openRoute();
 </script></body></html>

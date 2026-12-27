@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-27T01:30:01.172307+00:00",
+  "observed_at": "2026-12-27T02:29:06.896097+00:00",
   "expected_events": 26,
   "successful_events": 26,
   "events": [
@@ -30,13 +30,13 @@
     {
       "event_id": 17114794,
       "match": "MIA Dolphins vs. LA Chargers",
-      "prop_selections": 1619,
+      "prop_selections": 1646,
       "players": 52,
-      "prop_markets": 585,
+      "prop_markets": 598,
       "main_selections": 102,
-      "raw_child_markets": 743,
-      "raw_named_child_markets": 709,
-      "raw_odds": 3042,
+      "raw_child_markets": 760,
+      "raw_named_child_markets": 726,
+      "raw_odds": 3076,
       "props_status": "PARSED"
     },
     {
@@ -48,7 +48,7 @@
       "main_selections": 102,
       "raw_child_markets": 729,
       "raw_named_child_markets": 690,
-      "raw_odds": 3118,
+      "raw_odds": 3123,
       "props_status": "PARSED"
     },
     {
@@ -108,7 +108,7 @@
       "main_selections": 102,
       "raw_child_markets": 745,
       "raw_named_child_markets": 685,
-      "raw_odds": 3250,
+      "raw_odds": 3246,
       "props_status": "PARSED"
     },
     {
@@ -129,10 +129,10 @@
       "prop_selections": 0,
       "players": 0,
       "prop_markets": 0,
-      "main_selections": 54,
+      "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 108,
+      "raw_odds": 12,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -153,10 +153,10 @@
       "prop_selections": 0,
       "players": 0,
       "prop_markets": 0,
-      "main_selections": 2,
+      "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 2,
+      "raw_odds": 12,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -316,8 +316,8 @@
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 16203,
-  "main_contracts": 1138,
+  "props": 16230,
+  "main_contracts": 1094,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

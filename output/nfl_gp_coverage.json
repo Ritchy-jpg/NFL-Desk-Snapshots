@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-27T20:40:52.716160+00:00",
+  "observed_at": "2026-12-27T20:45:00.877757+00:00",
   "expected_events": 4,
   "successful_events": 4,
   "events": [
     {
       "event_id": 17114921,
       "match": "LV Raiders vs. TEN Titans",
-      "prop_selections": 1689,
+      "prop_selections": 1690,
       "players": 53,
       "prop_markets": 534,
       "main_selections": 102,
       "raw_child_markets": 693,
       "raw_named_child_markets": 641,
-      "raw_odds": 3234,
+      "raw_odds": 3235,
       "props_status": "PARSED"
     },
     {
@@ -22,9 +22,9 @@
       "players": 50,
       "prop_markets": 586,
       "main_selections": 102,
-      "raw_child_markets": 766,
+      "raw_child_markets": 764,
       "raw_named_child_markets": 702,
-      "raw_odds": 3321,
+      "raw_odds": 3319,
       "props_status": "PARSED"
     },
     {
@@ -52,7 +52,7 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 6760,
+  "props": 6761,
   "main_contracts": 408,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

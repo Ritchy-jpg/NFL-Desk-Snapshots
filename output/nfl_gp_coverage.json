@@ -1,30 +1,18 @@
 {
-  "observed_at": "2026-12-28T00:57:20.204772+00:00",
-  "expected_events": 18,
-  "successful_events": 18,
+  "observed_at": "2026-12-28T07:59:04.901009+00:00",
+  "expected_events": 17,
+  "successful_events": 17,
   "events": [
-    {
-      "event_id": 17115098,
-      "match": "DAL Cowboys vs. JAX Jaguars",
-      "prop_selections": 1762,
-      "players": 53,
-      "prop_markets": 595,
-      "main_selections": 102,
-      "raw_child_markets": 774,
-      "raw_named_child_markets": 714,
-      "raw_odds": 3363,
-      "props_status": "PARSED"
-    },
     {
       "event_id": 17115123,
       "match": "DET Lions vs. NY Giants",
-      "prop_selections": 1542,
+      "prop_selections": 1550,
       "players": 44,
-      "prop_markets": 500,
+      "prop_markets": 503,
       "main_selections": 102,
-      "raw_child_markets": 615,
-      "raw_named_child_markets": 605,
-      "raw_odds": 2913,
+      "raw_child_markets": 618,
+      "raw_named_child_markets": 608,
+      "raw_odds": 2974,
       "props_status": "PARSED"
     },
     {
@@ -36,7 +24,7 @@
       "main_selections": 6,
       "raw_child_markets": 0,
       "raw_named_child_markets": 0,
-      "raw_odds": 12,
+      "raw_odds": 46,
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     },
     {
@@ -220,8 +208,8 @@
       "props_status": "NO_PLAYER_CHILD_MARKETS_RETURNED"
     }
   ],
-  "props": 3304,
-  "main_contracts": 296,
+  "props": 1550,
+  "main_contracts": 194,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

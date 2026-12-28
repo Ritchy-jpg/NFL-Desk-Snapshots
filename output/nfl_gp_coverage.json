@@ -1,42 +1,18 @@
 {
-  "observed_at": "2026-12-27T20:59:32.842452+00:00",
-  "expected_events": 4,
-  "successful_events": 4,
+  "observed_at": "2026-12-28T00:20:57.339375+00:00",
+  "expected_events": 2,
+  "successful_events": 2,
   "events": [
-    {
-      "event_id": 17114921,
-      "match": "LV Raiders vs. TEN Titans",
-      "prop_selections": 1692,
-      "players": 53,
-      "prop_markets": 534,
-      "main_selections": 102,
-      "raw_child_markets": 693,
-      "raw_named_child_markets": 641,
-      "raw_odds": 3215,
-      "props_status": "PARSED"
-    },
-    {
-      "event_id": 17115000,
-      "match": "KC Chiefs vs. SF 49ers",
-      "prop_selections": 1762,
-      "players": 50,
-      "prop_markets": 586,
-      "main_selections": 102,
-      "raw_child_markets": 765,
-      "raw_named_child_markets": 702,
-      "raw_odds": 3322,
-      "props_status": "PARSED"
-    },
     {
       "event_id": 17115098,
       "match": "DAL Cowboys vs. JAX Jaguars",
-      "prop_selections": 1780,
-      "players": 54,
-      "prop_markets": 603,
+      "prop_selections": 1769,
+      "players": 53,
+      "prop_markets": 595,
       "main_selections": 102,
-      "raw_child_markets": 783,
-      "raw_named_child_markets": 723,
-      "raw_odds": 3387,
+      "raw_child_markets": 775,
+      "raw_named_child_markets": 715,
+      "raw_odds": 3377,
       "props_status": "PARSED"
     },
     {
@@ -52,8 +28,8 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 6764,
-  "main_contracts": 408,
+  "props": 3299,
+  "main_contracts": 204,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }

@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T09:59:34.825514+00:00",
+  "observed_at": "2026-12-29T10:53:18.420511+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
@@ -12,31 +12,31 @@
       "main_selections": 102,
       "raw_child_markets": 585,
       "raw_named_child_markets": 560,
-      "raw_odds": 2657,
+      "raw_odds": 2592,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115336,
       "match": "JAX Jaguars vs. WAS Commanders",
-      "prop_selections": 630,
+      "prop_selections": 631,
       "players": 25,
       "prop_markets": 222,
       "main_selections": 102,
       "raw_child_markets": 306,
       "raw_named_child_markets": 281,
-      "raw_odds": 1545,
+      "raw_odds": 1547,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115201,
       "match": "LA Chargers vs. KC Chiefs",
-      "prop_selections": 750,
-      "players": 25,
-      "prop_markets": 243,
+      "prop_selections": 751,
+      "players": 26,
+      "prop_markets": 244,
       "main_selections": 102,
-      "raw_child_markets": 360,
-      "raw_named_child_markets": 307,
-      "raw_odds": 1875,
+      "raw_child_markets": 362,
+      "raw_named_child_markets": 309,
+      "raw_odds": 1877,
       "props_status": "PARSED"
     },
     {
@@ -196,7 +196,7 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 4629,
+  "props": 4631,
   "main_contracts": 576,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

@@ -1,0 +1,9 @@
+{
+  "name": "astra-nfl-observe-7d",
+  "main": "observer.mjs",
+  "compatibility_date": "2026-03-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["4,14,24,34,44,54 * * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "astra-nfl-mesures-7d" }]
+}

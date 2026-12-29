@@ -156,11 +156,26 @@ async function ready(db) {
   await db.batch([...DDL,'CREATE TABLE astra_observation_e7907c15 (version INTEGER)'].map(s=>db.prepare(s)));
 }
 
+// Cron selects a UTC minute. Keep the actual start and finish times for the
+// latency calculation, including any seconds within the scheduled minute.
+function scheduledSlot(controller, fired) {
+  const {cron, scheduledTime} = controller;
+  check(typeof cron === 'string' && cron.trim().replace(/\s+/g, ' ') === CRON, 'cron_expression');
+  check(Number.isSafeInteger(scheduledTime) && scheduledTime > 0 &&
+    scheduledTime <= fired, 'cron_timestamp');
+  const slot = Math.floor(scheduledTime / MIN) * MIN;
+  check(slot % PERIOD === 4 * MIN, 'cron_minute');
+  return slot;
+}
+
 async function observe(controller, db) {
-  const fired = Date.now(), slot = controller.scheduledTime;
-  check(controller.cron === CRON && Number.isSafeInteger(slot) && slot%PERIOD===4*MIN &&
-    fired>=slot, 'clock');
-  await ready(db);
+  const fired = Date.now(), slot = scheduledSlot(controller, fired);
+  try {
+    await ready(db);
+  } catch (error) {
+    if (error instanceof Stop) throw error;
+    throw new Stop('d1_initialisation');
+  }
   const query = (sql, ...args) => db.prepare(sql).bind(...args);
   let start = await db.prepare('SELECT premier_creneau FROM phase WHERE id=1').first('premier_creneau');
   if (start == null) {
@@ -202,7 +217,12 @@ async function observe(controller, db) {
 
 export default {
   async scheduled(controller, env) {
-    const status = await observe(controller,env.DB);
-    console.log('NFL observation',status);
+    try {
+      const status = await observe(controller,env.DB);
+      console.log('NFL observation',status);
+    } catch (error) {
+      // Only fixed codes leave this module, never a remote error body.
+      throw new Error('NFL observation: ' + (error instanceof Stop ? error.message : 'd1_operation'));
+    }
   }
 };

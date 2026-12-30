@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-30T10:56:48.177298+00:00",
+  "observed_at": "2026-12-30T11:47:07.410860+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 17115149,
       "match": "CIN Bengals vs. BAL Ravens",
-      "prop_selections": 1400,
+      "prop_selections": 1403,
       "players": 31,
       "prop_markets": 471,
       "main_selections": 102,
       "raw_child_markets": 601,
       "raw_named_child_markets": 576,
-      "raw_odds": 2701,
+      "raw_odds": 2704,
       "props_status": "PARSED"
     },
     {
@@ -78,13 +78,13 @@
     {
       "event_id": 17115362,
       "match": "DAL Cowboys vs. NY Giants",
-      "prop_selections": 233,
+      "prop_selections": 234,
       "players": 22,
       "prop_markets": 60,
       "main_selections": 102,
       "raw_child_markets": 107,
       "raw_named_child_markets": 101,
-      "raw_odds": 935,
+      "raw_odds": 936,
       "props_status": "PARSED"
     },
     {
@@ -174,29 +174,29 @@
     {
       "event_id": 17115193,
       "match": "NE Patriots vs. DEN Broncos",
-      "prop_selections": 740,
+      "prop_selections": 739,
       "players": 26,
       "prop_markets": 247,
       "main_selections": 102,
       "raw_child_markets": 359,
       "raw_named_child_markets": 314,
-      "raw_odds": 1783,
+      "raw_odds": 1782,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115423,
       "match": "GB Packers vs. HOU Texans",
-      "prop_selections": 481,
+      "prop_selections": 482,
       "players": 17,
       "prop_markets": 124,
       "main_selections": 70,
       "raw_child_markets": 207,
       "raw_named_child_markets": 162,
-      "raw_odds": 1387,
+      "raw_odds": 1396,
       "props_status": "PARSED"
     }
   ],
-  "props": 8866,
+  "props": 8870,
   "main_contracts": 1600,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

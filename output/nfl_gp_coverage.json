@@ -1,18 +1,18 @@
 {
-  "observed_at": "2026-12-30T07:53:49.798555+00:00",
+  "observed_at": "2026-12-30T10:56:48.177298+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 17115149,
       "match": "CIN Bengals vs. BAL Ravens",
-      "prop_selections": 1405,
+      "prop_selections": 1400,
       "players": 31,
       "prop_markets": 471,
       "main_selections": 102,
       "raw_child_markets": 601,
       "raw_named_child_markets": 576,
-      "raw_odds": 2710,
+      "raw_odds": 2701,
       "props_status": "PARSED"
     },
     {
@@ -36,7 +36,7 @@
       "main_selections": 102,
       "raw_child_markets": 359,
       "raw_named_child_markets": 306,
-      "raw_odds": 1897,
+      "raw_odds": 1893,
       "props_status": "PARSED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 102,
       "raw_child_markets": 107,
       "raw_named_child_markets": 101,
-      "raw_odds": 937,
+      "raw_odds": 935,
       "props_status": "PARSED"
     },
     {
@@ -102,13 +102,13 @@
     {
       "event_id": 17115377,
       "match": "NY Jets vs. MIN Vikings",
-      "prop_selections": 631,
+      "prop_selections": 632,
       "players": 25,
       "prop_markets": 211,
       "main_selections": 102,
       "raw_child_markets": 299,
       "raw_named_child_markets": 269,
-      "raw_odds": 1526,
+      "raw_odds": 1529,
       "props_status": "PARSED"
     },
     {
@@ -132,7 +132,7 @@
       "main_selections": 102,
       "raw_child_markets": 217,
       "raw_named_child_markets": 217,
-      "raw_odds": 919,
+      "raw_odds": 917,
       "props_status": "PARSED"
     },
     {
@@ -144,7 +144,7 @@
       "main_selections": 102,
       "raw_child_markets": 232,
       "raw_named_child_markets": 232,
-      "raw_odds": 945,
+      "raw_odds": 949,
       "props_status": "PARSED"
     },
     {
@@ -168,19 +168,19 @@
       "main_selections": 102,
       "raw_child_markets": 162,
       "raw_named_child_markets": 162,
-      "raw_odds": 713,
+      "raw_odds": 743,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115193,
       "match": "NE Patriots vs. DEN Broncos",
-      "prop_selections": 741,
+      "prop_selections": 740,
       "players": 26,
       "prop_markets": 247,
       "main_selections": 102,
       "raw_child_markets": 359,
       "raw_named_child_markets": 314,
-      "raw_odds": 1771,
+      "raw_odds": 1783,
       "props_status": "PARSED"
     },
     {
@@ -196,7 +196,7 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 8871,
+  "props": 8866,
   "main_contracts": 1600,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

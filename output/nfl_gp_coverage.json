@@ -1,42 +1,42 @@
 {
-  "observed_at": "2026-12-31T02:38:24.775493+00:00",
+  "observed_at": "2026-12-31T07:54:32.556989+00:00",
   "expected_events": 16,
   "successful_events": 16,
   "events": [
     {
       "event_id": 17115149,
       "match": "CIN Bengals vs. BAL Ravens",
-      "prop_selections": 1643,
+      "prop_selections": 1632,
       "players": 44,
-      "prop_markets": 555,
+      "prop_markets": 553,
       "main_selections": 102,
-      "raw_child_markets": 721,
-      "raw_named_child_markets": 672,
-      "raw_odds": 3077,
+      "raw_child_markets": 719,
+      "raw_named_child_markets": 669,
+      "raw_odds": 3091,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115336,
       "match": "JAX Jaguars vs. WAS Commanders",
-      "prop_selections": 1330,
+      "prop_selections": 1350,
       "players": 36,
-      "prop_markets": 463,
+      "prop_markets": 476,
       "main_selections": 102,
-      "raw_child_markets": 590,
-      "raw_named_child_markets": 565,
-      "raw_odds": 2563,
+      "raw_child_markets": 607,
+      "raw_named_child_markets": 582,
+      "raw_odds": 2588,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115201,
       "match": "LA Chargers vs. KC Chiefs",
-      "prop_selections": 1381,
+      "prop_selections": 1383,
       "players": 25,
       "prop_markets": 448,
       "main_selections": 102,
       "raw_child_markets": 604,
       "raw_named_child_markets": 551,
-      "raw_odds": 2769,
+      "raw_odds": 2788,
       "props_status": "PARSED"
     },
     {
@@ -54,49 +54,49 @@
     {
       "event_id": 17115396,
       "match": "CAR Panthers vs. SEA Seahawks",
-      "prop_selections": 597,
-      "players": 26,
-      "prop_markets": 212,
+      "prop_selections": 596,
+      "players": 25,
+      "prop_markets": 211,
       "main_selections": 102,
-      "raw_child_markets": 287,
-      "raw_named_child_markets": 267,
-      "raw_odds": 1627,
+      "raw_child_markets": 285,
+      "raw_named_child_markets": 265,
+      "raw_odds": 1625,
       "props_status": "PARSED"
     },
     {
       "event_id": 17176458,
       "match": "CLE Browns vs. IND Colts",
-      "prop_selections": 748,
+      "prop_selections": 747,
       "players": 25,
       "prop_markets": 246,
       "main_selections": 102,
       "raw_child_markets": 350,
       "raw_named_child_markets": 311,
-      "raw_odds": 1791,
+      "raw_odds": 1790,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115362,
       "match": "DAL Cowboys vs. NY Giants",
-      "prop_selections": 602,
+      "prop_selections": 607,
       "players": 25,
-      "prop_markets": 217,
+      "prop_markets": 221,
       "main_selections": 102,
-      "raw_child_markets": 282,
-      "raw_named_child_markets": 275,
-      "raw_odds": 1586,
+      "raw_child_markets": 288,
+      "raw_named_child_markets": 281,
+      "raw_odds": 1600,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115370,
       "match": "MIA Dolphins vs. BUF Bills",
-      "prop_selections": 714,
+      "prop_selections": 717,
       "players": 28,
       "prop_markets": 240,
       "main_selections": 102,
       "raw_child_markets": 349,
       "raw_named_child_markets": 305,
-      "raw_odds": 1602,
+      "raw_odds": 1603,
       "props_status": "PARSED"
     },
     {
@@ -132,13 +132,13 @@
       "main_selections": 102,
       "raw_child_markets": 276,
       "raw_named_child_markets": 265,
-      "raw_odds": 1544,
+      "raw_odds": 1545,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115397,
       "match": "ARZ Cardinals vs. LV Raiders",
-      "prop_selections": 608,
+      "prop_selections": 609,
       "players": 26,
       "prop_markets": 217,
       "main_selections": 102,
@@ -156,7 +156,7 @@
       "main_selections": 102,
       "raw_child_markets": 343,
       "raw_named_child_markets": 300,
-      "raw_odds": 1869,
+      "raw_odds": 1875,
       "props_status": "PARSED"
     },
     {
@@ -174,13 +174,13 @@
     {
       "event_id": 17115193,
       "match": "NE Patriots vs. DEN Broncos",
-      "prop_selections": 736,
+      "prop_selections": 737,
       "players": 26,
       "prop_markets": 248,
       "main_selections": 102,
       "raw_child_markets": 360,
       "raw_named_child_markets": 315,
-      "raw_odds": 1835,
+      "raw_odds": 1837,
       "props_status": "PARSED"
     },
     {
@@ -196,7 +196,7 @@
       "props_status": "PARSED"
     }
   ],
-  "props": 12968,
+  "props": 12987,
   "main_contracts": 1632,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"

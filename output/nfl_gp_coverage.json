@@ -1,18 +1,18 @@
 {
-  "observed_at": "2027-01-02T08:26:35.792010+00:00",
+  "observed_at": "2027-01-02T11:26:31.846448+00:00",
   "expected_events": 15,
   "successful_events": 15,
   "events": [
     {
       "event_id": 17115336,
       "match": "JAX Jaguars vs. WAS Commanders",
-      "prop_selections": 1739,
+      "prop_selections": 1744,
       "players": 44,
-      "prop_markets": 605,
+      "prop_markets": 606,
       "main_selections": 102,
-      "raw_child_markets": 781,
-      "raw_named_child_markets": 734,
-      "raw_odds": 3231,
+      "raw_child_markets": 782,
+      "raw_named_child_markets": 735,
+      "raw_odds": 3262,
       "props_status": "PARSED"
     },
     {
@@ -24,7 +24,7 @@
       "main_selections": 96,
       "raw_child_markets": 705,
       "raw_named_child_markets": 650,
-      "raw_odds": 3122,
+      "raw_odds": 3123,
       "props_status": "PARSED"
     },
     {
@@ -42,13 +42,13 @@
     {
       "event_id": 17115396,
       "match": "CAR Panthers vs. SEA Seahawks",
-      "prop_selections": 1439,
+      "prop_selections": 1440,
       "players": 37,
       "prop_markets": 490,
       "main_selections": 102,
       "raw_child_markets": 633,
       "raw_named_child_markets": 592,
-      "raw_odds": 2829,
+      "raw_odds": 2830,
       "props_status": "PARSED"
     },
     {
@@ -60,19 +60,19 @@
       "main_selections": 102,
       "raw_child_markets": 677,
       "raw_named_child_markets": 638,
-      "raw_odds": 2885,
+      "raw_odds": 2884,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115362,
       "match": "DAL Cowboys vs. NY Giants",
-      "prop_selections": 1516,
+      "prop_selections": 1517,
       "players": 39,
       "prop_markets": 496,
       "main_selections": 102,
       "raw_child_markets": 638,
       "raw_named_child_markets": 602,
-      "raw_odds": 2959,
+      "raw_odds": 2960,
       "props_status": "PARSED"
     },
     {
@@ -84,7 +84,7 @@
       "main_selections": 102,
       "raw_child_markets": 592,
       "raw_named_child_markets": 586,
-      "raw_odds": 2470,
+      "raw_odds": 2491,
       "props_status": "PARSED"
     },
     {
@@ -93,10 +93,10 @@
       "prop_selections": 1406,
       "players": 45,
       "prop_markets": 484,
-      "main_selections": 96,
+      "main_selections": 102,
       "raw_child_markets": 625,
       "raw_named_child_markets": 592,
-      "raw_odds": 2636,
+      "raw_odds": 2663,
       "props_status": "PARSED"
     },
     {
@@ -108,7 +108,7 @@
       "main_selections": 102,
       "raw_child_markets": 693,
       "raw_named_child_markets": 647,
-      "raw_odds": 2853,
+      "raw_odds": 2852,
       "props_status": "PARSED"
     },
     {
@@ -126,13 +126,13 @@
     {
       "event_id": 17115397,
       "match": "ARZ Cardinals vs. LV Raiders",
-      "prop_selections": 1423,
+      "prop_selections": 1424,
       "players": 43,
       "prop_markets": 477,
       "main_selections": 102,
       "raw_child_markets": 610,
       "raw_named_child_markets": 579,
-      "raw_odds": 2707,
+      "raw_odds": 2716,
       "props_status": "PARSED"
     },
     {
@@ -144,19 +144,19 @@
       "main_selections": 102,
       "raw_child_markets": 623,
       "raw_named_child_markets": 586,
-      "raw_odds": 2893,
+      "raw_odds": 2897,
       "props_status": "PARSED"
     },
     {
       "event_id": 17115405,
       "match": "SF 49ers vs. PHI Eagles",
-      "prop_selections": 1358,
+      "prop_selections": 1355,
       "players": 37,
-      "prop_markets": 492,
+      "prop_markets": 491,
       "main_selections": 102,
       "raw_child_markets": 617,
-      "raw_named_child_markets": 603,
-      "raw_odds": 2469,
+      "raw_named_child_markets": 602,
+      "raw_odds": 2497,
       "props_status": "PARSED"
     },
     {
@@ -180,12 +180,12 @@
       "main_selections": 102,
       "raw_child_markets": 546,
       "raw_named_child_markets": 502,
-      "raw_odds": 2509,
+      "raw_odds": 2508,
       "props_status": "PARSED"
     }
   ],
-  "props": 22143,
-  "main_contracts": 1518,
+  "props": 22148,
+  "main_contracts": 1524,
   "complete": true,
   "completeness_scope": "events returned by GP GetEvents; not website or NFL schedule completeness"
 }
